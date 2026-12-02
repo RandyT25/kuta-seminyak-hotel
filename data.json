@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:06:35",
+  "generated_at": "2026-12-02T09:27:18",
   "months": [
     "January",
     "February",
@@ -27,9 +27,9 @@
     425758759.41274214,
     408721739.6985279,
     262536999.203899,
-    12755303.232192999
+    26683615.445741
   ],
-  "grand_total": 4739155300.699367,
+  "grand_total": 4753083612.912915,
   "run_rate": 365672499.4383896,
   "monthly_target": 1000000000,
   "target_progress_pct": 36.56724994383896,
@@ -48,16 +48,16 @@
     1000000000
   ],
   "current_month_target": 1000000000,
-  "current_month_actual": 12755303.232192999,
-  "current_month_progress_pct": 1.2755303232192998,
-  "current_month_elapsed_days": 1,
+  "current_month_actual": 26683615.445741,
+  "current_month_progress_pct": 2.6683615445741,
+  "current_month_elapsed_days": 2,
   "current_month_total_days": 31,
-  "current_month_estimated": 395414400.19798297,
-  "current_month_estimated_pct": 39.541440019798294,
+  "current_month_estimated": 413596039.4089855,
+  "current_month_estimated_pct": 41.35960394089855,
   "customer_count": 76,
-  "product_count": 211,
-  "top5_pct_of_total": 61.199654601887964,
-  "top10_pct_of_total": 75.99748908062617,
+  "product_count": 214,
+  "top5_pct_of_total": 61.16701855436778,
+  "top10_pct_of_total": 75.92692965170058,
   "customers": [
     {
       "name": "PADMA BALI RESORT",
@@ -73,7 +73,7 @@
         137261077.79995,
         50108108.76997,
         49025809.44997,
-        7451905.48
+        8082536.079980001
       ],
       "products": [
         {
@@ -300,9 +300,9 @@
             1576576.49995,
             945945.89997,
             945945.89997,
-            0.0
+            630630.59998
           ],
-          "total": 10689188.669661
+          "total": 11319819.269641
         },
         {
           "name": "Tepung Japanese Tempura 1kg/pack",
@@ -590,9 +590,9 @@
           "total": 77500.0
         }
       ],
-      "total": 1102852170.859651,
+      "total": 1103482801.459631,
       "rank": 1,
-      "pct_of_total": 23.271070494290427,
+      "pct_of_total": 23.21614537690332,
       "product_count": 27,
       "status": "declining",
       "mom_pct": -2.2,
@@ -613,7 +613,7 @@
         34185937.941552,
         48452638.649005,
         20967759.682499,
-        770270.2799999999
+        1594594.62
       ],
       "products": [
         {
@@ -655,25 +655,6 @@
           "total": 37598678.2
         },
         {
-          "name": "KIMBARA Chuck Tender MB 6-7",
-          "category": "Frozen Meat",
-          "monthly": [
-            1089568.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 1089568.0
-        },
-        {
           "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
           "category": "Beverage",
           "monthly": [
@@ -691,6 +672,25 @@
             0.0
           ],
           "total": 17206000.0
+        },
+        {
+          "name": "KIMBARA Chuck Tender MB 6-7",
+          "category": "Frozen Meat",
+          "monthly": [
+            1089568.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 1089568.0
         },
         {
           "name": "Pickled Gherkins (2kg/pack)",
@@ -916,9 +916,9 @@
             4756756.8,
             12635135.25,
             4855855.9,
-            693693.7
+            1288288.3
           ],
-          "total": 78040541.25000001
+          "total": 78635135.85000001
         },
         {
           "name": "O Sole Pomodori Secchi Oilio Di Gir 960 Gr",
@@ -959,25 +959,6 @@
           "total": 63063.059998
         },
         {
-          "name": "Savis Pure Bunga Telang 200 Gr",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            198198.2,
-            0.0,
-            99099.1,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 297297.30000000005
-        },
-        {
           "name": "Komi Teriyaki Sauce 1.9 L",
           "category": "Other",
           "monthly": [
@@ -992,9 +973,9 @@
             1225225.28,
             1914414.5,
             1301801.86,
-            76576.58
+            306306.32
           ],
-          "total": 9648649.076
+          "total": 9878378.816
         },
         {
           "name": "O Sole Olive Verdi Denocciolate 4.1 Kg",
@@ -1014,6 +995,25 @@
             0.0
           ],
           "total": 7432432.5
+        },
+        {
+          "name": "Savis Pure Bunga Telang 200 Gr",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            198198.2,
+            0.0,
+            99099.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 297297.30000000005
         },
         {
           "name": "Masterista Sweet Sauce Butterscotch 500 Ml",
@@ -1073,9 +1073,9 @@
           "total": 256756.769997
         }
       ],
-      "total": 814623664.0578601,
+      "total": 815447988.3978602,
       "rank": 2,
-      "pct_of_total": 17.189216482052075,
+      "pct_of_total": 17.156188588445954,
       "product_count": 24,
       "status": "declining",
       "mom_pct": -56.7,
@@ -1096,7 +1096,7 @@
         61859617.619715,
         58209506.709716,
         29929232.779868,
-        147655.859998
+        260155.859998
       ],
       "products": [
         {
@@ -1290,25 +1290,6 @@
           "total": 14318162.399999999
         },
         {
-          "name": "Pure Green Tea @50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            2000000.0,
-            800000.0,
-            2000000.0,
-            1500000.0,
-            1500000.0,
-            1600000.0,
-            1500000.0,
-            2600000.0,
-            700000.0,
-            1100000.0,
-            1000000.0,
-            0.0
-          ],
-          "total": 16300000.0
-        },
-        {
           "name": "Peppermint Tea @50tb/Box",
           "category": "Beverage",
           "monthly": [
@@ -1326,6 +1307,25 @@
             0.0
           ],
           "total": 19237500.0
+        },
+        {
+          "name": "Pure Green Tea @50TB/Box",
+          "category": "Beverage",
+          "monthly": [
+            2000000.0,
+            800000.0,
+            2000000.0,
+            1500000.0,
+            1500000.0,
+            1600000.0,
+            1500000.0,
+            2600000.0,
+            700000.0,
+            1100000.0,
+            1000000.0,
+            0.0
+          ],
+          "total": 16300000.0
         },
         {
           "name": "English Breakfast @250gr/Pouch",
@@ -1475,9 +1475,9 @@
             112500.0,
             0.0,
             0.0,
-            0.0
+            112500.0
           ],
-          "total": 225000.0
+          "total": 337500.0
         },
         {
           "name": "Masterista Frappe Base 800 Gr",
@@ -1613,9 +1613,9 @@
           "total": 147655.859998
         }
       ],
-      "total": 530963274.78762907,
+      "total": 531075774.78762907,
       "rank": 3,
-      "pct_of_total": 11.203753434905874,
+      "pct_of_total": 11.173289132655519,
       "product_count": 27,
       "status": "flat",
       "mom_pct": -48.6,
@@ -1636,7 +1636,7 @@
         25189190.45994,
         25873875.319959998,
         14828829.26,
-        0.0
+        5405405.4
       ],
       "products": [
         {
@@ -1654,9 +1654,9 @@
             15675676.19994,
             10450450.79996,
             8108108.1,
-            0.0
+            5405405.4
           ],
-          "total": 129136038.29974
+          "total": 134541443.69974
         },
         {
           "name": "Tepung Ninja @25Kg/Sack",
@@ -1735,13 +1735,13 @@
           "total": 10378379.52
         }
       ],
-      "total": 226276582.719338,
+      "total": 231681988.119338,
       "rank": 4,
-      "pct_of_total": 4.774618436453136,
+      "pct_of_total": 4.87435119992245,
       "product_count": 5,
       "status": "flat",
       "mom_pct": -42.7,
-      "last_active_month": "November",
+      "last_active_month": "December*",
       "cls": "A"
     },
     {
@@ -1878,7 +1878,7 @@
       ],
       "total": 225630982.65059903,
       "rank": 5,
-      "pct_of_total": 4.760995754186452,
+      "pct_of_total": 4.74704425644054,
       "product_count": 6,
       "status": "flat",
       "mom_pct": -15.0,
@@ -1899,7 +1899,7 @@
         19037170.976379,
         24408606.140782002,
         15430635.516186,
-        472900.8842
+        731459.4442
       ],
       "products": [
         {
@@ -1993,9 +1993,9 @@
             998198.199996,
             1007207.209997,
             517117.12,
-            0.0
+            258558.56
           ],
-          "total": 9471171.239978999
+          "total": 9729729.799979
         },
         {
           "name": "Premium Minced Beef (2.5kg/pack)",
@@ -2302,25 +2302,6 @@
           "total": 12132840.0
         },
         {
-          "name": "Crr Rock'n Hash Brown Triangular 2.5Kg",
-          "category": "Frozen Fries",
-          "monthly": [
-            0.0,
-            216216.22,
-            540540.55,
-            216216.22,
-            324324.33,
-            648648.66,
-            1081081.1,
-            216216.22,
-            432432.44,
-            1945945.98,
-            324324.33,
-            0.0
-          ],
-          "total": 5945946.050000001
-        },
-        {
           "name": "Premium Spicy Wedges 2.5 Kg",
           "category": "Frozen Fries",
           "monthly": [
@@ -2338,6 +2319,25 @@
             0.0
           ],
           "total": 317567.55000000005
+        },
+        {
+          "name": "Crr Rock'n Hash Brown Triangular 2.5Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            0.0,
+            216216.22,
+            540540.55,
+            216216.22,
+            324324.33,
+            648648.66,
+            1081081.1,
+            216216.22,
+            432432.44,
+            1945945.98,
+            324324.33,
+            0.0
+          ],
+          "total": 5945946.050000001
         },
         {
           "name": "O Sole Olive Nere Denocciolate 4.1 Kg",
@@ -2530,9 +2530,9 @@
           "total": 864864.88
         }
       ],
-      "total": 200192272.63835502,
+      "total": 200450831.19835502,
       "rank": 6,
-      "pct_of_total": 4.224218451098495,
+      "pct_of_total": 4.217279718239782,
       "product_count": 33,
       "status": "flat",
       "mom_pct": -36.8,
@@ -2939,7 +2939,7 @@
       ],
       "total": 158321454.399956,
       "rank": 7,
-      "pct_of_total": 3.340710408384215,
+      "pct_of_total": 3.33092087776106,
       "product_count": 20,
       "status": "growing",
       "mom_pct": -66.0,
@@ -3403,7 +3403,7 @@
       ],
       "total": 127582998.54980102,
       "rank": 8,
-      "pct_of_total": 2.6921041927234026,
+      "pct_of_total": 2.684215320832787,
       "product_count": 23,
       "status": "declining",
       "mom_pct": -44.0,
@@ -3420,7 +3420,7 @@
         8326126.119984,
         14232612.619961,
         12654864.899965998,
-        14237612.799962,
+        14237612.799961999,
         9335630.659969,
         12286892.159992,
         8862973.239992,
@@ -3485,6 +3485,25 @@
           "total": 1770000.0
         },
         {
+          "name": "English Breakfast@50TB/Box",
+          "category": "Beverage",
+          "monthly": [
+            912162.2,
+            912162.2,
+            912162.2,
+            912162.2,
+            364864.88,
+            820945.98,
+            1641891.96,
+            3283783.92,
+            912162.2,
+            1824324.4,
+            1641891.96,
+            0.0
+          ],
+          "total": 14138514.099999998
+        },
+        {
           "name": "Earl Grey @50TB/Box",
           "category": "Beverage",
           "monthly": [
@@ -3521,25 +3540,6 @@
             0.0
           ],
           "total": 4834459.66
-        },
-        {
-          "name": "English Breakfast@50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            912162.2,
-            912162.2,
-            912162.2,
-            912162.2,
-            364864.88,
-            820945.98,
-            1641891.96,
-            3283783.92,
-            912162.2,
-            1824324.4,
-            1641891.96,
-            0.0
-          ],
-          "total": 14138514.099999998
         },
         {
           "name": "Peppermint Tea @50tb/Box",
@@ -3639,7 +3639,7 @@
       ],
       "total": 118845631.499728,
       "rank": 9,
-      "pct_of_total": 2.5077386993878363,
+      "pct_of_total": 2.5003900873288814,
       "product_count": 11,
       "status": "flat",
       "mom_pct": -27.9,
@@ -3704,7 +3704,7 @@
       ],
       "total": 96350000.0,
       "rank": 10,
-      "pct_of_total": 2.0330627271442534,
+      "pct_of_total": 2.027105093170287,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -15.4,
@@ -3864,7 +3864,7 @@
       ],
       "total": 91420721.019845,
       "rank": 11,
-      "pct_of_total": 1.9290509641318117,
+      "pct_of_total": 1.9233981235145585,
       "product_count": 7,
       "status": "flat",
       "mom_pct": -67.6,
@@ -3927,25 +3927,6 @@
           "total": 320000.0
         },
         {
-          "name": "Ice Shaken Orange Punch 1 Kg",
-          "category": "Beverage",
-          "monthly": [
-            2886000.0,
-            0.0,
-            1110000.0,
-            1110000.0,
-            888000.0,
-            888000.0,
-            0.0,
-            1628000.0,
-            814000.0,
-            888000.0,
-            888000.0,
-            0.0
-          ],
-          "total": 11100000.0
-        },
-        {
           "name": "ICE SHAKEN PEACH TEA 1000 GR",
           "category": "Beverage",
           "monthly": [
@@ -3984,6 +3965,25 @@
           "total": 10730000.0
         },
         {
+          "name": "Ice Shaken Orange Punch 1 Kg",
+          "category": "Beverage",
+          "monthly": [
+            2886000.0,
+            0.0,
+            1110000.0,
+            1110000.0,
+            888000.0,
+            888000.0,
+            0.0,
+            1628000.0,
+            814000.0,
+            888000.0,
+            888000.0,
+            0.0
+          ],
+          "total": 11100000.0
+        },
+        {
           "name": "Flavorista Chocolate Malt (1000Gr/Pack)",
           "category": "Beverage",
           "monthly": [
@@ -4003,25 +4003,6 @@
           "total": 7544000.0
         },
         {
-          "name": "Flavorista Coffee Latte 1 Kg",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            972000.0,
-            0.0,
-            810000.0,
-            1134000.0,
-            0.0,
-            972000.0,
-            0.0
-          ],
-          "total": 3888000.0
-        },
-        {
           "name": "Flavorista Vanilla Latte 1 Kg",
           "category": "Beverage",
           "monthly": [
@@ -4039,6 +4020,25 @@
             0.0
           ],
           "total": 3400000.0
+        },
+        {
+          "name": "Flavorista Coffee Latte 1 Kg",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            972000.0,
+            0.0,
+            810000.0,
+            1134000.0,
+            0.0,
+            972000.0,
+            0.0
+          ],
+          "total": 3888000.0
         },
         {
           "name": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
@@ -4062,7 +4062,7 @@
       ],
       "total": 87978873.929839,
       "rank": 12,
-      "pct_of_total": 1.8564252139375088,
+      "pct_of_total": 1.8509851939238529,
       "product_count": 9,
       "status": "flat",
       "mom_pct": 55.6,
@@ -4374,7 +4374,7 @@
       ],
       "total": 80742639.759305,
       "rank": 13,
-      "pct_of_total": 1.7037348353490263,
+      "pct_of_total": 1.6987422552371654,
       "product_count": 15,
       "status": "declining",
       "mom_pct": 9.1,
@@ -4572,7 +4572,7 @@
       ],
       "total": 69150163.97546199,
       "rank": 14,
-      "pct_of_total": 1.4591242444673076,
+      "pct_of_total": 1.4548484648491904,
       "product_count": 9,
       "status": "flat",
       "mom_pct": -11.5,
@@ -4593,7 +4593,7 @@
         5310000.0,
         5900000.0,
         5900000.0,
-        0.0
+        1180000.0
       ],
       "products": [
         {
@@ -4611,9 +4611,9 @@
             5310000.0,
             5900000.0,
             5900000.0,
-            0.0
+            1180000.0
           ],
-          "total": 64015000.0
+          "total": 65195000.0
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -4635,13 +4635,13 @@
           "total": 1475000.0
         }
       ],
-      "total": 65490000.0,
+      "total": 66670000.0,
       "rank": 15,
-      "pct_of_total": 1.3818918318700277,
+      "pct_of_total": 1.4026683607852937,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 0.0,
-      "last_active_month": "November",
+      "last_active_month": "December*",
       "cls": "B"
     },
     {
@@ -4658,7 +4658,7 @@
         376576.559996,
         470720.699995,
         2824324.19997,
-        0.0
+        2735135.09998
       ],
       "products": [
         {
@@ -4676,9 +4676,9 @@
             376576.559996,
             470720.699995,
             941441.39999,
-            0.0
+            941441.39999
           ],
-          "total": 29561259.959686
+          "total": 30502701.359676
         },
         {
           "name": "Pure Green Tea @50TB/Box",
@@ -4714,9 +4714,9 @@
             0.0,
             0.0,
             0.0,
-            0.0
+            208108.1
           ],
-          "total": 3433783.65
+          "total": 3641891.75
         },
         {
           "name": "Java Ginger @50TB/Box",
@@ -4733,9 +4733,9 @@
             0.0,
             0.0,
             0.0,
-            0.0
+            545045.049995
           ],
-          "total": 3270270.29997
+          "total": 3815315.349965
         },
         {
           "name": "Chamomile Dream @50Tb/Box",
@@ -4752,9 +4752,9 @@
             0.0,
             0.0,
             0.0,
-            0.0
+            495495.5
           ],
-          "total": 3171171.2
+          "total": 3666666.7
         },
         {
           "name": "Pandanus Green Tea @50TB/Box",
@@ -4771,18 +4771,18 @@
             0.0,
             0.0,
             0.0,
-            0.0
+            545045.049995
           ],
-          "total": 4469369.409959
+          "total": 5014414.459953999
         }
       ],
-      "total": 63676123.919405,
+      "total": 66411259.019384995,
       "rank": 16,
-      "pct_of_total": 1.3436175832855315,
+      "pct_of_total": 1.3972247161603164,
       "product_count": 6,
       "status": "declining",
       "mom_pct": 500.0,
-      "last_active_month": "November",
+      "last_active_month": "December*",
       "cls": "B"
     },
     {
@@ -4862,7 +4862,7 @@
       ],
       "total": 62346271.800000004,
       "rank": 17,
-      "pct_of_total": 1.315556630752308,
+      "pct_of_total": 1.3117015579238096,
       "product_count": 3,
       "status": "flat",
       "mom_pct": -45.1,
@@ -4883,7 +4883,7 @@
         5278747.879966,
         7898612.839944,
         2297774.8499809997,
-        0.0
+        1027027.079988
       ],
       "products": [
         {
@@ -4977,9 +4977,9 @@
             1027027.079988,
             0.0,
             0.0,
-            0.0
+            1027027.079988
           ],
-          "total": 15405406.19982
+          "total": 16432433.279808
         },
         {
           "name": "Pristine Classic Cooking Cream 1 Lt",
@@ -5286,13 +5286,13 @@
           "total": 5135135.39994
         }
       ],
-      "total": 57438136.549617,
+      "total": 58465163.629605,
       "rank": 18,
-      "pct_of_total": 1.2119910174950532,
+      "pct_of_total": 1.2300470261194243,
       "product_count": 21,
       "status": "flat",
       "mom_pct": -70.9,
-      "last_active_month": "November",
+      "last_active_month": "December*",
       "cls": "B"
     },
     {
@@ -5309,7 +5309,7 @@
         6558558.470000001,
         5567567.5,
         3657657.64,
-        0.0
+        261261.26
       ],
       "products": [
         {
@@ -5327,9 +5327,9 @@
             4288288.25,
             4054054.02,
             3657657.64,
-            0.0
+            261261.26
           ],
-          "total": 43027026.660000004
+          "total": 43288287.92
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -5370,13 +5370,13 @@
           "total": 8324324.140000001
         }
       ],
-      "total": 51855855.300000004,
+      "total": 52117116.56,
       "rank": 19,
-      "pct_of_total": 1.0942003798091937,
+      "pct_of_total": 1.0964906322794554,
       "product_count": 3,
       "status": "growing",
       "mom_pct": -34.3,
-      "last_active_month": "November",
+      "last_active_month": "December*",
       "cls": "B"
     },
     {
@@ -5385,36 +5385,17 @@
         5960992.227477999,
         6817297.213471999,
         4495495.30298,
-        5500531.567078999,
+        5500531.567079,
         4151882.944777,
         7486486.445544001,
         7751162.0459630005,
         5681080.9175660005,
-        3292423.3869789997,
+        3292423.386979,
         0.0,
         52252.25,
         0.0
       ],
       "products": [
-        {
-          "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
-          "category": "Beverage",
-          "monthly": [
-            42000.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 42000.0
-        },
         {
           "name": "Tepung Pita Emas 1Kg/Pack - Sample",
           "category": "Bakery",
@@ -5433,6 +5414,25 @@
             0.0
           ],
           "total": 12000.0
+        },
+        {
+          "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
+          "category": "Beverage",
+          "monthly": [
+            42000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 42000.0
         },
         {
           "name": "Amron Topside - Sampel",
@@ -5741,7 +5741,7 @@
       ],
       "total": 51189604.301837996,
       "rank": 20,
-      "pct_of_total": 1.0801419462722364,
+      "pct_of_total": 1.076976726493279,
       "product_count": 18,
       "status": "declining",
       "mom_pct": null,
@@ -6205,7 +6205,7 @@
       ],
       "total": 45918018.539688006,
       "rank": 21,
-      "pct_of_total": 0.9689072340151376,
+      "pct_of_total": 0.9660679735349167,
       "product_count": 23,
       "status": "flat",
       "mom_pct": -52.2,
@@ -6422,7 +6422,7 @@
       ],
       "total": 41754352.139989994,
       "rank": 22,
-      "pct_of_total": 0.8810505140827146,
+      "pct_of_total": 0.8784687066424431,
       "product_count": 10,
       "status": "flat",
       "mom_pct": -30.7,
@@ -6437,13 +6437,13 @@
         3396920.03998,
         2903664.4199940003,
         2301045.050994,
-        5644968.475981999,
+        5644968.475981998,
         3854084.4123,
         2683596.761988,
         2106839.999988,
         2946808.5178,
         1592874.364394,
-        384504.508
+        868905.9016
       ],
       "products": [
         {
@@ -6499,9 +6499,9 @@
             349114.7952,
             349114.7952,
             58185.7992,
-            0.0
+            290928.996
           ],
-          "total": 3437760.9815999996
+          "total": 3728689.9775999994
         },
         {
           "name": "ICE SHAKEN PEACH & MANGO 1000 GR",
@@ -6556,9 +6556,9 @@
             386944.7952,
             0.0,
             128981.5984,
-            0.0
+            193472.3976
           ],
-          "total": 2752493.904
+          "total": 2945966.3016
         },
         {
           "name": "Masterista Japanese Koicha Powder 500 Gr",
@@ -6751,9 +6751,9 @@
           "total": 540054.0669
         }
       ],
-      "total": 31983254.751408003,
+      "total": 32467656.145008,
       "rank": 23,
-      "pct_of_total": 0.674872476677187,
+      "pct_of_total": 0.683086156044082,
       "product_count": 16,
       "status": "declining",
       "mom_pct": -45.9,
@@ -6765,7 +6765,7 @@
       "monthly": [
         2423295.5,
         1301477.3999800002,
-        3137356.679966,
+        3137356.6799660004,
         1084522.5,
         3080026.889966,
         3068198.0799849997,
@@ -7044,6 +7044,25 @@
           "total": 608108.1
         },
         {
+          "name": "Exotic Especia@50TB/Box",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            545045.049995,
+            0.0,
+            545045.049995,
+            0.0,
+            436036.039996,
+            0.0,
+            109009.009999,
+            218018.019998,
+            0.0,
+            0.0
+          ],
+          "total": 1853153.169983
+        },
+        {
           "name": "English Breakfast@50TB/Box",
           "category": "Beverage",
           "monthly": [
@@ -7080,25 +7099,6 @@
             0.0
           ],
           "total": 297297.30000000005
-        },
-        {
-          "name": "Exotic Especia@50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            545045.049995,
-            0.0,
-            545045.049995,
-            0.0,
-            436036.039996,
-            0.0,
-            109009.009999,
-            218018.019998,
-            0.0,
-            0.0
-          ],
-          "total": 1853153.169983
         },
         {
           "name": "Artisan Pure Matcha (500Gr/Pack)",
@@ -7139,25 +7139,6 @@
           "total": 2675675.6999999997
         },
         {
-          "name": "Javanese Jasmine Tea @50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            404324.32,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 404324.32
-        },
-        {
           "name": "Earl Grey @50TB/Box",
           "category": "Beverage",
           "monthly": [
@@ -7175,6 +7156,25 @@
             0.0
           ],
           "total": 505405.4
+        },
+        {
+          "name": "Javanese Jasmine Tea @50TB/Box",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            404324.32,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 404324.32
         },
         {
           "name": "Masterista Original Matcha 800Gr",
@@ -7236,7 +7236,7 @@
       ],
       "total": 29563110.589748003,
       "rank": 24,
-      "pct_of_total": 0.6238054824956953,
+      "pct_of_total": 0.6219774991845836,
       "product_count": 24,
       "status": "flat",
       "mom_pct": 9.6,
@@ -7301,7 +7301,7 @@
       ],
       "total": 28107960.0,
       "rank": 25,
-      "pct_of_total": 0.5931006311578785,
+      "pct_of_total": 0.5913626245420519,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -7366,7 +7366,7 @@
       ],
       "total": 22596575.549955,
       "rank": 26,
-      "pct_of_total": 0.47680597313661316,
+      "pct_of_total": 0.47540875335257876,
       "product_count": 2,
       "status": "growing",
       "mom_pct": -10.2,
@@ -7431,7 +7431,7 @@
       ],
       "total": 21693294.413994998,
       "rank": 27,
-      "pct_of_total": 0.45774601247597174,
+      "pct_of_total": 0.4564046455033918,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -26.9,
@@ -7443,7 +7443,7 @@
       "monthly": [
         2755747.789977,
         942135.1499910001,
-        1541387.409987,
+        1541387.4099870003,
         799234.249993,
         2153621.649983,
         1401360.389987,
@@ -7572,7 +7572,7 @@
       ],
       "total": 17674423.709847,
       "rank": 28,
-      "pct_of_total": 0.3729445985287452,
+      "pct_of_total": 0.37185173140716693,
       "product_count": 6,
       "status": "declining",
       "mom_pct": null,
@@ -7637,7 +7637,7 @@
       ],
       "total": 14407369.5,
       "rank": 29,
-      "pct_of_total": 0.3040071191141146,
+      "pct_of_total": 0.30311626458366636,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -50.0,
@@ -7702,7 +7702,7 @@
       ],
       "total": 14295729.719999999,
       "rank": 30,
-      "pct_of_total": 0.301651429694451,
+      "pct_of_total": 0.3007674782148193,
       "product_count": 2,
       "status": "growing",
       "mom_pct": null,
@@ -7748,7 +7748,7 @@
       ],
       "total": 13275000.0,
       "rank": 31,
-      "pct_of_total": 0.2801132091628435,
+      "pct_of_total": 0.27929237272273544,
       "product_count": 1,
       "status": "growing",
       "mom_pct": 0.0,
@@ -7851,7 +7851,7 @@
       ],
       "total": 12321538.58,
       "rank": 32,
-      "pct_of_total": 0.2599944040276901,
+      "pct_of_total": 0.2592325232092599,
       "product_count": 4,
       "status": "flat",
       "mom_pct": -33.3,
@@ -7973,7 +7973,7 @@
       ],
       "total": 10971644.399816,
       "rank": 33,
-      "pct_of_total": 0.23151054784376646,
+      "pct_of_total": 0.23083213537436714,
       "product_count": 5,
       "status": "growing",
       "mom_pct": -42.9,
@@ -8076,7 +8076,7 @@
       ],
       "total": 8854493.867537001,
       "rank": 34,
-      "pct_of_total": 0.1868369636722039,
+      "pct_of_total": 0.186289461508348,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -8141,7 +8141,7 @@
       ],
       "total": 8842050.044,
       "rank": 35,
-      "pct_of_total": 0.18657438895693418,
+      "pct_of_total": 0.18602765623517342,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -24.3,
@@ -8187,7 +8187,7 @@
       ],
       "total": 8555000.0,
       "rank": 36,
-      "pct_of_total": 0.1805174014604991,
+      "pct_of_total": 0.17998841797687398,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -8328,7 +8328,7 @@
       ],
       "total": 7492054.259994999,
       "rank": 37,
-      "pct_of_total": 0.15808838885042195,
+      "pct_of_total": 0.1576251307601869,
       "product_count": 6,
       "status": "churned",
       "mom_pct": null,
@@ -8412,7 +8412,7 @@
       ],
       "total": 6789190.209984,
       "rank": 38,
-      "pct_of_total": 0.14325739038309435,
+      "pct_of_total": 0.1428375926638341,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
@@ -8534,7 +8534,7 @@
       ],
       "total": 6754144.159984,
       "rank": 39,
-      "pct_of_total": 0.1425178904558641,
+      "pct_of_total": 0.14210025974789742,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -8599,7 +8599,7 @@
       ],
       "total": 6495495.48,
       "rank": 40,
-      "pct_of_total": 0.1370601946520184,
+      "pct_of_total": 0.13665855703344662,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 1.7,
@@ -8664,7 +8664,7 @@
       ],
       "total": 6233500.0,
       "rank": 41,
-      "pct_of_total": 0.131531878667916,
+      "pct_of_total": 0.1311464410822728,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -8767,7 +8767,7 @@
       ],
       "total": 6166666.599959999,
       "rank": 42,
-      "pct_of_total": 0.13012164001145884,
+      "pct_of_total": 0.12974033495238207,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -8851,7 +8851,7 @@
       ],
       "total": 5877112.669939,
       "rank": 43,
-      "pct_of_total": 0.12401181850005427,
+      "pct_of_total": 0.12364841750253214,
       "product_count": 3,
       "status": "declining",
       "mom_pct": null,
@@ -9028,25 +9028,6 @@
           "total": 148500.0
         },
         {
-          "name": "Masterista Original Matcha 800Gr",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            151810.81,
-            607243.24,
-            0.0,
-            151810.81,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 910864.8600000001
-        },
-        {
           "name": "Masterista Sweet Sauce Salted Caramel 500 Gr",
           "category": "Beverage",
           "monthly": [
@@ -9064,6 +9045,25 @@
             0.0
           ],
           "total": 52252.25
+        },
+        {
+          "name": "Masterista Original Matcha 800Gr",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            151810.81,
+            607243.24,
+            0.0,
+            151810.81,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 910864.8600000001
         },
         {
           "name": "Masterista Syrup Classic Caramel 850ml",
@@ -9163,7 +9163,7 @@
       ],
       "total": 5683013.510000002,
       "rank": 44,
-      "pct_of_total": 0.11991616964232736,
+      "pct_of_total": 0.11956477042736433,
       "product_count": 15,
       "status": "churned",
       "mom_pct": null,
@@ -9380,7 +9380,7 @@
       ],
       "total": 5393319.908992001,
       "rank": 45,
-      "pct_of_total": 0.11380340096042217,
+      "pct_of_total": 0.11346991444332533,
       "product_count": 10,
       "status": "flat",
       "mom_pct": -63.4,
@@ -9502,7 +9502,7 @@
       ],
       "total": 5141670.24,
       "rank": 46,
-      "pct_of_total": 0.108493389934726,
+      "pct_of_total": 0.10817546373540314,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -9548,7 +9548,7 @@
       ],
       "total": 5045045.0,
       "rank": 47,
-      "pct_of_total": 0.10645451942154105,
+      "pct_of_total": 0.10614256787517687,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -9613,7 +9613,7 @@
       ],
       "total": 5027421.620994,
       "rank": 48,
-      "pct_of_total": 0.1060826519074421,
+      "pct_of_total": 0.10577179007193938,
       "product_count": 2,
       "status": "flat",
       "mom_pct": null,
@@ -9678,7 +9678,7 @@
       ],
       "total": 5023783.78,
       "rank": 49,
-      "pct_of_total": 0.106005890527762,
+      "pct_of_total": 0.10569525363180361,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -66.7,
@@ -9781,7 +9781,7 @@
       ],
       "total": 4565315.109972,
       "rank": 50,
-      "pct_of_total": 0.09633183173588525,
+      "pct_of_total": 0.0960495434494189,
       "product_count": 4,
       "status": "flat",
       "mom_pct": -4.8,
@@ -9846,7 +9846,7 @@
       ],
       "total": 4554054.000000001,
       "rank": 51,
-      "pct_of_total": 0.09609421323095173,
+      "pct_of_total": 0.09581262125555289,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -10006,11 +10006,152 @@
       ],
       "total": 4478891.95,
       "rank": 52,
-      "pct_of_total": 0.09450823334147841,
+      "pct_of_total": 0.09423128888017021,
       "product_count": 7,
       "status": "churned",
       "mom_pct": -100.0,
       "last_active_month": "October",
+      "cls": "C"
+    },
+    {
+      "name": "SENSE SUNSET SEMINYAK",
+      "monthly": [
+        0.0,
+        494702.69999999995,
+        0.0,
+        684864.859994,
+        0.0,
+        320000.0,
+        364864.859994,
+        547297.289991,
+        198198.2,
+        921729.719988,
+        128000.0,
+        518198.2
+      ],
+      "products": [
+        {
+          "name": "Masterista Syrup Butterscotch 850 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            99099.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            198198.2,
+            0.0,
+            0.0,
+            198198.2
+          ],
+          "total": 495495.50000000006
+        },
+        {
+          "name": "Flavorista Coffee Classic 250 Gr",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            192000.0,
+            0.0,
+            320000.0,
+            0.0,
+            320000.0,
+            0.0,
+            0.0,
+            0.0,
+            192000.0,
+            128000.0,
+            320000.0
+          ],
+          "total": 1472000.0
+        },
+        {
+          "name": "Masterista Syrup Cranberries 850 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            99099.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 99099.1
+        },
+        {
+          "name": "Masterista Aren Sugar Liquid 1000Gr",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            104504.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 104504.5
+        },
+        {
+          "name": "Daebak Soju Lychee @360ml/btl",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            364864.859994,
+            0.0,
+            0.0,
+            364864.859994,
+            547297.289991,
+            0.0,
+            547297.289991,
+            0.0,
+            0.0
+          ],
+          "total": 1824324.2999699998
+        },
+        {
+          "name": "Daebak Soju Original 360ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            182432.429997,
+            0.0,
+            0.0
+          ],
+          "total": 182432.429997
+        }
+      ],
+      "total": 4177855.8299670005,
+      "rank": 53,
+      "pct_of_total": 0.08789779793935946,
+      "product_count": 6,
+      "status": "growing",
+      "mom_pct": -86.1,
+      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -10165,152 +10306,11 @@
         }
       ],
       "total": 3886477.439991,
-      "rank": 53,
-      "pct_of_total": 0.08200780926967016,
+      "rank": 54,
+      "pct_of_total": 0.08176749572493176,
       "product_count": 7,
       "status": "flat",
       "mom_pct": null,
-      "last_active_month": "November",
-      "cls": "C"
-    },
-    {
-      "name": "SENSE SUNSET SEMINYAK",
-      "monthly": [
-        0.0,
-        494702.69999999995,
-        0.0,
-        684864.859994,
-        0.0,
-        320000.0,
-        364864.859994,
-        547297.289991,
-        198198.2,
-        921729.719988,
-        128000.0,
-        0.0
-      ],
-      "products": [
-        {
-          "name": "Masterista Syrup Butterscotch 850 Ml",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            99099.1,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            198198.2,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 297297.30000000005
-        },
-        {
-          "name": "Flavorista Coffee Classic 250 Gr",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            192000.0,
-            0.0,
-            320000.0,
-            0.0,
-            320000.0,
-            0.0,
-            0.0,
-            0.0,
-            192000.0,
-            128000.0,
-            0.0
-          ],
-          "total": 1152000.0
-        },
-        {
-          "name": "Masterista Syrup Cranberries 850 Ml",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            99099.1,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 99099.1
-        },
-        {
-          "name": "Masterista Aren Sugar Liquid 1000Gr",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            104504.5,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 104504.5
-        },
-        {
-          "name": "Daebak Soju Lychee @360ml/btl",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            364864.859994,
-            0.0,
-            0.0,
-            364864.859994,
-            547297.289991,
-            0.0,
-            547297.289991,
-            0.0,
-            0.0
-          ],
-          "total": 1824324.2999699998
-        },
-        {
-          "name": "Daebak Soju Original 360ml",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            182432.429997,
-            0.0,
-            0.0
-          ],
-          "total": 182432.429997
-        }
-      ],
-      "total": 3659657.6299670003,
-      "rank": 54,
-      "pct_of_total": 0.07722172829885819,
-      "product_count": 6,
-      "status": "growing",
-      "mom_pct": -86.1,
       "last_active_month": "November",
       "cls": "C"
     },
@@ -10429,7 +10429,7 @@
       ],
       "total": 2987873.919899,
       "rank": 55,
-      "pct_of_total": 0.06304655007735394,
+      "pct_of_total": 0.0628618001118623,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -10532,7 +10532,7 @@
       ],
       "total": 2605855.749998,
       "rank": 56,
-      "pct_of_total": 0.0549856585120443,
+      "pct_of_total": 0.05482452997289075,
       "product_count": 4,
       "status": "churned",
       "mom_pct": -100.0,
@@ -10616,7 +10616,7 @@
       ],
       "total": 2220270.33,
       "rank": 57,
-      "pct_of_total": 0.0468494950919281,
+      "pct_of_total": 0.046712208553792156,
       "product_count": 3,
       "status": "churned",
       "mom_pct": null,
@@ -10681,7 +10681,7 @@
       ],
       "total": 2220000.0,
       "rank": 58,
-      "pct_of_total": 0.0468437909108484,
+      "pct_of_total": 0.04670652108809588,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -10765,7 +10765,7 @@
       ],
       "total": 2051801.75,
       "rank": 59,
-      "pct_of_total": 0.04329467214752831,
+      "pct_of_total": 0.043167802569804965,
       "product_count": 3,
       "status": "growing",
       "mom_pct": -25.0,
@@ -10811,7 +10811,7 @@
       ],
       "total": 1968000.0,
       "rank": 60,
-      "pct_of_total": 0.04152638761826561,
+      "pct_of_total": 0.04140469977539309,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -11028,7 +11028,7 @@
       ],
       "total": 1963396.399998,
       "rank": 61,
-      "pct_of_total": 0.04142924794442287,
+      "pct_of_total": 0.04130784475711626,
       "product_count": 10,
       "status": "churned",
       "mom_pct": -100.0,
@@ -11188,7 +11188,7 @@
       ],
       "total": 1929306.32,
       "rank": 62,
-      "pct_of_total": 0.0407099197554317,
+      "pct_of_total": 0.040590624468683174,
       "product_count": 7,
       "status": "flat",
       "mom_pct": 18.5,
@@ -11272,76 +11272,11 @@
       ],
       "total": 1902810.799999,
       "rank": 63,
-      "pct_of_total": 0.04015084290903483,
+      "pct_of_total": 0.04003318592649094,
       "product_count": 3,
       "status": "growing",
       "mom_pct": 10.4,
       "last_active_month": "November",
-      "cls": "C"
-    },
-    {
-      "name": "FAIRFIELD LEGIAN",
-      "monthly": [
-        238738.74,
-        1193693.7,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "products": [
-        {
-          "name": "Crr Rock'n Super Crispy Jakets Spicy Wedges 2.5Kg",
-          "category": "Frozen Fries",
-          "monthly": [
-            238738.74,
-            716216.22,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 954954.96
-        },
-        {
-          "name": "Premium Spicy Wedges 2.5 Kg",
-          "category": "Frozen Fries",
-          "monthly": [
-            0.0,
-            477477.48,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 477477.48
-        }
-      ],
-      "total": 1432432.44,
-      "rank": 64,
-      "pct_of_total": 0.0302254800510254,
-      "product_count": 2,
-      "status": "churned",
-      "mom_pct": null,
-      "last_active_month": "February",
       "cls": "C"
     },
     {
@@ -11358,7 +11293,7 @@
         218310.81,
         0.0,
         0.0,
-        253000.0
+        743870.28
       ],
       "products": [
         {
@@ -11414,9 +11349,9 @@
             0.0,
             0.0,
             0.0,
-            0.0
+            77500.0
           ],
-          "total": 77500.0
+          "total": 155000.0
         },
         {
           "name": "Flavour Artisan - Belgian Signature Dark Chocolate (80 Cocoa%)  500gr",
@@ -11476,6 +11411,63 @@
           "total": 151810.81
         },
         {
+          "name": "Flavorista Chocolate base (1000Gr/Pack)",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            89500.0
+          ],
+          "total": 89500.0
+        },
+        {
+          "name": "Flavourista Syrup Vanilla 1000 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            161935.14
+          ],
+          "total": 161935.14
+        },
+        {
+          "name": "Flavourista Syrup Strawberry 1000 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            161935.14
+          ],
+          "total": 161935.14
+        },
+        {
           "name": "Masterista Ice Shaken Lemon Tea 1000Gr",
           "category": "Beverage",
           "monthly": [
@@ -11495,13 +11487,78 @@
           "total": 120000.0
         }
       ],
-      "total": 986729.739999,
-      "rank": 65,
-      "pct_of_total": 0.02082079352523827,
-      "product_count": 7,
+      "total": 1477600.019999,
+      "rank": 64,
+      "pct_of_total": 0.031087187609844226,
+      "product_count": 10,
       "status": "churned",
       "mom_pct": null,
       "last_active_month": "December*",
+      "cls": "C"
+    },
+    {
+      "name": "FAIRFIELD LEGIAN",
+      "monthly": [
+        238738.74,
+        1193693.7,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "products": [
+        {
+          "name": "Crr Rock'n Super Crispy Jakets Spicy Wedges 2.5Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            238738.74,
+            716216.22,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 954954.96
+        },
+        {
+          "name": "Premium Spicy Wedges 2.5 Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            0.0,
+            477477.48,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 477477.48
+        }
+      ],
+      "total": 1432432.44,
+      "rank": 65,
+      "pct_of_total": 0.030136908092852535,
+      "product_count": 2,
+      "status": "churned",
+      "mom_pct": null,
+      "last_active_month": "February",
       "cls": "C"
     },
     {
@@ -11638,7 +11695,7 @@
       ],
       "total": 984711.71,
       "rank": 66,
-      "pct_of_total": 0.020778211464281073,
+      "pct_of_total": 0.020717323535499977,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -11779,7 +11836,7 @@
       ],
       "total": 934135.559997,
       "rank": 67,
-      "pct_of_total": 0.019711013898598088,
+      "pct_of_total": 0.01965325325772078,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -11901,7 +11958,7 @@
       ],
       "total": 693857.215495,
       "rank": 68,
-      "pct_of_total": 0.014640946993077145,
+      "pct_of_total": 0.014598043543984099,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -11947,7 +12004,7 @@
       ],
       "total": 590000.0,
       "rank": 69,
-      "pct_of_total": 0.012449475962793045,
+      "pct_of_total": 0.012412994343232687,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12050,7 +12107,7 @@
       ],
       "total": 508472.98,
       "rank": 70,
-      "pct_of_total": 0.010729190071592792,
+      "pct_of_total": 0.010697749532926555,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -12115,7 +12172,7 @@
       ],
       "total": 364864.859994,
       "rank": 71,
-      "pct_of_total": 0.007698942888412122,
+      "pct_of_total": 0.007676382107033744,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12180,7 +12237,7 @@
       ],
       "total": 246283.78,
       "rank": 72,
-      "pct_of_total": 0.005196786439213237,
+      "pct_of_total": 0.005181557911813498,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12226,7 +12283,7 @@
       ],
       "total": 214400.0,
       "rank": 73,
-      "pct_of_total": 0.004524012960038692,
+      "pct_of_total": 0.00451075591048998,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12291,7 +12348,7 @@
       ],
       "total": 197108.109999,
       "rank": 74,
-      "pct_of_total": 0.004159140131362911,
+      "pct_of_total": 0.004146952295631989,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12356,7 +12413,7 @@
       ],
       "total": 83936.94,
       "rank": 75,
-      "pct_of_total": 0.0017711371473227151,
+      "pct_of_total": 0.0017659470532343415,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12421,7 +12478,7 @@
       ],
       "total": 61000.0,
       "rank": 76,
-      "pct_of_total": 0.001287149209712501,
+      "pct_of_total": 0.0012833773812494812,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12488,7 +12545,7 @@
       ],
       "total": 28107960.0,
       "rank": 25,
-      "pct_of_total": 0.5931006311578785,
+      "pct_of_total": 0.5913626245420519,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12591,7 +12648,7 @@
       ],
       "total": 8854493.867537001,
       "rank": 34,
-      "pct_of_total": 0.1868369636722039,
+      "pct_of_total": 0.186289461508348,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -12637,7 +12694,7 @@
       ],
       "total": 8555000.0,
       "rank": 36,
-      "pct_of_total": 0.1805174014604991,
+      "pct_of_total": 0.17998841797687398,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12778,7 +12835,7 @@
       ],
       "total": 7492054.259994999,
       "rank": 37,
-      "pct_of_total": 0.15808838885042195,
+      "pct_of_total": 0.1576251307601869,
       "product_count": 6,
       "status": "churned",
       "mom_pct": null,
@@ -12862,7 +12919,7 @@
       ],
       "total": 6789190.209984,
       "rank": 38,
-      "pct_of_total": 0.14325739038309435,
+      "pct_of_total": 0.1428375926638341,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
@@ -12984,7 +13041,7 @@
       ],
       "total": 6754144.159984,
       "rank": 39,
-      "pct_of_total": 0.1425178904558641,
+      "pct_of_total": 0.14210025974789742,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -13087,7 +13144,7 @@
       ],
       "total": 6166666.599959999,
       "rank": 42,
-      "pct_of_total": 0.13012164001145884,
+      "pct_of_total": 0.12974033495238207,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -13264,25 +13321,6 @@
           "total": 148500.0
         },
         {
-          "name": "Masterista Original Matcha 800Gr",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            151810.81,
-            607243.24,
-            0.0,
-            151810.81,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 910864.8600000001
-        },
-        {
           "name": "Masterista Sweet Sauce Salted Caramel 500 Gr",
           "category": "Beverage",
           "monthly": [
@@ -13300,6 +13338,25 @@
             0.0
           ],
           "total": 52252.25
+        },
+        {
+          "name": "Masterista Original Matcha 800Gr",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            151810.81,
+            607243.24,
+            0.0,
+            151810.81,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 910864.8600000001
         },
         {
           "name": "Masterista Syrup Classic Caramel 850ml",
@@ -13399,7 +13456,7 @@
       ],
       "total": 5683013.510000002,
       "rank": 44,
-      "pct_of_total": 0.11991616964232736,
+      "pct_of_total": 0.11956477042736433,
       "product_count": 15,
       "status": "churned",
       "mom_pct": null,
@@ -13521,7 +13578,7 @@
       ],
       "total": 5141670.24,
       "rank": 46,
-      "pct_of_total": 0.108493389934726,
+      "pct_of_total": 0.10817546373540314,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -13567,7 +13624,7 @@
       ],
       "total": 5045045.0,
       "rank": 47,
-      "pct_of_total": 0.10645451942154105,
+      "pct_of_total": 0.10614256787517687,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -13632,7 +13689,7 @@
       ],
       "total": 4554054.000000001,
       "rank": 51,
-      "pct_of_total": 0.09609421323095173,
+      "pct_of_total": 0.09581262125555289,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -13792,7 +13849,7 @@
       ],
       "total": 4478891.95,
       "rank": 52,
-      "pct_of_total": 0.09450823334147841,
+      "pct_of_total": 0.09423128888017021,
       "product_count": 7,
       "status": "churned",
       "mom_pct": -100.0,
@@ -13914,7 +13971,7 @@
       ],
       "total": 2987873.919899,
       "rank": 55,
-      "pct_of_total": 0.06304655007735394,
+      "pct_of_total": 0.0628618001118623,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -14017,7 +14074,7 @@
       ],
       "total": 2605855.749998,
       "rank": 56,
-      "pct_of_total": 0.0549856585120443,
+      "pct_of_total": 0.05482452997289075,
       "product_count": 4,
       "status": "churned",
       "mom_pct": -100.0,
@@ -14101,7 +14158,7 @@
       ],
       "total": 2220270.33,
       "rank": 57,
-      "pct_of_total": 0.0468494950919281,
+      "pct_of_total": 0.046712208553792156,
       "product_count": 3,
       "status": "churned",
       "mom_pct": null,
@@ -14166,7 +14223,7 @@
       ],
       "total": 2220000.0,
       "rank": 58,
-      "pct_of_total": 0.0468437909108484,
+      "pct_of_total": 0.04670652108809588,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -14212,7 +14269,7 @@
       ],
       "total": 1968000.0,
       "rank": 60,
-      "pct_of_total": 0.04152638761826561,
+      "pct_of_total": 0.04140469977539309,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -14429,76 +14486,11 @@
       ],
       "total": 1963396.399998,
       "rank": 61,
-      "pct_of_total": 0.04142924794442287,
+      "pct_of_total": 0.04130784475711626,
       "product_count": 10,
       "status": "churned",
       "mom_pct": -100.0,
       "last_active_month": "October",
-      "cls": "C"
-    },
-    {
-      "name": "FAIRFIELD LEGIAN",
-      "monthly": [
-        238738.74,
-        1193693.7,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "products": [
-        {
-          "name": "Crr Rock'n Super Crispy Jakets Spicy Wedges 2.5Kg",
-          "category": "Frozen Fries",
-          "monthly": [
-            238738.74,
-            716216.22,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 954954.96
-        },
-        {
-          "name": "Premium Spicy Wedges 2.5 Kg",
-          "category": "Frozen Fries",
-          "monthly": [
-            0.0,
-            477477.48,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 477477.48
-        }
-      ],
-      "total": 1432432.44,
-      "rank": 64,
-      "pct_of_total": 0.0302254800510254,
-      "product_count": 2,
-      "status": "churned",
-      "mom_pct": null,
-      "last_active_month": "February",
       "cls": "C"
     },
     {
@@ -14515,7 +14507,7 @@
         218310.81,
         0.0,
         0.0,
-        253000.0
+        743870.28
       ],
       "products": [
         {
@@ -14571,9 +14563,9 @@
             0.0,
             0.0,
             0.0,
-            0.0
+            77500.0
           ],
-          "total": 77500.0
+          "total": 155000.0
         },
         {
           "name": "Flavour Artisan - Belgian Signature Dark Chocolate (80 Cocoa%)  500gr",
@@ -14633,6 +14625,63 @@
           "total": 151810.81
         },
         {
+          "name": "Flavorista Chocolate base (1000Gr/Pack)",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            89500.0
+          ],
+          "total": 89500.0
+        },
+        {
+          "name": "Flavourista Syrup Vanilla 1000 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            161935.14
+          ],
+          "total": 161935.14
+        },
+        {
+          "name": "Flavourista Syrup Strawberry 1000 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            161935.14
+          ],
+          "total": 161935.14
+        },
+        {
           "name": "Masterista Ice Shaken Lemon Tea 1000Gr",
           "category": "Beverage",
           "monthly": [
@@ -14652,13 +14701,78 @@
           "total": 120000.0
         }
       ],
-      "total": 986729.739999,
-      "rank": 65,
-      "pct_of_total": 0.02082079352523827,
-      "product_count": 7,
+      "total": 1477600.019999,
+      "rank": 64,
+      "pct_of_total": 0.031087187609844226,
+      "product_count": 10,
       "status": "churned",
       "mom_pct": null,
       "last_active_month": "December*",
+      "cls": "C"
+    },
+    {
+      "name": "FAIRFIELD LEGIAN",
+      "monthly": [
+        238738.74,
+        1193693.7,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "products": [
+        {
+          "name": "Crr Rock'n Super Crispy Jakets Spicy Wedges 2.5Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            238738.74,
+            716216.22,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 954954.96
+        },
+        {
+          "name": "Premium Spicy Wedges 2.5 Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            0.0,
+            477477.48,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 477477.48
+        }
+      ],
+      "total": 1432432.44,
+      "rank": 65,
+      "pct_of_total": 0.030136908092852535,
+      "product_count": 2,
+      "status": "churned",
+      "mom_pct": null,
+      "last_active_month": "February",
       "cls": "C"
     },
     {
@@ -14795,7 +14909,7 @@
       ],
       "total": 984711.71,
       "rank": 66,
-      "pct_of_total": 0.020778211464281073,
+      "pct_of_total": 0.020717323535499977,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -14936,7 +15050,7 @@
       ],
       "total": 934135.559997,
       "rank": 67,
-      "pct_of_total": 0.019711013898598088,
+      "pct_of_total": 0.01965325325772078,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -15058,7 +15172,7 @@
       ],
       "total": 693857.215495,
       "rank": 68,
-      "pct_of_total": 0.014640946993077145,
+      "pct_of_total": 0.014598043543984099,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -15104,7 +15218,7 @@
       ],
       "total": 590000.0,
       "rank": 69,
-      "pct_of_total": 0.012449475962793045,
+      "pct_of_total": 0.012412994343232687,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15207,7 +15321,7 @@
       ],
       "total": 508472.98,
       "rank": 70,
-      "pct_of_total": 0.010729190071592792,
+      "pct_of_total": 0.010697749532926555,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -15272,7 +15386,7 @@
       ],
       "total": 364864.859994,
       "rank": 71,
-      "pct_of_total": 0.007698942888412122,
+      "pct_of_total": 0.007676382107033744,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15337,7 +15451,7 @@
       ],
       "total": 246283.78,
       "rank": 72,
-      "pct_of_total": 0.005196786439213237,
+      "pct_of_total": 0.005181557911813498,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15383,7 +15497,7 @@
       ],
       "total": 214400.0,
       "rank": 73,
-      "pct_of_total": 0.004524012960038692,
+      "pct_of_total": 0.00451075591048998,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15448,7 +15562,7 @@
       ],
       "total": 197108.109999,
       "rank": 74,
-      "pct_of_total": 0.004159140131362911,
+      "pct_of_total": 0.004146952295631989,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15513,7 +15627,7 @@
       ],
       "total": 83936.94,
       "rank": 75,
-      "pct_of_total": 0.0017711371473227151,
+      "pct_of_total": 0.0017659470532343415,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15578,7 +15692,7 @@
       ],
       "total": 61000.0,
       "rank": 76,
-      "pct_of_total": 0.001287149209712501,
+      "pct_of_total": 0.0012833773812494812,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15645,7 +15759,7 @@
       ],
       "total": 96350000.0,
       "rank": 10,
-      "pct_of_total": 2.0330627271442534,
+      "pct_of_total": 2.027105093170287,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -15.4,
@@ -15666,7 +15780,7 @@
         5310000.0,
         5900000.0,
         5900000.0,
-        0.0
+        1180000.0
       ],
       "products": [
         {
@@ -15684,9 +15798,9 @@
             5310000.0,
             5900000.0,
             5900000.0,
-            0.0
+            1180000.0
           ],
-          "total": 64015000.0
+          "total": 65195000.0
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -15708,13 +15822,13 @@
           "total": 1475000.0
         }
       ],
-      "total": 65490000.0,
+      "total": 66670000.0,
       "rank": 15,
-      "pct_of_total": 1.3818918318700277,
+      "pct_of_total": 1.4026683607852937,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 0.0,
-      "last_active_month": "November",
+      "last_active_month": "December*",
       "cls": "B"
     },
     {
@@ -15775,7 +15889,7 @@
       ],
       "total": 22596575.549955,
       "rank": 26,
-      "pct_of_total": 0.47680597313661316,
+      "pct_of_total": 0.47540875335257876,
       "product_count": 2,
       "status": "growing",
       "mom_pct": -10.2,
@@ -15840,7 +15954,7 @@
       ],
       "total": 21693294.413994998,
       "rank": 27,
-      "pct_of_total": 0.45774601247597174,
+      "pct_of_total": 0.4564046455033918,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -26.9,
@@ -15905,7 +16019,7 @@
       ],
       "total": 14407369.5,
       "rank": 29,
-      "pct_of_total": 0.3040071191141146,
+      "pct_of_total": 0.30311626458366636,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -50.0,
@@ -15970,7 +16084,7 @@
       ],
       "total": 14295729.719999999,
       "rank": 30,
-      "pct_of_total": 0.301651429694451,
+      "pct_of_total": 0.3007674782148193,
       "product_count": 2,
       "status": "growing",
       "mom_pct": null,
@@ -16016,7 +16130,7 @@
       ],
       "total": 13275000.0,
       "rank": 31,
-      "pct_of_total": 0.2801132091628435,
+      "pct_of_total": 0.27929237272273544,
       "product_count": 1,
       "status": "growing",
       "mom_pct": 0.0,
@@ -16081,7 +16195,7 @@
       ],
       "total": 8842050.044,
       "rank": 35,
-      "pct_of_total": 0.18657438895693418,
+      "pct_of_total": 0.18602765623517342,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -24.3,
@@ -16146,7 +16260,7 @@
       ],
       "total": 6495495.48,
       "rank": 40,
-      "pct_of_total": 0.1370601946520184,
+      "pct_of_total": 0.13665855703344662,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 1.7,
@@ -16211,7 +16325,7 @@
       ],
       "total": 6233500.0,
       "rank": 41,
-      "pct_of_total": 0.131531878667916,
+      "pct_of_total": 0.1311464410822728,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -16276,7 +16390,7 @@
       ],
       "total": 5027421.620994,
       "rank": 48,
-      "pct_of_total": 0.1060826519074421,
+      "pct_of_total": 0.10577179007193938,
       "product_count": 2,
       "status": "flat",
       "mom_pct": null,
@@ -16341,7 +16455,7 @@
       ],
       "total": 5023783.78,
       "rank": 49,
-      "pct_of_total": 0.106005890527762,
+      "pct_of_total": 0.10569525363180361,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -66.7,
@@ -16353,7 +16467,7 @@
     {
       "name": "Tepung Double Zero @25Kg/Sack",
       "category": "Bakery",
-      "total": 997801990.149513,
+      "total": 1004907215.3695129,
       "customer_count": 21
     },
     {
@@ -16395,7 +16509,7 @@
     {
       "name": "Pristine Classic Cooking Cream 1 Lt",
       "category": "Dairy",
-      "total": 104351748.83981602,
+      "total": 104946343.43981601,
       "customer_count": 7
     },
     {
@@ -16407,7 +16521,7 @@
     {
       "name": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
       "category": "Dry Goods",
-      "total": 100527598.50928502,
+      "total": 101554625.58927302,
       "customer_count": 10
     },
     {
@@ -16419,7 +16533,7 @@
     {
       "name": "English Breakfast@50TB/Box",
       "category": "Beverage",
-      "total": 85250561.37899601,
+      "total": 86192002.778986,
       "customer_count": 15
     },
     {
@@ -16623,14 +16737,20 @@
     {
       "name": "Chamomile Dream @50Tb/Box",
       "category": "Beverage",
-      "total": 11877833.299914999,
+      "total": 12373328.799914999,
       "customer_count": 11
     },
     {
       "name": "Java Ginger @50TB/Box",
       "category": "Beverage",
-      "total": 11811711.709929,
+      "total": 12356756.759924,
       "customer_count": 5
+    },
+    {
+      "name": "Tepung Easymix Fish n Chips 1kg/pack",
+      "category": "Flour Mip",
+      "total": 11319819.269641,
+      "customer_count": 1
     },
     {
       "name": "Artisan Pure Matcha (500Gr/Pack)",
@@ -16651,15 +16771,15 @@
       "customer_count": 1
     },
     {
-      "name": "Tepung Easymix Fish n Chips 1kg/pack",
-      "category": "Flour Mip",
-      "total": 10689188.669661,
-      "customer_count": 1
-    },
-    {
       "name": "Savis Earl Grey Tea 50 Tb Cover Alila",
       "category": "Beverage",
       "total": 10378378.239999998,
+      "customer_count": 1
+    },
+    {
+      "name": "Komi Teriyaki Sauce 1.9 L",
+      "category": "Other",
+      "total": 9878378.816,
       "customer_count": 1
     },
     {
@@ -16669,16 +16789,16 @@
       "customer_count": 3
     },
     {
-      "name": "Komi Teriyaki Sauce 1.9 L",
-      "category": "Other",
-      "total": 9648649.076,
-      "customer_count": 1
-    },
-    {
       "name": "Premium Hash Brown 5x2Kg",
       "category": "Frozen Fries",
       "total": 9117117.069981,
       "customer_count": 2
+    },
+    {
+      "name": "Pandanus Green Tea @50TB/Box",
+      "category": "Beverage",
+      "total": 8976891.973415999,
+      "customer_count": 3
     },
     {
       "name": "Arass Green Tea 100 Tb",
@@ -16703,12 +16823,6 @@
       "category": "Other",
       "total": 8590090.28,
       "customer_count": 5
-    },
-    {
-      "name": "Pandanus Green Tea @50TB/Box",
-      "category": "Beverage",
-      "total": 8431846.923421,
-      "customer_count": 3
     },
     {
       "name": "Premium Minced Beef (2.5kg/pack)",
@@ -16783,6 +16897,12 @@
       "customer_count": 1
     },
     {
+      "name": "Javanese Jasmine Tea @50TB/Box",
+      "category": "Beverage",
+      "total": 6854815.331986,
+      "customer_count": 9
+    },
+    {
       "name": "O Sole Pomodori Secchi Oilio Di Gir 960 Gr",
       "category": "Dry Goods",
       "total": 6792792.96,
@@ -16798,12 +16918,6 @@
       "name": "Earl Grey @50TB/Box",
       "category": "Beverage",
       "total": 6778702.8259769995,
-      "customer_count": 9
-    },
-    {
-      "name": "Javanese Jasmine Tea @50TB/Box",
-      "category": "Beverage",
-      "total": 6742315.331986,
       "customer_count": 9
     },
     {
@@ -16903,28 +17017,28 @@
       "customer_count": 2
     },
     {
+      "name": "Masterista Ice Shaken Lemon Tea 1000Gr",
+      "category": "Beverage",
+      "total": 3848689.9775999994,
+      "customer_count": 2
+    },
+    {
       "name": "Crr Rock'n Super Crispy Jakets Spicy Wedges 2.5Kg",
       "category": "Frozen Fries",
       "total": 3831081.15,
       "customer_count": 4
     },
     {
-      "name": "Masterista Ice Shaken Lemon Tea 1000Gr",
+      "name": "Manggo Tea @50TB/Box",
       "category": "Beverage",
-      "total": 3557760.9815999996,
-      "customer_count": 2
+      "total": 3641891.75,
+      "customer_count": 1
     },
     {
       "name": "Masterista Syrup Mojito 850 Ml",
       "category": "Beverage",
       "total": 3538288.3149940004,
       "customer_count": 2
-    },
-    {
-      "name": "Manggo Tea @50TB/Box",
-      "category": "Beverage",
-      "total": 3433783.65,
-      "customer_count": 1
     },
     {
       "name": "O Sole Doppio Concentrato Paste Tomato 2.2 Kg",
@@ -16945,16 +17059,16 @@
       "customer_count": 1
     },
     {
+      "name": "Masterista Ice Shaken Lychee Tea 1000Gr",
+      "category": "Beverage",
+      "total": 3211966.3016,
+      "customer_count": 2
+    },
+    {
       "name": "Claw Crab Meat,1lb can",
       "category": "Frozen Sea Food",
       "total": 3054054.0000000005,
       "customer_count": 1
-    },
-    {
-      "name": "Masterista Ice Shaken Lychee Tea 1000Gr",
-      "category": "Beverage",
-      "total": 3018493.904,
-      "customer_count": 2
     },
     {
       "name": "Masterista Japanese Koicha Powder 500 Gr",
@@ -17113,6 +17227,12 @@
       "customer_count": 1
     },
     {
+      "name": "Flavorista Coffee Classic 250 Gr",
+      "category": "Beverage",
+      "total": 1472000.0,
+      "customer_count": 1
+    },
+    {
       "name": "Arass English Breakfast Tea 125 Tb",
       "category": "Other",
       "total": 1378378.459992,
@@ -17147,12 +17267,6 @@
       "category": "Dairy",
       "total": 1152927.9496,
       "customer_count": 2
-    },
-    {
-      "name": "Flavorista Coffee Classic 250 Gr",
-      "category": "Beverage",
-      "total": 1152000.0,
-      "customer_count": 1
     },
     {
       "name": "Duck Peking whl (2.4 - 2.6 kg/pcs)",
@@ -17233,6 +17347,12 @@
       "customer_count": 1
     },
     {
+      "name": "Masterista Syrup Butterscotch 850 Ml",
+      "category": "Beverage",
+      "total": 495495.50000000006,
+      "customer_count": 1
+    },
+    {
       "name": "Premium Spicy Wedges 4x2.5 Kg",
       "category": "Frozen Fries",
       "total": 477477.479999,
@@ -17270,12 +17390,6 @@
     },
     {
       "name": "Masterista Cold Foam Sea Salt 500 Gr",
-      "category": "Beverage",
-      "total": 297297.30000000005,
-      "customer_count": 1
-    },
-    {
-      "name": "Masterista Syrup Butterscotch 850 Ml",
       "category": "Beverage",
       "total": 297297.30000000005,
       "customer_count": 1
@@ -17353,6 +17467,24 @@
       "customer_count": 4
     },
     {
+      "name": "Flavourista Syrup Vanilla 1000 Ml",
+      "category": "Beverage",
+      "total": 161935.14,
+      "customer_count": 1
+    },
+    {
+      "name": "Flavourista Syrup Strawberry 1000 Ml",
+      "category": "Beverage",
+      "total": 161935.14,
+      "customer_count": 1
+    },
+    {
+      "name": "Flavorista Red Velvet (1000Gr/Pack)",
+      "category": "Beverage",
+      "total": 155000.0,
+      "customer_count": 1
+    },
+    {
       "name": "Black Tea (BOP) @250gr/Pouch",
       "category": "Beverage",
       "total": 147655.859998,
@@ -17419,13 +17551,13 @@
       "customer_count": 2
     },
     {
-      "name": "Flavorista Thai Tea (1000Gr/Pack)",
+      "name": "Flavorista Chocolate base (1000Gr/Pack)",
       "category": "Beverage",
-      "total": 77500.0,
+      "total": 89500.0,
       "customer_count": 1
     },
     {
-      "name": "Flavorista Red Velvet (1000Gr/Pack)",
+      "name": "Flavorista Thai Tea (1000Gr/Pack)",
       "category": "Beverage",
       "total": 77500.0,
       "customer_count": 1
@@ -17620,7 +17752,7 @@
   "categories": [
     {
       "category": "Bakery",
-      "total": 1587689620.6547048
+      "total": 1594794845.8747048
     },
     {
       "category": "Frozen Meat",
@@ -17628,11 +17760,11 @@
     },
     {
       "category": "Beverage",
-      "total": 783777388.4093189
+      "total": 788118493.3828988
     },
     {
       "category": "Dairy",
-      "total": 362736109.5820141
+      "total": 363330704.1820141
     },
     {
       "category": "Frozen Fries",
@@ -17640,15 +17772,15 @@
     },
     {
       "category": "Other",
-      "total": 163867967.16517198
+      "total": 164097696.90517196
     },
     {
       "category": "Dry Goods",
-      "total": 129980450.52886201
+      "total": 131007477.60885002
     },
     {
       "category": "Flour Mip",
-      "total": 75843016.97966
+      "total": 76473647.57964
     },
     {
       "category": "Frozen Sea Food",
@@ -17659,22 +17791,22 @@
     {
       "cls": "A",
       "accs": 12,
-      "rev": 3781038627,
-      "pct": 79.78296525869548,
+      "rev": 3788270046,
+      "pct": 79.70131296913901,
       "strat": "Top tier — Protect & Grow"
     },
     {
       "cls": "B",
       "accs": 14,
-      "rev": 701812067,
-      "pct": 14.80880078086591,
+      "rev": 707499892,
+      "pct": 14.88507145314859,
       "strat": "Middle — Upsell"
     },
     {
       "cls": "C",
       "accs": 50,
-      "rev": 256304606,
-      "pct": 5.408233960438637,
+      "rev": 257313675,
+      "pct": 5.413615577712442,
       "strat": "Long tail — Review"
     }
   ],
@@ -17684,7 +17816,7 @@
       "name": "DISCOVERY KARTIKA PLAZA HOTEL",
       "cls": "A",
       "product_count": 5,
-      "total": 226276583
+      "total": 231681988
     },
     {
       "rank": 2,
@@ -17705,19 +17837,19 @@
       "name": "THE MAGANI HOTEL & SPA",
       "cls": "B",
       "product_count": 2,
-      "total": 65490000
+      "total": 66670000
     },
     {
       "rank": 5,
       "name": "COURTYARD SEMINYAK",
       "cls": "B",
       "product_count": 6,
-      "total": 63676124
+      "total": 66411259
     }
   ],
   "top_grower": {
     "name": "COURTYARD SEMINYAK",
     "mom_pct": 500.0,
-    "total": 63676124
+    "total": 66411259
   }
 }
