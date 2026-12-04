@@ -6,7 +6,7 @@ the Kuta-Seminyak dashboard.
 The company export is a flat transaction-level sheet covering every region/rep/customer in the
 business. This script filters it down to Lani's now-unstaffed accounts — the "Sales" column carries
 the literal placeholder "Vacant Hotel Kuta Seminyak" / "Vacant Hotel Seminyak Kuta" for that
-territory — aggregates by customer -> product -> month, and writes the same data.json shape
+territory (since 4 Dec 2026 the export lists them under "Dona") — aggregates by customer -> product -> month, and writes the same data.json shape
 build_dashboard.py already consumes.
 
 Usage:
@@ -61,7 +61,7 @@ def load_monthly_targets(project_root: Path) -> tuple[int, dict]:
 
 def is_target_rep(sales_value) -> bool:
     s = str(sales_value or '').strip().lower()
-    return ('vacant' in s and 'kuta' in s and 'seminyak' in s) or ('ronald' in s)
+    return ('vacant' in s and 'kuta' in s and 'seminyak' in s) or ('ronald' in s) or s == 'dona'
 
 
 def normalize_category(raw) -> str:
@@ -133,6 +133,9 @@ def main():
 
     target_rows = [r for r in rows if is_target_rep(r[col['Sales']])]
 
+    if not target_rows:
+        sys.exit(f"No rows matched the territory reps in {xlsx_path.name} - was the Sales name changed? Not overwriting data.json.")
+
     customers = {}
     for r in target_rows:
         b, y = r[col['bulan']], r[col['tahun']]
@@ -168,7 +171,7 @@ def main():
     out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False))
 
     print(f"Source: {xlsx_path.name}")
-    print(f"Filtered {len(target_rows):,} of {len(rows):,} rows (Vacant Hotel Kuta Seminyak / Seminyak Kuta / Ronald)")
+    print(f"Filtered {len(target_rows):,} of {len(rows):,} rows (Vacant Hotel Kuta Seminyak / Seminyak Kuta / Ronald / Dona)")
     print(f"Parsed {data['customer_count']} customers, {data['product_count']} products, "
           f"{n_months} months ({months[0]}-{months[-1]}) — all amounts pre-tax (DPP)")
     if data['partial_month']:
