@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:19:23",
+  "generated_at": "2026-12-21T09:09:42",
   "months": [
     "January",
     "February",
@@ -27,9 +27,9 @@
     425758759.4127422,
     408721739.6985279,
     262536999.203899,
-    161246663.981087
+    167089019.953473
   ],
-  "grand_total": 4887646661.448259,
+  "grand_total": 4893489017.420644,
   "run_rate": 365672499.4383897,
   "monthly_target": 1000000000,
   "target_progress_pct": 36.567249943838966,
@@ -48,16 +48,16 @@
     1000000000
   ],
   "current_month_target": 1000000000,
-  "current_month_actual": 161246663.981087,
-  "current_month_progress_pct": 16.1246663981087,
-  "current_month_elapsed_days": 19,
+  "current_month_actual": 167089019.953473,
+  "current_month_progress_pct": 16.7089019953473,
+  "current_month_elapsed_days": 21,
   "current_month_total_days": 31,
-  "current_month_estimated": 263086662.28493142,
-  "current_month_estimated_pct": 26.308666228493145,
+  "current_month_estimated": 246655219.9313173,
+  "current_month_estimated_pct": 24.66552199313173,
   "customer_count": 77,
   "product_count": 221,
-  "top5_pct_of_total": 60.825933695769066,
-  "top10_pct_of_total": 75.67486094365306,
+  "top5_pct_of_total": 60.815935928566724,
+  "top10_pct_of_total": 75.67311729347536,
   "customers": [
     {
       "name": "PADMA BALI RESORT",
@@ -69,7 +69,7 @@
         88924364.39998,
         187481726.60996997,
         101694638.39995,
-        68297370.249961,
+        68297370.24996099,
         137261077.79995,
         50108108.76997001,
         49025809.44997001,
@@ -649,7 +649,7 @@
       ],
       "total": 1136876922.399627,
       "rank": 1,
-      "pct_of_total": 23.260210918412806,
+      "pct_of_total": 23.23244046021941,
       "product_count": 30,
       "status": "declining",
       "mom_pct": -2.2,
@@ -670,7 +670,7 @@
         34185937.941552,
         48452638.649005,
         20967759.682499003,
-        13023853.500951001
+        13236930.080951001
       ],
       "products": [
         {
@@ -745,9 +745,9 @@
             2457000.0,
             409500.0,
             1183000.0,
-            273000.0
+            409500.0
           ],
-          "total": 17479000.0
+          "total": 17615500.0
         },
         {
           "name": "EQUAL Classic 100 Pcs/Pack",
@@ -1030,9 +1030,9 @@
             1225225.28,
             1914414.5,
             1301801.86,
-            842342.38
+            918918.96
           ],
-          "total": 10414414.876
+          "total": 10490991.456
         },
         {
           "name": "Savis Pure Bunga Telang 200 Gr",
@@ -1130,9 +1130,9 @@
           "total": 256756.769997
         }
       ],
-      "total": 826877247.2788112,
+      "total": 827090323.8588111,
       "rank": 2,
-      "pct_of_total": 16.91769689083456,
+      "pct_of_total": 16.901853072815726,
       "product_count": 24,
       "status": "declining",
       "mom_pct": -56.7,
@@ -1146,7 +1146,7 @@
         30508485.749825,
         22684158.79994,
         29104416.099920005,
-        56438137.87975,
+        56438137.879750006,
         53065424.349735,
         74499325.939652,
         70882078.89972001,
@@ -1385,25 +1385,6 @@
           "total": 20300000.0
         },
         {
-          "name": "Pure Green Tea @50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            2000000.0,
-            800000.0,
-            2000000.0,
-            1500000.0,
-            1500000.0,
-            1600000.0,
-            1500000.0,
-            2600000.0,
-            700000.0,
-            1100000.0,
-            1000000.0,
-            0.0
-          ],
-          "total": 16300000.0
-        },
-        {
           "name": "Australian Butter Unsalted",
           "category": "Bakery",
           "monthly": [
@@ -1421,6 +1402,25 @@
             0.0
           ],
           "total": 267567281.9982
+        },
+        {
+          "name": "Pure Green Tea @50TB/Box",
+          "category": "Beverage",
+          "monthly": [
+            2000000.0,
+            800000.0,
+            2000000.0,
+            1500000.0,
+            1500000.0,
+            1600000.0,
+            1500000.0,
+            2600000.0,
+            700000.0,
+            1100000.0,
+            1000000.0,
+            0.0
+          ],
+          "total": 16300000.0
         },
         {
           "name": "Peppermint Tea @50tb/Box",
@@ -1672,7 +1672,7 @@
       ],
       "total": 534020774.8676131,
       "rank": 3,
-      "pct_of_total": 10.925928403944349,
+      "pct_of_total": 10.912883894630568,
       "product_count": 27,
       "status": "flat",
       "mom_pct": -48.6,
@@ -1693,7 +1693,7 @@
         25189190.45994,
         25873875.319959998,
         14828829.26,
-        14828829.26
+        17531531.96
       ],
       "products": [
         {
@@ -1711,9 +1711,9 @@
             15675676.19994,
             10450450.79996,
             8108108.1,
-            8108108.1
+            10810810.8
           ],
-          "total": 137244146.39974
+          "total": 139946849.09974
         },
         {
           "name": "Tepung Ninja @25Kg/Sack",
@@ -1792,9 +1792,9 @@
           "total": 10378379.52
         }
       ],
-      "total": 241105411.979338,
+      "total": 243808114.679338,
       "rank": 4,
-      "pct_of_total": 4.932955032962551,
+      "pct_of_total": 4.98229614517147,
       "product_count": 5,
       "status": "flat",
       "mom_pct": -42.7,
@@ -1815,7 +1815,7 @@
         22543675.75,
         22439792.8652,
         19070234.289999,
-        8594027.05
+        8742675.7
       ],
       "products": [
         {
@@ -1928,9 +1928,9 @@
             8175675.75,
             7878378.45,
             5648648.7,
-            2527027.05
+            2675675.7
           ],
-          "total": 74225225.9
+          "total": 74373874.55000001
         },
         {
           "name": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
@@ -1952,9 +1952,9 @@
           "total": 85585.589999
         }
       ],
-      "total": 234076361.05059904,
+      "total": 234225009.700599,
       "rank": 5,
-      "pct_of_total": 4.789142449614798,
+      "pct_of_total": 4.786462355729551,
       "product_count": 7,
       "status": "flat",
       "mom_pct": -15.0,
@@ -1975,7 +1975,7 @@
         19037170.976379003,
         24408606.140782002,
         15430635.516185999,
-        9865906.258491999
+        10169329.676491998
       ],
       "products": [
         {
@@ -2259,9 +2259,9 @@
             2986486.05,
             3337837.35,
             2342342.0,
-            1346846.65
+            1463963.75
           ],
-          "total": 29337833.55
+          "total": 29454950.650000002
         },
         {
           "name": "MAMAS BELLY RIND ON SB OUT (SKIN ON) 3-5KG/PACK",
@@ -2335,9 +2335,9 @@
             2587964.1264,
             3499171.3908,
             2962270.4562,
-            1664054.1585
+            1850360.4765
           ],
-          "total": 28286369.805757
+          "total": 28472676.123757
         },
         {
           "name": "O Sole Doppio Concentrato Paste Tomato 2.2 Kg",
@@ -2625,9 +2625,9 @@
           "total": 151810.81
         }
       ],
-      "total": 209585278.012647,
+      "total": 209888701.43064702,
       "rank": 6,
-      "pct_of_total": 4.288061157648102,
+      "pct_of_total": 4.289142178176978,
       "product_count": 34,
       "status": "flat",
       "mom_pct": -36.8,
@@ -2648,7 +2648,7 @@
         18043799.3,
         42996709.859966,
         14630630.44,
-        5936198.1499809995
+        6289351.309977
       ],
       "products": [
         {
@@ -3027,9 +3027,9 @@
             0.0,
             1589189.219982,
             0.0,
-            706306.319992
+            1059459.479988
           ],
-          "total": 2295495.5399740003
+          "total": 2648648.69997
         },
         {
           "name": "Pure Olong Tea @50Tb/box",
@@ -3051,9 +3051,9 @@
           "total": 192054.059998
         }
       ],
-      "total": 164257652.54993698,
+      "total": 164610805.70993298,
       "rank": 7,
-      "pct_of_total": 3.360669539505251,
+      "pct_of_total": 3.3638740196192223,
       "product_count": 21,
       "status": "growing",
       "mom_pct": -66.0,
@@ -3074,7 +3074,7 @@
         4594594.369999,
         13710144.379937999,
         7675676.429876,
-        1967121.79997
+        2399554.279962
       ],
       "products": [
         {
@@ -3301,9 +3301,9 @@
             3243243.0,
             6270270.379942,
             6702703.439876,
-            1621621.79997
+            2054054.279962
           ],
-          "total": 67999997.019788
+          "total": 68432429.49978
         },
         {
           "name": "Premium Hash Brown 5x2Kg",
@@ -3610,9 +3610,9 @@
           "total": 21000.0
         }
       ],
-      "total": 129550120.34977102,
+      "total": 129982552.82976303,
       "rank": 8,
-      "pct_of_total": 2.6505623119528856,
+      "pct_of_total": 2.6562346899529117,
       "product_count": 28,
       "status": "declining",
       "mom_pct": -44.0,
@@ -3633,7 +3633,7 @@
         9335630.659969,
         12286892.159992,
         8862973.239992,
-        3334414.48
+        3516846.92
       ],
       "products": [
         {
@@ -3841,14 +3841,14 @@
             0.0,
             182432.44,
             0.0,
-            0.0
+            182432.44
           ],
-          "total": 820945.98
+          "total": 1003378.4199999999
         }
       ],
-      "total": 122180045.979728,
+      "total": 122362478.419728,
       "rank": 9,
-      "pct_of_total": 2.499772476260074,
+      "pct_of_total": 2.5005160527411427,
       "product_count": 11,
       "status": "flat",
       "mom_pct": -27.9,
@@ -3913,7 +3913,7 @@
       ],
       "total": 100190000.0,
       "rank": 10,
-      "pct_of_total": 2.0498617625176836,
+      "pct_of_total": 2.04741442441839,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -15.4,
@@ -4073,7 +4073,7 @@
       ],
       "total": 91420721.019845,
       "rank": 11,
-      "pct_of_total": 1.8704445585425382,
+      "pct_of_total": 1.8682114273556256,
       "product_count": 7,
       "status": "flat",
       "mom_pct": -67.6,
@@ -4094,7 +4094,7 @@
         8159279.269987,
         6107819.829987001,
         9502432.5,
-        2068468.48
+        2585585.6
       ],
       "products": [
         {
@@ -4112,9 +4112,9 @@
             3244144.149987,
             4019819.829987,
             4654054.08,
-            2068468.48
+            2585585.6
           ],
-          "total": 47675675.78983899
+          "total": 48192792.909839
         },
         {
           "name": "Tepung Hime @25Kg/Sack",
@@ -4269,9 +4269,9 @@
           "total": 243243.3
         }
       ],
-      "total": 90047342.409839,
+      "total": 90564459.529839,
       "rank": 12,
-      "pct_of_total": 1.8423455836137932,
+      "pct_of_total": 1.8507134522512014,
       "product_count": 9,
       "status": "flat",
       "mom_pct": 55.6,
@@ -4583,7 +4583,7 @@
       ],
       "total": 83940837.97927698,
       "rank": 13,
-      "pct_of_total": 1.717408065549576,
+      "pct_of_total": 1.7153576452394323,
       "product_count": 15,
       "status": "declining",
       "mom_pct": 9.1,
@@ -4800,7 +4800,7 @@
       ],
       "total": 75259768.03195599,
       "rank": 14,
-      "pct_of_total": 1.5397955958145255,
+      "pct_of_total": 1.537957227737386,
       "product_count": 10,
       "status": "flat",
       "mom_pct": -11.5,
@@ -4813,7 +4813,7 @@
         2353603.499975,
         6342342.149945,
         6233333.139946,
-        8150900.599925,
+        8150900.599924998,
         8408558.269918,
         9786035.749909999,
         9092341.999915,
@@ -4821,7 +4821,7 @@
         376576.559996,
         470720.699995,
         2824324.19997,
-        6602117.019959999
+        6876891.799959999
       ],
       "products": [
         {
@@ -4858,9 +4858,9 @@
             0.0,
             0.0,
             0.0,
-            1099099.12
+            1373873.9
           ],
-          "total": 1099099.12
+          "total": 1373873.9
         },
         {
           "name": "English Breakfast@50TB/Box",
@@ -4977,9 +4977,9 @@
           "total": 3641891.75
         }
       ],
-      "total": 70278240.939365,
+      "total": 70553015.719365,
       "rank": 15,
-      "pct_of_total": 1.4378748262162806,
+      "pct_of_total": 1.4417732515225603,
       "product_count": 8,
       "status": "declining",
       "mom_pct": 500.0,
@@ -5044,7 +5044,7 @@
       ],
       "total": 68440000.0,
       "rank": 16,
-      "pct_of_total": 1.400264886981837,
+      "pct_of_total": 1.398593105172119,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 0.0,
@@ -5128,7 +5128,7 @@
       ],
       "total": 67571497.19998,
       "rank": 17,
-      "pct_of_total": 1.3824955419334237,
+      "pct_of_total": 1.38084497501533,
       "product_count": 3,
       "status": "flat",
       "mom_pct": -45.1,
@@ -5554,7 +5554,7 @@
       ],
       "total": 60193163.629605,
       "rank": 18,
-      "pct_of_total": 1.2315367251152554,
+      "pct_of_total": 1.2300663885280936,
       "product_count": 21,
       "status": "flat",
       "mom_pct": -70.9,
@@ -5657,7 +5657,7 @@
       ],
       "total": 55011990.42,
       "rank": 19,
-      "pct_of_total": 1.125531247050076,
+      "pct_of_total": 1.124187470824177,
       "product_count": 4,
       "status": "growing",
       "mom_pct": -34.3,
@@ -6045,7 +6045,7 @@
       ],
       "total": 52536955.631837994,
       "rank": 20,
-      "pct_of_total": 1.0748926686175542,
+      "pct_of_total": 1.0736093499915567,
       "product_count": 19,
       "status": "declining",
       "mom_pct": null,
@@ -6528,7 +6528,7 @@
       ],
       "total": 47304369.88968801,
       "rank": 21,
-      "pct_of_total": 0.9678353032923874,
+      "pct_of_total": 0.9666798008800298,
       "product_count": 24,
       "status": "flat",
       "mom_pct": -52.2,
@@ -6549,7 +6549,7 @@
         3772657.64,
         4295180.179997,
         2977477.479999,
-        2006891.89
+        2277162.16
       ],
       "products": [
         {
@@ -6567,9 +6567,9 @@
             3657657.64,
             2657657.65,
             2432432.43,
-            1891891.89
+            2162162.16
           ],
-          "total": 31279279.150000002
+          "total": 31549549.42
         },
         {
           "name": "Pickled Gherkins (2kg/pack)",
@@ -6743,9 +6743,9 @@
           "total": 540540.55
         }
       ],
-      "total": 43490973.75998999,
+      "total": 43761244.02998999,
       "rank": 22,
-      "pct_of_total": 0.8898141942834954,
+      "pct_of_total": 0.894274900264444,
       "product_count": 10,
       "status": "flat",
       "mom_pct": -30.7,
@@ -7076,7 +7076,7 @@
       ],
       "total": 35390388.387999,
       "rank": 23,
-      "pct_of_total": 0.7240782904202913,
+      "pct_of_total": 0.7232138104736824,
       "product_count": 16,
       "status": "declining",
       "mom_pct": -45.9,
@@ -7559,7 +7559,7 @@
       ],
       "total": 30436137.619745,
       "rank": 24,
-      "pct_of_total": 0.6227155874382798,
+      "pct_of_total": 0.621972124825323,
       "product_count": 24,
       "status": "flat",
       "mom_pct": 9.6,
@@ -7624,7 +7624,7 @@
       ],
       "total": 28107960.0,
       "rank": 25,
-      "pct_of_total": 0.5750816690924897,
+      "pct_of_total": 0.574395076803824,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -7689,7 +7689,7 @@
       ],
       "total": 24144953.919951998,
       "rank": 26,
-      "pct_of_total": 0.493999578782923,
+      "pct_of_total": 0.49340979072389524,
       "product_count": 2,
       "status": "growing",
       "mom_pct": -10.2,
@@ -7754,7 +7754,7 @@
       ],
       "total": 22613094.413994998,
       "rank": 27,
-      "pct_of_total": 0.4626581252764803,
+      "pct_of_total": 0.4621057559032665,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -26.9,
@@ -7817,25 +7817,6 @@
           "total": 2289189.209979
         },
         {
-          "name": "Pure Green Tea @50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            384108.119996,
-            96027.029999,
-            288081.089997,
-            192054.059998,
-            192054.059998,
-            96027.029999,
-            384108.119996,
-            192054.059998,
-            384108.119996,
-            0.0,
-            192054.059998,
-            0.0
-          ],
-          "total": 2400675.749975
-        },
-        {
           "name": "English Breakfast@50TB/Box",
           "category": "Beverage",
           "monthly": [
@@ -7853,6 +7834,25 @@
             0.0
           ],
           "total": 5185459.619946
+        },
+        {
+          "name": "Pure Green Tea @50TB/Box",
+          "category": "Beverage",
+          "monthly": [
+            384108.119996,
+            96027.029999,
+            288081.089997,
+            192054.059998,
+            192054.059998,
+            96027.029999,
+            384108.119996,
+            192054.059998,
+            384108.119996,
+            0.0,
+            192054.059998,
+            0.0
+          ],
+          "total": 2400675.749975
         },
         {
           "name": "Chamomile Dream @50Tb/Box",
@@ -7895,7 +7895,7 @@
       ],
       "total": 17783432.719846,
       "rank": 28,
-      "pct_of_total": 0.3638444828697291,
+      "pct_of_total": 0.363410087496623,
       "product_count": 6,
       "status": "declining",
       "mom_pct": null,
@@ -7960,7 +7960,7 @@
       ],
       "total": 16077729.719999999,
       "rank": 29,
-      "pct_of_total": 0.3289462359628919,
+      "pct_of_total": 0.3285535057453662,
       "product_count": 2,
       "status": "growing",
       "mom_pct": null,
@@ -8025,7 +8025,7 @@
       ],
       "total": 14407369.5,
       "rank": 30,
-      "pct_of_total": 0.29477109328788814,
+      "pct_of_total": 0.2944191649089287,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -50.0,
@@ -8071,7 +8071,7 @@
       ],
       "total": 13275000.0,
       "rank": 31,
-      "pct_of_total": 0.27160310307837354,
+      "pct_of_total": 0.2712788350549369,
       "product_count": 1,
       "status": "growing",
       "mom_pct": 0.0,
@@ -8174,7 +8174,7 @@
       ],
       "total": 13222435.82,
       "rank": 32,
-      "pct_of_total": 0.2705276534061498,
+      "pct_of_total": 0.27020466936634796,
       "product_count": 4,
       "status": "flat",
       "mom_pct": -33.3,
@@ -8296,7 +8296,7 @@
       ],
       "total": 11557229.999806002,
       "rank": 33,
-      "pct_of_total": 0.23645796843222455,
+      "pct_of_total": 0.23617566032462078,
       "product_count": 5,
       "status": "growing",
       "mom_pct": -42.9,
@@ -8361,7 +8361,7 @@
       ],
       "total": 9070950.044,
       "rank": 34,
-      "pct_of_total": 0.18558931674721726,
+      "pct_of_total": 0.185367740924885,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -24.3,
@@ -8464,7 +8464,7 @@
       ],
       "total": 8854493.867537001,
       "rank": 35,
-      "pct_of_total": 0.1811606787654598,
+      "pct_of_total": 0.18094439031160228,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -8510,7 +8510,7 @@
       ],
       "total": 8555000.0,
       "rank": 36,
-      "pct_of_total": 0.17503311087272963,
+      "pct_of_total": 0.17482413814651487,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -8651,7 +8651,7 @@
       ],
       "total": 7492054.259994999,
       "rank": 37,
-      "pct_of_total": 0.15328551302796153,
+      "pct_of_total": 0.15310250484518423,
       "product_count": 6,
       "status": "churned",
       "mom_pct": null,
@@ -8672,7 +8672,7 @@
         2421622.0,
         1297297.4599839998,
         0.0,
-        0.0
+        259459.5
       ],
       "products": [
         {
@@ -8690,9 +8690,9 @@
             302702.75,
             0.0,
             0.0,
-            0.0
+            259459.5
           ],
-          "total": 1297297.5
+          "total": 1556757.0
         },
         {
           "name": "Arass Green Tea 100 Tb",
@@ -8733,13 +8733,13 @@
           "total": 864864.959984
         }
       ],
-      "total": 6789190.209984,
+      "total": 7048649.709984,
       "rank": 38,
-      "pct_of_total": 0.13890509441965868,
+      "pct_of_total": 0.14404139224367443,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
-      "last_active_month": "October",
+      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -8857,7 +8857,7 @@
       ],
       "total": 6754144.159984,
       "rank": 39,
-      "pct_of_total": 0.13818806120454455,
+      "pct_of_total": 0.13802307792945875,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -8922,7 +8922,7 @@
       ],
       "total": 6495495.48,
       "rank": 40,
-      "pct_of_total": 0.13289617539732956,
+      "pct_of_total": 0.13273751012572568,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 1.7,
@@ -8987,7 +8987,7 @@
       ],
       "total": 6233500.0,
       "rank": 41,
-      "pct_of_total": 0.1275358149181952,
+      "pct_of_total": 0.12738354940225605,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -9204,7 +9204,7 @@
       ],
       "total": 6177103.69899,
       "rank": 42,
-      "pct_of_total": 0.1263819610307031,
+      "pct_of_total": 0.12623107310550272,
       "product_count": 10,
       "status": "flat",
       "mom_pct": -63.4,
@@ -9307,7 +9307,7 @@
       ],
       "total": 6166666.599959999,
       "rank": 43,
-      "pct_of_total": 0.1261684206552843,
+      "pct_of_total": 0.12601778767678623,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -9391,7 +9391,7 @@
       ],
       "total": 5877112.669939,
       "rank": 44,
-      "pct_of_total": 0.1202442213406145,
+      "pct_of_total": 0.12010066128720616,
       "product_count": 3,
       "status": "declining",
       "mom_pct": null,
@@ -9703,7 +9703,7 @@
       ],
       "total": 5683013.51,
       "rank": 45,
-      "pct_of_total": 0.1162730021960316,
+      "pct_of_total": 0.11613418339693166,
       "product_count": 15,
       "status": "churned",
       "mom_pct": null,
@@ -9768,7 +9768,7 @@
       ],
       "total": 5256321.620994,
       "rank": 46,
-      "pct_of_total": 0.10754299533257378,
+      "pct_of_total": 0.10741459932333934,
       "product_count": 2,
       "status": "flat",
       "mom_pct": null,
@@ -9890,7 +9890,7 @@
       ],
       "total": 5141670.24,
       "rank": 47,
-      "pct_of_total": 0.10519725741542192,
+      "pct_of_total": 0.10507166199200284,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -9936,7 +9936,7 @@
       ],
       "total": 5045045.0,
       "rank": 48,
-      "pct_of_total": 0.10322032973032265,
+      "pct_of_total": 0.1030970945687182,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -10001,7 +10001,7 @@
       ],
       "total": 5023783.78,
       "rank": 49,
-      "pct_of_total": 0.1027853306096272,
+      "pct_of_total": 0.10266261479520056,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -66.7,
@@ -10104,7 +10104,7 @@
       ],
       "total": 4565315.109972,
       "rank": 50,
-      "pct_of_total": 0.09340517893777639,
+      "pct_of_total": 0.09329366212368402,
       "product_count": 4,
       "status": "flat",
       "mom_pct": -4.8,
@@ -10169,7 +10169,7 @@
       ],
       "total": 4554054.000000001,
       "rank": 51,
-      "pct_of_total": 0.09317477950933933,
+      "pct_of_total": 0.09306353777003962,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -10329,7 +10329,7 @@
       ],
       "total": 4478891.95,
       "rank": 52,
-      "pct_of_total": 0.09163698319945368,
+      "pct_of_total": 0.09152757744127568,
       "product_count": 7,
       "status": "churned",
       "mom_pct": -100.0,
@@ -10470,7 +10470,7 @@
       ],
       "total": 4177855.8299670005,
       "rank": 53,
-      "pct_of_total": 0.08547786121530028,
+      "pct_of_total": 0.0853758088573201,
       "product_count": 6,
       "status": "growing",
       "mom_pct": -86.1,
@@ -10630,7 +10630,7 @@
       ],
       "total": 3886477.439991,
       "rank": 54,
-      "pct_of_total": 0.07951633391680972,
+      "pct_of_total": 0.07942139904994741,
       "product_count": 7,
       "status": "flat",
       "mom_pct": null,
@@ -10752,7 +10752,7 @@
       ],
       "total": 2987873.919899,
       "rank": 55,
-      "pct_of_total": 0.06113113583815534,
+      "pct_of_total": 0.061058151132295936,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -10855,7 +10855,7 @@
       ],
       "total": 2605855.749998,
       "rank": 56,
-      "pct_of_total": 0.05331514183608883,
+      "pct_of_total": 0.0532514886765097,
       "product_count": 4,
       "status": "churned",
       "mom_pct": -100.0,
@@ -10876,7 +10876,7 @@
         0.0,
         0.0,
         0.0,
-        2235495.610774
+        2420360.485172
       ],
       "products": [
         {
@@ -10894,14 +10894,14 @@
             0.0,
             0.0,
             0.0,
-            2235495.610774
+            2420360.485172
           ],
-          "total": 2235495.610774
+          "total": 2420360.485172
         }
       ],
-      "total": 2235495.610774,
+      "total": 2420360.485172,
       "rank": 57,
-      "pct_of_total": 0.04573766815851619,
+      "pct_of_total": 0.04946083411152256,
       "product_count": 1,
       "status": "flat",
       "mom_pct": null,
@@ -10985,7 +10985,7 @@
       ],
       "total": 2220270.33,
       "rank": 58,
-      "pct_of_total": 0.04542616280985646,
+      "pct_of_total": 0.045371928333667814,
       "product_count": 3,
       "status": "churned",
       "mom_pct": null,
@@ -11050,7 +11050,7 @@
       ],
       "total": 2220000.0,
       "rank": 59,
-      "pct_of_total": 0.04542063192723083,
+      "pct_of_total": 0.045366404054384926,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -11134,7 +11134,7 @@
       ],
       "total": 2051801.75,
       "rank": 60,
-      "pct_of_total": 0.04197933877225139,
+      "pct_of_total": 0.04192921947297031,
       "product_count": 3,
       "status": "growing",
       "mom_pct": -25.0,
@@ -11237,7 +11237,7 @@
       ],
       "total": 2043810.799999,
       "rank": 61,
-      "pct_of_total": 0.04181584598002422,
+      "pct_of_total": 0.04176592187543709,
       "product_count": 4,
       "status": "growing",
       "mom_pct": 10.4,
@@ -11283,7 +11283,7 @@
       ],
       "total": 1968000.0,
       "rank": 62,
-      "pct_of_total": 0.0402647764111668,
+      "pct_of_total": 0.04021670413469799,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -11500,7 +11500,7 @@
       ],
       "total": 1963396.399998,
       "rank": 63,
-      "pct_of_total": 0.04017058793313479,
+      "pct_of_total": 0.040122628108663974,
       "product_count": 10,
       "status": "churned",
       "mom_pct": -100.0,
@@ -11660,7 +11660,7 @@
       ],
       "total": 1929306.32,
       "rank": 64,
-      "pct_of_total": 0.03947311361963974,
+      "pct_of_total": 0.039425986512521834,
       "product_count": 7,
       "status": "flat",
       "mom_pct": 18.5,
@@ -11877,7 +11877,7 @@
       ],
       "total": 1477600.019999,
       "rank": 65,
-      "pct_of_total": 0.0302313183081277,
+      "pct_of_total": 0.030195225017135983,
       "product_count": 10,
       "status": "churned",
       "mom_pct": null,
@@ -11942,7 +11942,7 @@
       ],
       "total": 1432432.44,
       "rank": 66,
-      "pct_of_total": 0.02930720117921854,
+      "pct_of_total": 0.02927221119533716,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12083,7 +12083,7 @@
       ],
       "total": 984711.71,
       "rank": 67,
-      "pct_of_total": 0.020146949610064895,
+      "pct_of_total": 0.020122896086911854,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -12224,7 +12224,7 @@
       ],
       "total": 934135.559997,
       "rank": 68,
-      "pct_of_total": 0.019112174522865493,
+      "pct_of_total": 0.019089356421798664,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -12346,7 +12346,7 @@
       ],
       "total": 693857.215495,
       "rank": 69,
-      "pct_of_total": 0.014196141078852108,
+      "pct_of_total": 0.014179192249638109,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -12449,7 +12449,7 @@
       ],
       "total": 630972.98,
       "rank": 70,
-      "pct_of_total": 0.012909545711985578,
+      "pct_of_total": 0.012894132954089792,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -12495,7 +12495,7 @@
       ],
       "total": 590000.0,
       "rank": 71,
-      "pct_of_total": 0.01207124902570549,
+      "pct_of_total": 0.01205683711355275,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12560,7 +12560,7 @@
       ],
       "total": 364864.859994,
       "rank": 72,
-      "pct_of_total": 0.007465041670706344,
+      "pct_of_total": 0.007456129127808284,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12625,7 +12625,7 @@
       ],
       "total": 246283.78,
       "rank": 73,
-      "pct_of_total": 0.005038903117579772,
+      "pct_of_total": 0.005032887151135696,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12671,7 +12671,7 @@
       ],
       "total": 214400.0,
       "rank": 74,
-      "pct_of_total": 0.004386569137476708,
+      "pct_of_total": 0.00438133199516222,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12736,7 +12736,7 @@
       ],
       "total": 197108.109999,
       "rank": 75,
-      "pct_of_total": 0.004032781492854372,
+      "pct_of_total": 0.004027966739013867,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12761,25 +12761,6 @@
       ],
       "products": [
         {
-          "name": "Pristine Classic Cooking Cream 1 Lt",
-          "category": "Dairy",
-          "monthly": [
-            72000.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 72000.0
-        },
-        {
           "name": "Crr Rock'n Super Crispy Jakets Spicy Wedges 250 Gr - Sample",
           "category": "Other",
           "monthly": [
@@ -12797,11 +12778,30 @@
             0.0
           ],
           "total": 11936.94
+        },
+        {
+          "name": "Pristine Classic Cooking Cream 1 Lt",
+          "category": "Dairy",
+          "monthly": [
+            72000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 72000.0
         }
       ],
       "total": 83936.94,
       "rank": 76,
-      "pct_of_total": 0.0017173283138910175,
+      "pct_of_total": 0.0017152779887966954,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12866,7 +12866,7 @@
       ],
       "total": 61000.0,
       "rank": 77,
-      "pct_of_total": 0.0012480443907932797,
+      "pct_of_total": 0.0012465543456385048,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12933,7 +12933,7 @@
       ],
       "total": 28107960.0,
       "rank": 25,
-      "pct_of_total": 0.5750816690924897,
+      "pct_of_total": 0.574395076803824,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -13036,7 +13036,7 @@
       ],
       "total": 8854493.867537001,
       "rank": 35,
-      "pct_of_total": 0.1811606787654598,
+      "pct_of_total": 0.18094439031160228,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -13082,7 +13082,7 @@
       ],
       "total": 8555000.0,
       "rank": 36,
-      "pct_of_total": 0.17503311087272963,
+      "pct_of_total": 0.17482413814651487,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -13223,7 +13223,7 @@
       ],
       "total": 7492054.259994999,
       "rank": 37,
-      "pct_of_total": 0.15328551302796153,
+      "pct_of_total": 0.15310250484518423,
       "product_count": 6,
       "status": "churned",
       "mom_pct": null,
@@ -13244,7 +13244,7 @@
         2421622.0,
         1297297.4599839998,
         0.0,
-        0.0
+        259459.5
       ],
       "products": [
         {
@@ -13262,9 +13262,9 @@
             302702.75,
             0.0,
             0.0,
-            0.0
+            259459.5
           ],
-          "total": 1297297.5
+          "total": 1556757.0
         },
         {
           "name": "Arass Green Tea 100 Tb",
@@ -13305,13 +13305,13 @@
           "total": 864864.959984
         }
       ],
-      "total": 6789190.209984,
+      "total": 7048649.709984,
       "rank": 38,
-      "pct_of_total": 0.13890509441965868,
+      "pct_of_total": 0.14404139224367443,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
-      "last_active_month": "October",
+      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -13429,7 +13429,7 @@
       ],
       "total": 6754144.159984,
       "rank": 39,
-      "pct_of_total": 0.13818806120454455,
+      "pct_of_total": 0.13802307792945875,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -13532,7 +13532,7 @@
       ],
       "total": 6166666.599959999,
       "rank": 43,
-      "pct_of_total": 0.1261684206552843,
+      "pct_of_total": 0.12601778767678623,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -13844,7 +13844,7 @@
       ],
       "total": 5683013.51,
       "rank": 45,
-      "pct_of_total": 0.1162730021960316,
+      "pct_of_total": 0.11613418339693166,
       "product_count": 15,
       "status": "churned",
       "mom_pct": null,
@@ -13966,7 +13966,7 @@
       ],
       "total": 5141670.24,
       "rank": 47,
-      "pct_of_total": 0.10519725741542192,
+      "pct_of_total": 0.10507166199200284,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -14012,7 +14012,7 @@
       ],
       "total": 5045045.0,
       "rank": 48,
-      "pct_of_total": 0.10322032973032265,
+      "pct_of_total": 0.1030970945687182,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -14077,7 +14077,7 @@
       ],
       "total": 4554054.000000001,
       "rank": 51,
-      "pct_of_total": 0.09317477950933933,
+      "pct_of_total": 0.09306353777003962,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -14237,7 +14237,7 @@
       ],
       "total": 4478891.95,
       "rank": 52,
-      "pct_of_total": 0.09163698319945368,
+      "pct_of_total": 0.09152757744127568,
       "product_count": 7,
       "status": "churned",
       "mom_pct": -100.0,
@@ -14359,7 +14359,7 @@
       ],
       "total": 2987873.919899,
       "rank": 55,
-      "pct_of_total": 0.06113113583815534,
+      "pct_of_total": 0.061058151132295936,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -14462,7 +14462,7 @@
       ],
       "total": 2605855.749998,
       "rank": 56,
-      "pct_of_total": 0.05331514183608883,
+      "pct_of_total": 0.0532514886765097,
       "product_count": 4,
       "status": "churned",
       "mom_pct": -100.0,
@@ -14546,7 +14546,7 @@
       ],
       "total": 2220270.33,
       "rank": 58,
-      "pct_of_total": 0.04542616280985646,
+      "pct_of_total": 0.045371928333667814,
       "product_count": 3,
       "status": "churned",
       "mom_pct": null,
@@ -14611,7 +14611,7 @@
       ],
       "total": 2220000.0,
       "rank": 59,
-      "pct_of_total": 0.04542063192723083,
+      "pct_of_total": 0.045366404054384926,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -14657,7 +14657,7 @@
       ],
       "total": 1968000.0,
       "rank": 62,
-      "pct_of_total": 0.0402647764111668,
+      "pct_of_total": 0.04021670413469799,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -14874,7 +14874,7 @@
       ],
       "total": 1963396.399998,
       "rank": 63,
-      "pct_of_total": 0.04017058793313479,
+      "pct_of_total": 0.040122628108663974,
       "product_count": 10,
       "status": "churned",
       "mom_pct": -100.0,
@@ -15091,7 +15091,7 @@
       ],
       "total": 1477600.019999,
       "rank": 65,
-      "pct_of_total": 0.0302313183081277,
+      "pct_of_total": 0.030195225017135983,
       "product_count": 10,
       "status": "churned",
       "mom_pct": null,
@@ -15156,7 +15156,7 @@
       ],
       "total": 1432432.44,
       "rank": 66,
-      "pct_of_total": 0.02930720117921854,
+      "pct_of_total": 0.02927221119533716,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15297,7 +15297,7 @@
       ],
       "total": 984711.71,
       "rank": 67,
-      "pct_of_total": 0.020146949610064895,
+      "pct_of_total": 0.020122896086911854,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -15438,7 +15438,7 @@
       ],
       "total": 934135.559997,
       "rank": 68,
-      "pct_of_total": 0.019112174522865493,
+      "pct_of_total": 0.019089356421798664,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -15560,7 +15560,7 @@
       ],
       "total": 693857.215495,
       "rank": 69,
-      "pct_of_total": 0.014196141078852108,
+      "pct_of_total": 0.014179192249638109,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -15663,7 +15663,7 @@
       ],
       "total": 630972.98,
       "rank": 70,
-      "pct_of_total": 0.012909545711985578,
+      "pct_of_total": 0.012894132954089792,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -15709,7 +15709,7 @@
       ],
       "total": 590000.0,
       "rank": 71,
-      "pct_of_total": 0.01207124902570549,
+      "pct_of_total": 0.01205683711355275,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15774,7 +15774,7 @@
       ],
       "total": 364864.859994,
       "rank": 72,
-      "pct_of_total": 0.007465041670706344,
+      "pct_of_total": 0.007456129127808284,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15839,7 +15839,7 @@
       ],
       "total": 246283.78,
       "rank": 73,
-      "pct_of_total": 0.005038903117579772,
+      "pct_of_total": 0.005032887151135696,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15885,7 +15885,7 @@
       ],
       "total": 214400.0,
       "rank": 74,
-      "pct_of_total": 0.004386569137476708,
+      "pct_of_total": 0.00438133199516222,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15950,7 +15950,7 @@
       ],
       "total": 197108.109999,
       "rank": 75,
-      "pct_of_total": 0.004032781492854372,
+      "pct_of_total": 0.004027966739013867,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15975,25 +15975,6 @@
       ],
       "products": [
         {
-          "name": "Pristine Classic Cooking Cream 1 Lt",
-          "category": "Dairy",
-          "monthly": [
-            72000.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 72000.0
-        },
-        {
           "name": "Crr Rock'n Super Crispy Jakets Spicy Wedges 250 Gr - Sample",
           "category": "Other",
           "monthly": [
@@ -16011,11 +15992,30 @@
             0.0
           ],
           "total": 11936.94
+        },
+        {
+          "name": "Pristine Classic Cooking Cream 1 Lt",
+          "category": "Dairy",
+          "monthly": [
+            72000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 72000.0
         }
       ],
       "total": 83936.94,
       "rank": 76,
-      "pct_of_total": 0.0017173283138910175,
+      "pct_of_total": 0.0017152779887966954,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -16080,7 +16080,7 @@
       ],
       "total": 61000.0,
       "rank": 77,
-      "pct_of_total": 0.0012480443907932797,
+      "pct_of_total": 0.0012465543456385048,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -16147,7 +16147,7 @@
       ],
       "total": 100190000.0,
       "rank": 10,
-      "pct_of_total": 2.0498617625176836,
+      "pct_of_total": 2.04741442441839,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -15.4,
@@ -16212,7 +16212,7 @@
       ],
       "total": 68440000.0,
       "rank": 16,
-      "pct_of_total": 1.400264886981837,
+      "pct_of_total": 1.398593105172119,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 0.0,
@@ -16277,7 +16277,7 @@
       ],
       "total": 24144953.919951998,
       "rank": 26,
-      "pct_of_total": 0.493999578782923,
+      "pct_of_total": 0.49340979072389524,
       "product_count": 2,
       "status": "growing",
       "mom_pct": -10.2,
@@ -16342,7 +16342,7 @@
       ],
       "total": 22613094.413994998,
       "rank": 27,
-      "pct_of_total": 0.4626581252764803,
+      "pct_of_total": 0.4621057559032665,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -26.9,
@@ -16407,7 +16407,7 @@
       ],
       "total": 16077729.719999999,
       "rank": 29,
-      "pct_of_total": 0.3289462359628919,
+      "pct_of_total": 0.3285535057453662,
       "product_count": 2,
       "status": "growing",
       "mom_pct": null,
@@ -16472,7 +16472,7 @@
       ],
       "total": 14407369.5,
       "rank": 30,
-      "pct_of_total": 0.29477109328788814,
+      "pct_of_total": 0.2944191649089287,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -50.0,
@@ -16518,7 +16518,7 @@
       ],
       "total": 13275000.0,
       "rank": 31,
-      "pct_of_total": 0.27160310307837354,
+      "pct_of_total": 0.2712788350549369,
       "product_count": 1,
       "status": "growing",
       "mom_pct": 0.0,
@@ -16583,7 +16583,7 @@
       ],
       "total": 9070950.044,
       "rank": 34,
-      "pct_of_total": 0.18558931674721726,
+      "pct_of_total": 0.185367740924885,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -24.3,
@@ -16648,7 +16648,7 @@
       ],
       "total": 6495495.48,
       "rank": 40,
-      "pct_of_total": 0.13289617539732956,
+      "pct_of_total": 0.13273751012572568,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 1.7,
@@ -16713,7 +16713,7 @@
       ],
       "total": 6233500.0,
       "rank": 41,
-      "pct_of_total": 0.1275358149181952,
+      "pct_of_total": 0.12738354940225605,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -16778,7 +16778,7 @@
       ],
       "total": 5256321.620994,
       "rank": 46,
-      "pct_of_total": 0.10754299533257378,
+      "pct_of_total": 0.10741459932333934,
       "product_count": 2,
       "status": "flat",
       "mom_pct": null,
@@ -16843,7 +16843,7 @@
       ],
       "total": 5023783.78,
       "rank": 49,
-      "pct_of_total": 0.1027853306096272,
+      "pct_of_total": 0.10266261479520056,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -66.7,
@@ -16864,7 +16864,7 @@
         0.0,
         0.0,
         0.0,
-        2235495.610774
+        2420360.485172
       ],
       "products": [
         {
@@ -16882,14 +16882,14 @@
             0.0,
             0.0,
             0.0,
-            2235495.610774
+            2420360.485172
           ],
-          "total": 2235495.610774
+          "total": 2420360.485172
         }
       ],
-      "total": 2235495.610774,
+      "total": 2420360.485172,
       "rank": 57,
-      "pct_of_total": 0.04573766815851619,
+      "pct_of_total": 0.04946083411152256,
       "product_count": 1,
       "status": "flat",
       "mom_pct": null,
@@ -16901,7 +16901,7 @@
     {
       "name": "Tepung Double Zero @25Kg/Sack",
       "category": "Bakery",
-      "total": 1044151990.5594902,
+      "total": 1047642080.6494901,
       "customer_count": 22
     },
     {
@@ -16937,7 +16937,7 @@
     {
       "name": "Bergold Mozzarella Block",
       "category": "Dairy",
-      "total": 125734788.728949,
+      "total": 126105959.921347,
       "customer_count": 7
     },
     {
@@ -16967,13 +16967,13 @@
     {
       "name": "English Breakfast@50TB/Box",
       "category": "Beverage",
-      "total": 86989534.77747701,
+      "total": 87342687.93747301,
       "customer_count": 15
     },
     {
       "name": "Premium Straight Cut 2Kg",
       "category": "Frozen Fries",
-      "total": 82940536.47978799,
+      "total": 83372968.95978,
       "customer_count": 3
     },
     {
@@ -16991,7 +16991,7 @@
     {
       "name": "Bergold Shredded Pizza Topping Mozzarella",
       "category": "Dairy",
-      "total": 74398198.88000001,
+      "total": 74546847.53000002,
       "customer_count": 2
     },
     {
@@ -17015,7 +17015,7 @@
     {
       "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
       "category": "Beverage",
-      "total": 49659923.389939,
+      "total": 49796423.389939,
       "customer_count": 7
     },
     {
@@ -17045,7 +17045,7 @@
     {
       "name": "IQF FF Shoestring 2.5 Kg/Pack",
       "category": "Frozen Fries",
-      "total": 30351347.1,
+      "total": 30468464.200000003,
       "customer_count": 2
     },
     {
@@ -17157,16 +17157,16 @@
       "customer_count": 3
     },
     {
+      "name": "Tepung 00 Fusion @25Kg",
+      "category": "Bakery",
+      "total": 13610900.92,
+      "customer_count": 8
+    },
+    {
       "name": "Masterista Syrup Tropical Lychee 850 Ml",
       "category": "Beverage",
       "total": 13423423.479928,
       "customer_count": 4
-    },
-    {
-      "name": "Tepung 00 Fusion @25Kg",
-      "category": "Bakery",
-      "total": 13336126.14,
-      "customer_count": 8
     },
     {
       "name": "Chamomile Dream @50Tb/Box",
@@ -17213,7 +17213,7 @@
     {
       "name": "Komi Teriyaki Sauce 1.9 L",
       "category": "Other",
-      "total": 10414414.876,
+      "total": 10490991.456,
       "customer_count": 1
     },
     {
@@ -17225,7 +17225,7 @@
     {
       "name": "Arass English Breakfast Tea 100 Tb",
       "category": "Other",
-      "total": 9772972.539829,
+      "total": 10032432.039829,
       "customer_count": 3
     },
     {
@@ -17733,6 +17733,12 @@
       "customer_count": 1
     },
     {
+      "name": "Classic Black Tea @50TB/Box",
+      "category": "Beverage",
+      "total": 1003378.4199999999,
+      "customer_count": 1
+    },
+    {
       "name": "Pickled Gherkins (2kg/pack)",
       "category": "Other",
       "total": 960000.0,
@@ -17748,12 +17754,6 @@
       "name": "Parrot High Fat Powder 1 Kg/pack",
       "category": "Bakery",
       "total": 866270.28,
-      "customer_count": 1
-    },
-    {
-      "name": "Classic Black Tea @50TB/Box",
-      "category": "Beverage",
-      "total": 820945.98,
       "customer_count": 1
     },
     {
@@ -18228,7 +18228,7 @@
   "categories": [
     {
       "category": "Bakery",
-      "total": 1655074711.334666
+      "total": 1658839576.204666
     },
     {
       "category": "Frozen Meat",
@@ -18236,19 +18236,19 @@
     },
     {
       "category": "Beverage",
-      "total": 810659541.2723091
+      "total": 811331626.8723049
     },
     {
       "category": "Dairy",
-      "total": 378409143.2980791
+      "total": 378928963.14047706
     },
     {
       "category": "Frozen Fries",
-      "total": 260609902.03960603
+      "total": 261159451.619598
     },
     {
       "category": "Other",
-      "total": 170937476.73516795
+      "total": 171273512.81516793
     },
     {
       "category": "Dry Goods",
@@ -18267,22 +18267,22 @@
     {
       "cls": "A",
       "accs": 12,
-      "rev": 3880187878,
-      "pct": 79.3876510858094,
+      "rev": 3885040864,
+      "pct": 79.39204217308219,
       "strat": "Top tier — Protect & Grow"
     },
     {
       "cls": "B",
       "accs": 14,
-      "rev": 742107237,
-      "pct": 15.183324180588398,
+      "rev": 742652282,
+      "pct": 15.176334918001855,
       "strat": "Middle — Upsell"
     },
     {
       "cls": "C",
       "accs": 51,
-      "rev": 265351546,
-      "pct": 5.429024733602277,
+      "rev": 265795871,
+      "pct": 5.431622908916037,
       "strat": "Long tail — Review"
     }
   ],
@@ -18292,7 +18292,7 @@
       "name": "DISCOVERY KARTIKA PLAZA HOTEL",
       "cls": "A",
       "product_count": 5,
-      "total": 241105412
+      "total": 243808115
     },
     {
       "rank": 2,
@@ -18326,6 +18326,6 @@
   "top_grower": {
     "name": "COURTYARD SEMINYAK",
     "mom_pct": 500.0,
-    "total": 70278241
+    "total": 70553016
   }
 }
