@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:28:20",
+  "generated_at": "2026-12-24T09:08:13",
   "months": [
     "January",
     "February",
@@ -27,9 +27,9 @@
     425758759.4127422,
     408721739.6985279,
     262536999.203899,
-    195815158.72972393
+    206951321.018513
   ],
-  "grand_total": 4922215156.196896,
+  "grand_total": 4933351318.485684,
   "run_rate": 365672499.4383897,
   "monthly_target": 1000000000,
   "target_progress_pct": 36.567249943838966,
@@ -48,16 +48,16 @@
     1000000000
   ],
   "current_month_target": 1000000000,
-  "current_month_actual": 195815158.72972393,
-  "current_month_progress_pct": 19.581515872972393,
-  "current_month_elapsed_days": 23,
+  "current_month_actual": 206951321.018513,
+  "current_month_progress_pct": 20.6951321018513,
+  "current_month_elapsed_days": 24,
   "current_month_total_days": 31,
-  "current_month_estimated": 263924779.15745398,
-  "current_month_estimated_pct": 26.3924779157454,
-  "customer_count": 77,
-  "product_count": 221,
-  "top5_pct_of_total": 60.72616581477245,
-  "top10_pct_of_total": 75.68565416608148,
+  "current_month_estimated": 267312122.98224595,
+  "current_month_estimated_pct": 26.731212298224595,
+  "customer_count": 78,
+  "product_count": 222,
+  "top5_pct_of_total": 60.65987804575349,
+  "top10_pct_of_total": 75.59974113395695,
   "customers": [
     {
       "name": "PADMA BALI RESORT",
@@ -69,11 +69,11 @@
         88924364.39998,
         187481726.60996997,
         101694638.39995,
-        68297370.24996099,
+        68297370.249961,
         137261077.79995,
         50108108.76997001,
         49025809.44997001,
-        48120801.269976
+        50733413.869976
       ],
       "products": [
         {
@@ -224,9 +224,9 @@
             5045045.2,
             10180180.4,
             3918918.9,
-            5747747.72
+            8360360.32
           ],
-          "total": 75963965.10000001
+          "total": 78576577.70000002
         },
         {
           "name": "Tepung Easymix Fish n Chips 1kg/pack",
@@ -647,9 +647,9 @@
           "total": 85585.589999
         }
       ],
-      "total": 1143521066.649627,
+      "total": 1146133679.249627,
       "rank": 1,
-      "pct_of_total": 23.23183831592518,
+      "pct_of_total": 23.2323547474709,
       "product_count": 30,
       "status": "declining",
       "mom_pct": -2.2,
@@ -670,7 +670,7 @@
         34185937.941552,
         48452638.649005,
         20967759.682499003,
-        13450006.660951
+        13586506.660951002
       ],
       "products": [
         {
@@ -745,9 +745,9 @@
             2457000.0,
             409500.0,
             1183000.0,
-            546000.0
+            682500.0
           ],
-          "total": 17752000.0
+          "total": 17888500.0
         },
         {
           "name": "EQUAL Classic 100 Pcs/Pack",
@@ -1130,9 +1130,9 @@
           "total": 256756.769997
         }
       ],
-      "total": 827303400.4388112,
+      "total": 827439900.4388112,
       "rank": 2,
-      "pct_of_total": 16.8075424211651,
+      "pct_of_total": 16.772369268296867,
       "product_count": 24,
       "status": "declining",
       "mom_pct": -56.7,
@@ -1195,25 +1195,6 @@
           "total": 44000.0
         },
         {
-          "name": "EMBORG Whipping Cream 1 Ltr",
-          "category": "Other",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            115000.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 115000.0
-        },
-        {
           "name": "Emborg Pizza Topping 250Gr - Sample",
           "category": "Other",
           "monthly": [
@@ -1231,6 +1212,25 @@
             0.0
           ],
           "total": 26250.0
+        },
+        {
+          "name": "EMBORG Whipping Cream 1 Ltr",
+          "category": "Other",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            115000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 115000.0
         },
         {
           "name": "EMBORG Brie Cheese 125 Gr",
@@ -1672,7 +1672,7 @@
       ],
       "total": 534220774.8676131,
       "rank": 3,
-      "pct_of_total": 10.853259313442402,
+      "pct_of_total": 10.828760012810006,
       "product_count": 27,
       "status": "flat",
       "mom_pct": -48.6,
@@ -1794,7 +1794,7 @@
       ],
       "total": 243808114.679338,
       "rank": 4,
-      "pct_of_total": 4.953219372631287,
+      "pct_of_total": 4.942038361747487,
       "product_count": 5,
       "status": "flat",
       "mom_pct": -42.7,
@@ -1815,7 +1815,7 @@
         22543675.75,
         22439792.8652,
         19070234.289999,
-        14736846.876
+        15480090.126
       ],
       "products": [
         {
@@ -1928,9 +1928,9 @@
             8175675.75,
             7878378.45,
             5648648.7,
-            3121621.65
+            3864864.9
           ],
-          "total": 74819820.50000001
+          "total": 75563063.75000001
         },
         {
           "name": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
@@ -1952,9 +1952,9 @@
           "total": 85585.589999
         }
       ],
-      "total": 240219180.876599,
+      "total": 240962424.126599,
       "rank": 5,
-      "pct_of_total": 4.8803063916084914,
+      "pct_of_total": 4.884355655428236,
       "product_count": 7,
       "status": "flat",
       "mom_pct": -15.0,
@@ -1975,7 +1975,7 @@
         19037170.976379003,
         24408606.140782002,
         15430635.516185999,
-        16255696.764087005
+        16953426.488287006
       ],
       "products": [
         {
@@ -2107,9 +2107,9 @@
             3835200.0,
             1922400.0,
             2752800.0,
-            3206400.0
+            3602400.0
           ],
-          "total": 25197600.0
+          "total": 25593600.0
         },
         {
           "name": "Allana Topside",
@@ -2259,9 +2259,9 @@
             2986486.05,
             3337837.35,
             2342342.0,
-            2283783.45
+            2400900.55
           ],
-          "total": 30274770.35
+          "total": 30391887.450000003
         },
         {
           "name": "MAMAS BELLY RIND ON SB OUT (SKIN ON) 3-5KG/PACK",
@@ -2335,9 +2335,9 @@
             2587964.1264,
             3499171.3908,
             2962270.4562,
-            2954648.8341
+            3139261.4583
           ],
-          "total": 29576964.481357
+          "total": 29761577.105557002
         },
         {
           "name": "O Sole Doppio Concentrato Paste Tomato 2.2 Kg",
@@ -2625,9 +2625,9 @@
           "total": 151810.81
         }
       ],
-      "total": 215975068.518242,
+      "total": 216672798.242442,
       "rank": 6,
-      "pct_of_total": 4.387761641145186,
+      "pct_of_total": 4.392000168942981,
       "product_count": 34,
       "status": "flat",
       "mom_pct": -36.8,
@@ -3053,7 +3053,7 @@
       ],
       "total": 164610805.70993298,
       "rank": 7,
-      "pct_of_total": 3.3442423885655175,
+      "pct_of_total": 3.3366933567678907,
       "product_count": 21,
       "status": "growing",
       "mom_pct": -66.0,
@@ -3344,25 +3344,6 @@
           "total": 1081081.079988
         },
         {
-          "name": "Crr Rock'n Waffle Fries 250 Gr - Sample",
-          "category": "Other",
-          "monthly": [
-            12612.61,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 12612.61
-        },
-        {
           "name": "Crr Rock'n Waffle Fries 10Kg/Ctn",
           "category": "Frozen Fries",
           "monthly": [
@@ -3380,6 +3361,25 @@
             0.0
           ],
           "total": 5549549.549999999
+        },
+        {
+          "name": "Crr Rock'n Waffle Fries 250 Gr - Sample",
+          "category": "Other",
+          "monthly": [
+            12612.61,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 12612.61
         },
         {
           "name": "Maestro FF 10x10mm Straight Cut 2.5 Kg",
@@ -3612,7 +3612,7 @@
       ],
       "total": 131279850.26973902,
       "rank": 8,
-      "pct_of_total": 2.667088822894349,
+      "pct_of_total": 2.6610683447137107,
       "product_count": 28,
       "status": "declining",
       "mom_pct": -44.0,
@@ -3848,7 +3848,7 @@
       ],
       "total": 122362478.419728,
       "rank": 9,
-      "pct_of_total": 2.485922994765435,
+      "pct_of_total": 2.4803114661878114,
       "product_count": 11,
       "status": "flat",
       "mom_pct": -27.9,
@@ -3913,7 +3913,7 @@
       ],
       "total": 102110000.0,
       "rank": 10,
-      "pct_of_total": 2.074472503938539,
+      "pct_of_total": 2.0697897515910775,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -15.4,
@@ -4073,7 +4073,7 @@
       ],
       "total": 91420721.019845,
       "rank": 11,
-      "pct_of_total": 1.8573085108794871,
+      "pct_of_total": 1.853115967583412,
       "product_count": 7,
       "status": "flat",
       "mom_pct": -67.6,
@@ -4094,7 +4094,7 @@
         8159279.269987,
         6107819.829987001,
         9502432.5,
-        2585585.6
+        3102702.72
       ],
       "products": [
         {
@@ -4112,9 +4112,9 @@
             3244144.149987,
             4019819.829987,
             4654054.08,
-            2585585.6
+            3102702.72
           ],
-          "total": 48192792.909839
+          "total": 48709910.029838994
         },
         {
           "name": "Tepung Hime @25Kg/Sack",
@@ -4269,9 +4269,9 @@
           "total": 243243.3
         }
       ],
-      "total": 90564459.529839,
+      "total": 91081576.649839,
       "rank": 12,
-      "pct_of_total": 1.8399126542817117,
+      "pct_of_total": 1.8462414446047788,
       "product_count": 9,
       "status": "flat",
       "mom_pct": 55.6,
@@ -4295,6 +4295,25 @@
         4157657.699965
       ],
       "products": [
+        {
+          "name": "Cocofreo Soft Ice Cream Vanilla 1000 Gr",
+          "category": "Beverage",
+          "monthly": [
+            720720.7,
+            0.0,
+            1441441.4,
+            1441441.4,
+            0.0,
+            720720.7,
+            0.0,
+            432432.42,
+            576576.56,
+            1081081.05,
+            216216.21,
+            1081081.05
+          ],
+          "total": 7711711.489999999
+        },
         {
           "name": "Masterista Syrup Tropical Lychee 850 Ml",
           "category": "Beverage",
@@ -4332,25 +4351,6 @@
             0.0
           ],
           "total": 6486486.479928
-        },
-        {
-          "name": "Cocofreo Soft Ice Cream Vanilla 1000 Gr",
-          "category": "Beverage",
-          "monthly": [
-            720720.7,
-            0.0,
-            1441441.4,
-            1441441.4,
-            0.0,
-            720720.7,
-            0.0,
-            432432.42,
-            576576.56,
-            1081081.05,
-            216216.21,
-            1081081.05
-          ],
-          "total": 7711711.489999999
         },
         {
           "name": "Masterista Syrup Blue Lagoon 850ml",
@@ -4583,7 +4583,7 @@
       ],
       "total": 84900297.45926999,
       "rank": 13,
-      "pct_of_total": 1.7248392190329895,
+      "pct_of_total": 1.7209457015789935,
       "product_count": 15,
       "status": "declining",
       "mom_pct": 9.1,
@@ -4604,7 +4604,7 @@
         5605000.0,
         7678756.756496999,
         6793756.756496999,
-        6109604.056493999
+        7289604.056493999
       ],
       "products": [
         {
@@ -4622,9 +4622,9 @@
             5605000.0,
             6490000.0,
             6195000.0,
-            5015000.0
+            6195000.0
           ],
-          "total": 64900000.0
+          "total": 66080000.0
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -4798,9 +4798,9 @@
           "total": 109009.009999
         }
       ],
-      "total": 75259768.03195599,
+      "total": 76439768.03195599,
       "rank": 14,
-      "pct_of_total": 1.528981680884197,
+      "pct_of_total": 1.5494491086724296,
       "product_count": 10,
       "status": "flat",
       "mom_pct": -11.5,
@@ -4821,7 +4821,7 @@
         376576.559996,
         470720.699995,
         2824324.19997,
-        7151666.57996
+        7701216.13996
       ],
       "products": [
         {
@@ -4858,9 +4858,9 @@
             0.0,
             0.0,
             0.0,
-            1648648.68
+            2198198.24
           ],
-          "total": 1648648.68
+          "total": 2198198.24
         },
         {
           "name": "English Breakfast@50TB/Box",
@@ -4977,9 +4977,9 @@
           "total": 3641891.75
         }
       ],
-      "total": 70827790.499365,
+      "total": 71377340.059365,
       "rank": 15,
-      "pct_of_total": 1.438941376022446,
+      "pct_of_total": 1.446832699546616,
       "product_count": 8,
       "status": "declining",
       "mom_pct": 500.0,
@@ -5000,7 +5000,7 @@
         5310000.0,
         5900000.0,
         5900000.0,
-        2950000.0
+        4720000.0
       ],
       "products": [
         {
@@ -5018,9 +5018,9 @@
             5310000.0,
             5900000.0,
             5900000.0,
-            2950000.0
+            4720000.0
           ],
-          "total": 66965000.0
+          "total": 68735000.0
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -5042,9 +5042,9 @@
           "total": 1475000.0
         }
       ],
-      "total": 68440000.0,
+      "total": 70210000.0,
       "rank": 16,
-      "pct_of_total": 1.3904308899182607,
+      "pct_of_total": 1.4231704873098576,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 0.0,
@@ -5147,7 +5147,7 @@
       ],
       "total": 67643497.19998,
       "rank": 17,
-      "pct_of_total": 1.3742490942278136,
+      "pct_of_total": 1.3711469715630042,
       "product_count": 4,
       "status": "flat",
       "mom_pct": -45.1,
@@ -5573,7 +5573,7 @@
       ],
       "total": 60795289.769599,
       "rank": 18,
-      "pct_of_total": 1.235120526843689,
+      "pct_of_total": 1.2323324621498961,
       "product_count": 21,
       "status": "flat",
       "mom_pct": -70.9,
@@ -5676,7 +5676,7 @@
       ],
       "total": 55534512.940000005,
       "rank": 19,
-      "pct_of_total": 1.1282422888419252,
+      "pct_of_total": 1.125695482742279,
       "product_count": 4,
       "status": "growing",
       "mom_pct": -34.3,
@@ -6064,7 +6064,7 @@
       ],
       "total": 52536955.631837994,
       "rank": 20,
-      "pct_of_total": 1.0673437459493378,
+      "pct_of_total": 1.0649344074681562,
       "product_count": 19,
       "status": "declining",
       "mom_pct": null,
@@ -6547,7 +6547,7 @@
       ],
       "total": 47304369.88968801,
       "rank": 21,
-      "pct_of_total": 0.9610382396660063,
+      "pct_of_total": 0.9588688669390832,
       "product_count": 24,
       "status": "flat",
       "mom_pct": -52.2,
@@ -6568,7 +6568,7 @@
         3772657.64,
         4295180.179997,
         2977477.479999,
-        2547432.43
+        3425243.24
       ],
       "products": [
         {
@@ -6586,9 +6586,9 @@
             3657657.64,
             2657657.65,
             2432432.43,
-            2432432.43
+            3243243.24
           ],
-          "total": 31819819.69
+          "total": 32630630.5
         },
         {
           "name": "Pickled Gherkins (2kg/pack)",
@@ -6681,9 +6681,9 @@
             0.0,
             0.0,
             0.0,
-            0.0
+            67000.0
           ],
-          "total": 163500.0
+          "total": 230500.0
         },
         {
           "name": "Crr Rock'n Super Crispy Jakets Spicy Wedges 10Kg/Ctn",
@@ -6762,9 +6762,9 @@
           "total": 540540.55
         }
       ],
-      "total": 44031514.29998999,
+      "total": 44909325.10998999,
       "rank": 22,
-      "pct_of_total": 0.8945467213995282,
+      "pct_of_total": 0.9103208389337885,
       "product_count": 10,
       "status": "flat",
       "mom_pct": -30.7,
@@ -7152,7 +7152,7 @@
       ],
       "total": 36389880.887999,
       "rank": 23,
-      "pct_of_total": 0.7392988671408527,
+      "pct_of_total": 0.737630031569879,
       "product_count": 19,
       "status": "declining",
       "mom_pct": -45.9,
@@ -7635,7 +7635,7 @@
       ],
       "total": 30436137.619745,
       "rank": 24,
-      "pct_of_total": 0.6183422839903082,
+      "pct_of_total": 0.6169464863712062,
       "product_count": 24,
       "status": "flat",
       "mom_pct": 9.6,
@@ -7700,7 +7700,7 @@
       ],
       "total": 28107960.0,
       "rank": 25,
-      "pct_of_total": 0.5710428965018538,
+      "pct_of_total": 0.569753868829027,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -7765,7 +7765,7 @@
       ],
       "total": 24144953.919951998,
       "rank": 26,
-      "pct_of_total": 0.4905302420507635,
+      "pct_of_total": 0.4894229573612326,
       "product_count": 2,
       "status": "growing",
       "mom_pct": -10.2,
@@ -7830,12 +7830,12 @@
       ],
       "total": 22613094.413994998,
       "rank": 27,
-      "pct_of_total": 0.45940889815687774,
+      "pct_of_total": 0.4583718643604769,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -26.9,
       "last_active_month": "December*",
-      "cls": "C"
+      "cls": "B"
     },
     {
       "name": "SETTIMO CIELO",
@@ -7971,7 +7971,7 @@
       ],
       "total": 17783432.719846,
       "rank": 28,
-      "pct_of_total": 0.3612892194982026,
+      "pct_of_total": 0.36047367340756725,
       "product_count": 6,
       "status": "declining",
       "mom_pct": null,
@@ -8036,7 +8036,7 @@
       ],
       "total": 16077729.719999999,
       "rank": 29,
-      "pct_of_total": 0.326636061403344,
+      "pct_of_total": 0.3258987386476083,
       "product_count": 2,
       "status": "growing",
       "mom_pct": null,
@@ -8120,7 +8120,7 @@
       ],
       "total": 14538000.13,
       "rank": 30,
-      "pct_of_total": 0.2953548284393292,
+      "pct_of_total": 0.2946881174978333,
       "product_count": 3,
       "status": "flat",
       "mom_pct": -50.0,
@@ -8166,7 +8166,7 @@
       ],
       "total": 13275000.0,
       "rank": 31,
-      "pct_of_total": 0.2696956467513868,
+      "pct_of_total": 0.26908685684430084,
       "product_count": 1,
       "status": "growing",
       "mom_pct": 0.0,
@@ -8269,7 +8269,7 @@
       ],
       "total": 13222435.82,
       "rank": 32,
-      "pct_of_total": 0.26862774991364247,
+      "pct_of_total": 0.26802137059354386,
       "product_count": 4,
       "status": "flat",
       "mom_pct": -33.3,
@@ -8391,7 +8391,7 @@
       ],
       "total": 11557229.999806002,
       "rank": 33,
-      "pct_of_total": 0.23479733479865986,
+      "pct_of_total": 0.23426732161766148,
       "product_count": 5,
       "status": "growing",
       "mom_pct": -42.9,
@@ -8456,7 +8456,7 @@
       ],
       "total": 9070950.044,
       "rank": 34,
-      "pct_of_total": 0.18428593135714502,
+      "pct_of_total": 0.18386993867658244,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -24.3,
@@ -8559,7 +8559,7 @@
       ],
       "total": 8854493.867537001,
       "rank": 35,
-      "pct_of_total": 0.17988839549993066,
+      "pct_of_total": 0.17948232947364734,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -8605,7 +8605,7 @@
       ],
       "total": 8555000.0,
       "rank": 36,
-      "pct_of_total": 0.1738038612397826,
+      "pct_of_total": 0.1734115299663272,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -8746,7 +8746,7 @@
       ],
       "total": 7492054.259994999,
       "rank": 37,
-      "pct_of_total": 0.15220899579252983,
+      "pct_of_total": 0.15186541108316445,
       "product_count": 6,
       "status": "churned",
       "mom_pct": null,
@@ -8830,7 +8830,7 @@
       ],
       "total": 7048649.709984,
       "rank": 38,
-      "pct_of_total": 0.14320076401191031,
+      "pct_of_total": 0.14287751378200278,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
@@ -8895,7 +8895,7 @@
       ],
       "total": 6770270.25,
       "rank": 39,
-      "pct_of_total": 0.13754519124334635,
+      "pct_of_total": 0.13723470746206995,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 1.7,
@@ -9017,7 +9017,7 @@
       ],
       "total": 6754144.159984,
       "rank": 40,
-      "pct_of_total": 0.1372175726914491,
+      "pct_of_total": 0.1369078284507258,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -9101,7 +9101,7 @@
       ],
       "total": 6453689.269939,
       "rank": 41,
-      "pct_of_total": 0.13111351424396864,
+      "pct_of_total": 0.13081754882845015,
       "product_count": 3,
       "status": "declining",
       "mom_pct": null,
@@ -9337,7 +9337,7 @@
       ],
       "total": 6273130.728989001,
       "rank": 42,
-      "pct_of_total": 0.12744527676916664,
+      "pct_of_total": 0.12715759174667027,
       "product_count": 11,
       "status": "flat",
       "mom_pct": -63.4,
@@ -9402,7 +9402,7 @@
       ],
       "total": 6233500.0,
       "rank": 43,
-      "pct_of_total": 0.12664013664970014,
+      "pct_of_total": 0.12635426908767977,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -9505,7 +9505,7 @@
       ],
       "total": 6166666.599959999,
       "rank": 44,
-      "pct_of_total": 0.12528234553494444,
+      "pct_of_total": 0.12499954294463032,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -9817,7 +9817,7 @@
       ],
       "total": 5683013.510000002,
       "rank": 45,
-      "pct_of_total": 0.11545642215264174,
+      "pct_of_total": 0.11519579983499796,
       "product_count": 15,
       "status": "churned",
       "mom_pct": null,
@@ -9882,7 +9882,7 @@
       ],
       "total": 5486271.620994,
       "rank": 46,
-      "pct_of_total": 0.11145940286838085,
+      "pct_of_total": 0.11120780311015914,
       "product_count": 2,
       "status": "flat",
       "mom_pct": null,
@@ -10004,7 +10004,7 @@
       ],
       "total": 5141670.24,
       "rank": 47,
-      "pct_of_total": 0.10445846182743188,
+      "pct_of_total": 0.10422266544719261,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -10050,7 +10050,7 @@
       ],
       "total": 5045045.0,
       "rank": 48,
-      "pct_of_total": 0.10249541801618456,
+      "pct_of_total": 0.10226405285785728,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -10115,7 +10115,7 @@
       ],
       "total": 5023783.78,
       "rank": 49,
-      "pct_of_total": 0.10206347387466867,
+      "pct_of_total": 0.1018330837533394,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -66.7,
@@ -10218,7 +10218,7 @@
       ],
       "total": 4565315.109972,
       "rank": 50,
-      "pct_of_total": 0.09274919858438999,
+      "pct_of_total": 0.09253983378125491,
       "product_count": 4,
       "status": "flat",
       "mom_pct": -4.8,
@@ -10283,7 +10283,7 @@
       ],
       "total": 4554054.000000001,
       "rank": 51,
-      "pct_of_total": 0.09252041724073372,
+      "pct_of_total": 0.0923115688707507,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -10304,7 +10304,7 @@
         198198.2,
         921729.719988,
         128000.0,
-        844396.3999999999
+        844396.4
       ],
       "products": [
         {
@@ -10325,25 +10325,6 @@
             448000.0
           ],
           "total": 1600000.0
-        },
-        {
-          "name": "Masterista Syrup Cranberries 850 Ml",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            99099.1,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 99099.1
         },
         {
           "name": "Masterista Aren Sugar Liquid 1000Gr",
@@ -10382,6 +10363,25 @@
             198198.2
           ],
           "total": 495495.50000000006
+        },
+        {
+          "name": "Masterista Syrup Cranberries 850 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            99099.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 99099.1
         },
         {
           "name": "Daebak Soju Lychee @360ml/btl",
@@ -10443,7 +10443,7 @@
       ],
       "total": 4504054.029967001,
       "rank": 52,
-      "pct_of_total": 0.09150461503692205,
+      "pct_of_total": 0.09129805965956508,
       "product_count": 7,
       "status": "growing",
       "mom_pct": -86.1,
@@ -10603,11 +10603,76 @@
       ],
       "total": 4478891.95,
       "rank": 53,
-      "pct_of_total": 0.09099342080488361,
+      "pct_of_total": 0.09078801935749464,
       "product_count": 7,
       "status": "churned",
       "mom_pct": -100.0,
       "last_active_month": "October",
+      "cls": "C"
+    },
+    {
+      "name": "NOVOTEL BANDARA",
+      "monthly": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3987540.742455
+      ],
+      "products": [
+        {
+          "name": "EMBORG Camembert Cheese 125 Gr",
+          "category": "Dairy",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            72000.0
+          ],
+          "total": 72000.0
+        },
+        {
+          "name": "Bergold Mozzarella Block",
+          "category": "Dairy",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3915540.742455
+          ],
+          "total": 3915540.742455
+        }
+      ],
+      "total": 3987540.742455,
+      "rank": 54,
+      "pct_of_total": 0.08082823389271605,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -10762,77 +10827,12 @@
         }
       ],
       "total": 3886477.439991,
-      "rank": 54,
-      "pct_of_total": 0.07895789429476811,
+      "rank": 55,
+      "pct_of_total": 0.07877966090572225,
       "product_count": 7,
       "status": "flat",
       "mom_pct": null,
       "last_active_month": "November",
-      "cls": "C"
-    },
-    {
-      "name": "NOVOTEL BANDARA",
-      "monthly": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        3051234.387866
-      ],
-      "products": [
-        {
-          "name": "EMBORG Camembert Cheese 125 Gr",
-          "category": "Dairy",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            72000.0
-          ],
-          "total": 72000.0
-        },
-        {
-          "name": "Bergold Mozzarella Block",
-          "category": "Dairy",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            2979234.387866
-          ],
-          "total": 2979234.387866
-        }
-      ],
-      "total": 3051234.387866,
-      "rank": 55,
-      "pct_of_total": 0.06198904946332148,
-      "product_count": 2,
-      "status": "flat",
-      "mom_pct": null,
-      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -10950,7 +10950,7 @@
       ],
       "total": 2987873.919899,
       "rank": 56,
-      "pct_of_total": 0.0607018146319218,
+      "pct_of_total": 0.06056479109248075,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -11053,7 +11053,7 @@
       ],
       "total": 2605855.749998,
       "rank": 57,
-      "pct_of_total": 0.05294071200275184,
+      "pct_of_total": 0.05282120777074274,
       "product_count": 4,
       "status": "churned",
       "mom_pct": -100.0,
@@ -11137,7 +11137,7 @@
       ],
       "total": 2457207.17,
       "rank": 58,
-      "pct_of_total": 0.04992075908966439,
+      "pct_of_total": 0.04980807186369714,
       "product_count": 3,
       "status": "growing",
       "mom_pct": -25.0,
@@ -11221,7 +11221,7 @@
       ],
       "total": 2220270.33,
       "rank": 59,
-      "pct_of_total": 0.045107136919944626,
+      "pct_of_total": 0.04500531558902889,
       "product_count": 3,
       "status": "churned",
       "mom_pct": null,
@@ -11286,7 +11286,7 @@
       ],
       "total": 2220000.0,
       "rank": 60,
-      "pct_of_total": 0.0451016448804579,
+      "pct_of_total": 0.04499983594684352,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -11389,7 +11389,7 @@
       ],
       "total": 2043810.799999,
       "rank": 61,
-      "pct_of_total": 0.04152217518216192,
+      "pct_of_total": 0.041428446264118034,
       "product_count": 4,
       "status": "growing",
       "mom_pct": 10.4,
@@ -11435,7 +11435,7 @@
       ],
       "total": 1968000.0,
       "rank": 62,
-      "pct_of_total": 0.03998199870483835,
+      "pct_of_total": 0.03989174646098561,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -11652,7 +11652,7 @@
       ],
       "total": 1963396.399998,
       "rank": 63,
-      "pct_of_total": 0.039888471708233904,
+      "pct_of_total": 0.03979843058492485,
       "product_count": 10,
       "status": "churned",
       "mom_pct": -100.0,
@@ -11812,7 +11812,7 @@
       ],
       "total": 1929306.32,
       "rank": 64,
-      "pct_of_total": 0.039195895725343724,
+      "pct_of_total": 0.03910741796901279,
       "product_count": 7,
       "status": "flat",
       "mom_pct": 18.5,
@@ -12029,7 +12029,7 @@
       ],
       "total": 1477600.019999,
       "rank": 65,
-      "pct_of_total": 0.03001900512493351,
+      "pct_of_total": 0.029951242565318788,
       "product_count": 10,
       "status": "churned",
       "mom_pct": null,
@@ -12094,11 +12094,76 @@
       ],
       "total": 1432432.44,
       "rank": 66,
-      "pct_of_total": 0.029101378028886404,
+      "pct_of_total": 0.029035686849070617,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
       "last_active_month": "February",
+      "cls": "C"
+    },
+    {
+      "name": "TRUNTUM KUTA",
+      "monthly": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        992792.87
+      ],
+      "products": [
+        {
+          "name": "Parrot High Fat Powder 1 Kg/pack",
+          "category": "Bakery",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            225225.23
+          ],
+          "total": 225225.23
+        },
+        {
+          "name": "Compound Parrot Gold 1Kg/pack",
+          "category": "Bakery",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            767567.64
+          ],
+          "total": 767567.64
+        }
+      ],
+      "total": 992792.87,
+      "rank": 67,
+      "pct_of_total": 0.020124106432070247,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -12234,8 +12299,8 @@
         }
       ],
       "total": 984711.71,
-      "rank": 67,
-      "pct_of_total": 0.020005458492814612,
+      "rank": 68,
+      "pct_of_total": 0.019960299731953044,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -12375,12 +12440,115 @@
         }
       ],
       "total": 934135.559997,
-      "rank": 68,
-      "pct_of_total": 0.018977950584320887,
+      "rank": 69,
+      "pct_of_total": 0.018935111239629644,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
       "last_active_month": "October",
+      "cls": "C"
+    },
+    {
+      "name": "THE VIRA BALI HOTEL",
+      "monthly": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        508472.98,
+        0.0,
+        0.0,
+        245000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero 1kg/pack",
+          "category": "Bakery",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            45000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 45000.0
+        },
+        {
+          "name": "Emborg Pizza Topping 2.3 Kg",
+          "category": "Dairy",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            241500.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 241500.0
+        },
+        {
+          "name": "Inofa Heat Treated Wheat Flour SF 346 @1kg/pack",
+          "category": "Flour Mip",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            49000.0,
+            0.0,
+            0.0,
+            245000.0
+          ],
+          "total": 294000.0
+        },
+        {
+          "name": "Bergold Shredded Pizza Topping Mozzarella",
+          "category": "Dairy",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            172972.98,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 172972.98
+        }
+      ],
+      "total": 753472.98,
+      "rank": 70,
+      "pct_of_total": 0.015273045265936628,
+      "product_count": 4,
+      "status": "churned",
+      "mom_pct": null,
+      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -12497,115 +12665,12 @@
         }
       ],
       "total": 693857.215495,
-      "rank": 69,
-      "pct_of_total": 0.01409644222117065,
+      "rank": 71,
+      "pct_of_total": 0.01406462201252642,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
       "last_active_month": "February",
-      "cls": "C"
-    },
-    {
-      "name": "THE VIRA BALI HOTEL",
-      "monthly": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        508472.98,
-        0.0,
-        0.0,
-        122500.0
-      ],
-      "products": [
-        {
-          "name": "Tepung Double Zero 1kg/pack",
-          "category": "Bakery",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            45000.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 45000.0
-        },
-        {
-          "name": "Emborg Pizza Topping 2.3 Kg",
-          "category": "Dairy",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            241500.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 241500.0
-        },
-        {
-          "name": "Inofa Heat Treated Wheat Flour SF 346 @1kg/pack",
-          "category": "Flour Mip",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            49000.0,
-            0.0,
-            0.0,
-            122500.0
-          ],
-          "total": 171500.0
-        },
-        {
-          "name": "Bergold Shredded Pizza Topping Mozzarella",
-          "category": "Dairy",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            172972.98,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 172972.98
-        }
-      ],
-      "total": 630972.98,
-      "rank": 70,
-      "pct_of_total": 0.012818882555461378,
-      "product_count": 4,
-      "status": "churned",
-      "mom_pct": null,
-      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -12646,8 +12711,8 @@
         }
       ],
       "total": 590000.0,
-      "rank": 71,
-      "pct_of_total": 0.011986473188950523,
+      "rank": 72,
+      "pct_of_total": 0.011959415859746702,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12711,8 +12776,8 @@
         }
       ],
       "total": 364864.859994,
-      "rank": 72,
-      "pct_of_total": 0.007412615020183503,
+      "rank": 73,
+      "pct_of_total": 0.0073958823614856005,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12776,8 +12841,8 @@
         }
       ],
       "total": 246283.78,
-      "rank": 73,
-      "pct_of_total": 0.005003515128548117,
+      "rank": 74,
+      "pct_of_total": 0.004992220583949776,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12822,8 +12887,8 @@
         }
       ],
       "total": 214400.0,
-      "rank": 74,
-      "pct_of_total": 0.004355762460527105,
+      "rank": 75,
+      "pct_of_total": 0.004345930102253717,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -12887,8 +12952,8 @@
         }
       ],
       "total": 197108.109999,
-      "rank": 75,
-      "pct_of_total": 0.004004459450555465,
+      "rank": 76,
+      "pct_of_total": 0.003995420096282607,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -12952,8 +13017,8 @@
         }
       ],
       "total": 83936.94,
-      "rank": 76,
-      "pct_of_total": 0.001705267594699235,
+      "rank": 77,
+      "pct_of_total": 0.0017014182567027245,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -13017,8 +13082,8 @@
         }
       ],
       "total": 61000.0,
-      "rank": 77,
-      "pct_of_total": 0.0012392794313999694,
+      "rank": 78,
+      "pct_of_total": 0.0012364819787195743,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -13085,7 +13150,7 @@
       ],
       "total": 28107960.0,
       "rank": 25,
-      "pct_of_total": 0.5710428965018538,
+      "pct_of_total": 0.569753868829027,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -13188,7 +13253,7 @@
       ],
       "total": 8854493.867537001,
       "rank": 35,
-      "pct_of_total": 0.17988839549993066,
+      "pct_of_total": 0.17948232947364734,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -13234,7 +13299,7 @@
       ],
       "total": 8555000.0,
       "rank": 36,
-      "pct_of_total": 0.1738038612397826,
+      "pct_of_total": 0.1734115299663272,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -13375,7 +13440,7 @@
       ],
       "total": 7492054.259994999,
       "rank": 37,
-      "pct_of_total": 0.15220899579252983,
+      "pct_of_total": 0.15186541108316445,
       "product_count": 6,
       "status": "churned",
       "mom_pct": null,
@@ -13459,7 +13524,7 @@
       ],
       "total": 7048649.709984,
       "rank": 38,
-      "pct_of_total": 0.14320076401191031,
+      "pct_of_total": 0.14287751378200278,
       "product_count": 3,
       "status": "churned",
       "mom_pct": -100.0,
@@ -13581,7 +13646,7 @@
       ],
       "total": 6754144.159984,
       "rank": 40,
-      "pct_of_total": 0.1372175726914491,
+      "pct_of_total": 0.1369078284507258,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -13684,7 +13749,7 @@
       ],
       "total": 6166666.599959999,
       "rank": 44,
-      "pct_of_total": 0.12528234553494444,
+      "pct_of_total": 0.12499954294463032,
       "product_count": 4,
       "status": "churned",
       "mom_pct": null,
@@ -13996,7 +14061,7 @@
       ],
       "total": 5683013.510000002,
       "rank": 45,
-      "pct_of_total": 0.11545642215264174,
+      "pct_of_total": 0.11519579983499796,
       "product_count": 15,
       "status": "churned",
       "mom_pct": null,
@@ -14118,7 +14183,7 @@
       ],
       "total": 5141670.24,
       "rank": 47,
-      "pct_of_total": 0.10445846182743188,
+      "pct_of_total": 0.10422266544719261,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -14164,7 +14229,7 @@
       ],
       "total": 5045045.0,
       "rank": 48,
-      "pct_of_total": 0.10249541801618456,
+      "pct_of_total": 0.10226405285785728,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -14229,7 +14294,7 @@
       ],
       "total": 4554054.000000001,
       "rank": 51,
-      "pct_of_total": 0.09252041724073372,
+      "pct_of_total": 0.0923115688707507,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -14389,7 +14454,7 @@
       ],
       "total": 4478891.95,
       "rank": 53,
-      "pct_of_total": 0.09099342080488361,
+      "pct_of_total": 0.09078801935749464,
       "product_count": 7,
       "status": "churned",
       "mom_pct": -100.0,
@@ -14511,7 +14576,7 @@
       ],
       "total": 2987873.919899,
       "rank": 56,
-      "pct_of_total": 0.0607018146319218,
+      "pct_of_total": 0.06056479109248075,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
@@ -14614,7 +14679,7 @@
       ],
       "total": 2605855.749998,
       "rank": 57,
-      "pct_of_total": 0.05294071200275184,
+      "pct_of_total": 0.05282120777074274,
       "product_count": 4,
       "status": "churned",
       "mom_pct": -100.0,
@@ -14698,7 +14763,7 @@
       ],
       "total": 2220270.33,
       "rank": 59,
-      "pct_of_total": 0.045107136919944626,
+      "pct_of_total": 0.04500531558902889,
       "product_count": 3,
       "status": "churned",
       "mom_pct": null,
@@ -14763,7 +14828,7 @@
       ],
       "total": 2220000.0,
       "rank": 60,
-      "pct_of_total": 0.0451016448804579,
+      "pct_of_total": 0.04499983594684352,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -14809,7 +14874,7 @@
       ],
       "total": 1968000.0,
       "rank": 62,
-      "pct_of_total": 0.03998199870483835,
+      "pct_of_total": 0.03989174646098561,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15026,7 +15091,7 @@
       ],
       "total": 1963396.399998,
       "rank": 63,
-      "pct_of_total": 0.039888471708233904,
+      "pct_of_total": 0.03979843058492485,
       "product_count": 10,
       "status": "churned",
       "mom_pct": -100.0,
@@ -15243,7 +15308,7 @@
       ],
       "total": 1477600.019999,
       "rank": 65,
-      "pct_of_total": 0.03001900512493351,
+      "pct_of_total": 0.029951242565318788,
       "product_count": 10,
       "status": "churned",
       "mom_pct": null,
@@ -15308,7 +15373,7 @@
       ],
       "total": 1432432.44,
       "rank": 66,
-      "pct_of_total": 0.029101378028886404,
+      "pct_of_total": 0.029035686849070617,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15448,8 +15513,8 @@
         }
       ],
       "total": 984711.71,
-      "rank": 67,
-      "pct_of_total": 0.020005458492814612,
+      "rank": 68,
+      "pct_of_total": 0.019960299731953044,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
@@ -15589,12 +15654,115 @@
         }
       ],
       "total": 934135.559997,
-      "rank": 68,
-      "pct_of_total": 0.018977950584320887,
+      "rank": 69,
+      "pct_of_total": 0.018935111239629644,
       "product_count": 6,
       "status": "churned",
       "mom_pct": -100.0,
       "last_active_month": "October",
+      "cls": "C"
+    },
+    {
+      "name": "THE VIRA BALI HOTEL",
+      "monthly": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        508472.98,
+        0.0,
+        0.0,
+        245000.0
+      ],
+      "products": [
+        {
+          "name": "Tepung Double Zero 1kg/pack",
+          "category": "Bakery",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            45000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 45000.0
+        },
+        {
+          "name": "Emborg Pizza Topping 2.3 Kg",
+          "category": "Dairy",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            241500.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 241500.0
+        },
+        {
+          "name": "Inofa Heat Treated Wheat Flour SF 346 @1kg/pack",
+          "category": "Flour Mip",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            49000.0,
+            0.0,
+            0.0,
+            245000.0
+          ],
+          "total": 294000.0
+        },
+        {
+          "name": "Bergold Shredded Pizza Topping Mozzarella",
+          "category": "Dairy",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            172972.98,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 172972.98
+        }
+      ],
+      "total": 753472.98,
+      "rank": 70,
+      "pct_of_total": 0.015273045265936628,
+      "product_count": 4,
+      "status": "churned",
+      "mom_pct": null,
+      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -15711,115 +15879,12 @@
         }
       ],
       "total": 693857.215495,
-      "rank": 69,
-      "pct_of_total": 0.01409644222117065,
+      "rank": 71,
+      "pct_of_total": 0.01406462201252642,
       "product_count": 5,
       "status": "churned",
       "mom_pct": null,
       "last_active_month": "February",
-      "cls": "C"
-    },
-    {
-      "name": "THE VIRA BALI HOTEL",
-      "monthly": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        508472.98,
-        0.0,
-        0.0,
-        122500.0
-      ],
-      "products": [
-        {
-          "name": "Tepung Double Zero 1kg/pack",
-          "category": "Bakery",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            45000.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 45000.0
-        },
-        {
-          "name": "Emborg Pizza Topping 2.3 Kg",
-          "category": "Dairy",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            241500.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 241500.0
-        },
-        {
-          "name": "Inofa Heat Treated Wheat Flour SF 346 @1kg/pack",
-          "category": "Flour Mip",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            49000.0,
-            0.0,
-            0.0,
-            122500.0
-          ],
-          "total": 171500.0
-        },
-        {
-          "name": "Bergold Shredded Pizza Topping Mozzarella",
-          "category": "Dairy",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            172972.98,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 172972.98
-        }
-      ],
-      "total": 630972.98,
-      "rank": 70,
-      "pct_of_total": 0.012818882555461378,
-      "product_count": 4,
-      "status": "churned",
-      "mom_pct": null,
-      "last_active_month": "December*",
       "cls": "C"
     },
     {
@@ -15860,8 +15925,8 @@
         }
       ],
       "total": 590000.0,
-      "rank": 71,
-      "pct_of_total": 0.011986473188950523,
+      "rank": 72,
+      "pct_of_total": 0.011959415859746702,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -15925,8 +15990,8 @@
         }
       ],
       "total": 364864.859994,
-      "rank": 72,
-      "pct_of_total": 0.007412615020183503,
+      "rank": 73,
+      "pct_of_total": 0.0073958823614856005,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -15990,8 +16055,8 @@
         }
       ],
       "total": 246283.78,
-      "rank": 73,
-      "pct_of_total": 0.005003515128548117,
+      "rank": 74,
+      "pct_of_total": 0.004992220583949776,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -16036,8 +16101,8 @@
         }
       ],
       "total": 214400.0,
-      "rank": 74,
-      "pct_of_total": 0.004355762460527105,
+      "rank": 75,
+      "pct_of_total": 0.004345930102253717,
       "product_count": 1,
       "status": "churned",
       "mom_pct": null,
@@ -16101,8 +16166,8 @@
         }
       ],
       "total": 197108.109999,
-      "rank": 75,
-      "pct_of_total": 0.004004459450555465,
+      "rank": 76,
+      "pct_of_total": 0.003995420096282607,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -16166,8 +16231,8 @@
         }
       ],
       "total": 83936.94,
-      "rank": 76,
-      "pct_of_total": 0.001705267594699235,
+      "rank": 77,
+      "pct_of_total": 0.0017014182567027245,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -16231,8 +16296,8 @@
         }
       ],
       "total": 61000.0,
-      "rank": 77,
-      "pct_of_total": 0.0012392794313999694,
+      "rank": 78,
+      "pct_of_total": 0.0012364819787195743,
       "product_count": 2,
       "status": "churned",
       "mom_pct": null,
@@ -16299,7 +16364,7 @@
       ],
       "total": 102110000.0,
       "rank": 10,
-      "pct_of_total": 2.074472503938539,
+      "pct_of_total": 2.0697897515910775,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -15.4,
@@ -16320,7 +16385,7 @@
         5310000.0,
         5900000.0,
         5900000.0,
-        2950000.0
+        4720000.0
       ],
       "products": [
         {
@@ -16338,9 +16403,9 @@
             5310000.0,
             5900000.0,
             5900000.0,
-            2950000.0
+            4720000.0
           ],
-          "total": 66965000.0
+          "total": 68735000.0
         },
         {
           "name": "Tepung 00 Fusion @25Kg",
@@ -16362,9 +16427,9 @@
           "total": 1475000.0
         }
       ],
-      "total": 68440000.0,
+      "total": 70210000.0,
       "rank": 16,
-      "pct_of_total": 1.3904308899182607,
+      "pct_of_total": 1.4231704873098576,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 0.0,
@@ -16429,7 +16494,7 @@
       ],
       "total": 24144953.919951998,
       "rank": 26,
-      "pct_of_total": 0.4905302420507635,
+      "pct_of_total": 0.4894229573612326,
       "product_count": 2,
       "status": "growing",
       "mom_pct": -10.2,
@@ -16494,12 +16559,12 @@
       ],
       "total": 22613094.413994998,
       "rank": 27,
-      "pct_of_total": 0.45940889815687774,
+      "pct_of_total": 0.4583718643604769,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -26.9,
       "last_active_month": "December*",
-      "cls": "C"
+      "cls": "B"
     },
     {
       "name": "ANANTARA VACATION CLUB LEGIAN",
@@ -16559,7 +16624,7 @@
       ],
       "total": 16077729.719999999,
       "rank": 29,
-      "pct_of_total": 0.326636061403344,
+      "pct_of_total": 0.3258987386476083,
       "product_count": 2,
       "status": "growing",
       "mom_pct": null,
@@ -16605,7 +16670,7 @@
       ],
       "total": 13275000.0,
       "rank": 31,
-      "pct_of_total": 0.2696956467513868,
+      "pct_of_total": 0.26908685684430084,
       "product_count": 1,
       "status": "growing",
       "mom_pct": 0.0,
@@ -16670,7 +16735,7 @@
       ],
       "total": 9070950.044,
       "rank": 34,
-      "pct_of_total": 0.18428593135714502,
+      "pct_of_total": 0.18386993867658244,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -24.3,
@@ -16735,7 +16800,7 @@
       ],
       "total": 6770270.25,
       "rank": 39,
-      "pct_of_total": 0.13754519124334635,
+      "pct_of_total": 0.13723470746206995,
       "product_count": 2,
       "status": "flat",
       "mom_pct": 1.7,
@@ -16800,7 +16865,7 @@
       ],
       "total": 6233500.0,
       "rank": 43,
-      "pct_of_total": 0.12664013664970014,
+      "pct_of_total": 0.12635426908767977,
       "product_count": 2,
       "status": "declining",
       "mom_pct": 0.0,
@@ -16865,7 +16930,7 @@
       ],
       "total": 5486271.620994,
       "rank": 46,
-      "pct_of_total": 0.11145940286838085,
+      "pct_of_total": 0.11120780311015914,
       "product_count": 2,
       "status": "flat",
       "mom_pct": null,
@@ -16930,7 +16995,7 @@
       ],
       "total": 5023783.78,
       "rank": 49,
-      "pct_of_total": 0.10206347387466867,
+      "pct_of_total": 0.1018330837533394,
       "product_count": 2,
       "status": "flat",
       "mom_pct": -66.7,
@@ -16951,7 +17016,7 @@
         0.0,
         0.0,
         0.0,
-        3051234.387866
+        3987540.742455
       ],
       "products": [
         {
@@ -16988,14 +17053,79 @@
             0.0,
             0.0,
             0.0,
-            2979234.387866
+            3915540.742455
           ],
-          "total": 2979234.387866
+          "total": 3915540.742455
         }
       ],
-      "total": 3051234.387866,
-      "rank": 55,
-      "pct_of_total": 0.06198904946332148,
+      "total": 3987540.742455,
+      "rank": 54,
+      "pct_of_total": 0.08082823389271605,
+      "product_count": 2,
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "December*",
+      "cls": "C"
+    },
+    {
+      "name": "TRUNTUM KUTA",
+      "monthly": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        992792.87
+      ],
+      "products": [
+        {
+          "name": "Parrot High Fat Powder 1 Kg/pack",
+          "category": "Bakery",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            225225.23
+          ],
+          "total": 225225.23
+        },
+        {
+          "name": "Compound Parrot Gold 1Kg/pack",
+          "category": "Bakery",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            767567.64
+          ],
+          "total": 767567.64
+        }
+      ],
+      "total": 992792.87,
+      "rank": 67,
+      "pct_of_total": 0.020124106432070247,
       "product_count": 2,
       "status": "flat",
       "mom_pct": null,
@@ -17007,7 +17137,7 @@
     {
       "name": "Tepung Double Zero @25Kg/Sack",
       "category": "Bakery",
-      "total": 1059762576.2494901,
+      "total": 1064040504.1794901,
       "customer_count": 22
     },
     {
@@ -17019,7 +17149,7 @@
     {
       "name": "Halal Premium Oxtail Whole Cut 3Cm (2 Kg/Pack)",
       "category": "Frozen Meat",
-      "total": 444199926.0,
+      "total": 444595926.0,
       "customer_count": 6
     },
     {
@@ -17043,20 +17173,20 @@
     {
       "name": "Bergold Mozzarella Block",
       "category": "Dairy",
-      "total": 127999072.18164101,
+      "total": 129119991.16043,
       "customer_count": 7
+    },
+    {
+      "name": "Tepung Ninja @25Kg/Sack",
+      "category": "Bakery",
+      "total": 113186937.90000002,
+      "customer_count": 2
     },
     {
       "name": "Pristine Classic Cooking Cream 1 Lt",
       "category": "Dairy",
       "total": 110651748.88980602,
       "customer_count": 8
-    },
-    {
-      "name": "Tepung Ninja @25Kg/Sack",
-      "category": "Bakery",
-      "total": 110574325.30000001,
-      "customer_count": 2
     },
     {
       "name": "O Sole Pomodori Pelati Peeled Tomatoes 2.5Kg",
@@ -17097,7 +17227,7 @@
     {
       "name": "Bergold Shredded Pizza Topping Mozzarella",
       "category": "Dairy",
-      "total": 74992793.48000002,
+      "total": 75736036.73000002,
       "customer_count": 2
     },
     {
@@ -17115,7 +17245,7 @@
     {
       "name": "THE ALTERNATIVE Barista Almond Milk 1 Lt",
       "category": "Beverage",
-      "total": 50205923.389939,
+      "total": 50342423.389939,
       "customer_count": 7
     },
     {
@@ -17133,7 +17263,7 @@
     {
       "name": "Tepung Japanese Tempura 1kg/pack",
       "category": "Flour Mip",
-      "total": 48877990.53,
+      "total": 48944990.53,
       "customer_count": 5
     },
     {
@@ -17151,7 +17281,7 @@
     {
       "name": "IQF FF Shoestring 2.5 Kg/Pack",
       "category": "Frozen Fries",
-      "total": 31288283.900000002,
+      "total": 31405401.000000004,
       "customer_count": 2
     },
     {
@@ -17257,16 +17387,16 @@
       "customer_count": 2
     },
     {
+      "name": "Tepung 00 Fusion @25Kg",
+      "category": "Bakery",
+      "total": 14435225.26,
+      "customer_count": 8
+    },
+    {
       "name": "O Sole Olive Verdi Denocciolate 4.1 Kg",
       "category": "Other",
       "total": 13923423.440000001,
       "customer_count": 3
-    },
-    {
-      "name": "Tepung 00 Fusion @25Kg",
-      "category": "Bakery",
-      "total": 13885675.7,
-      "customer_count": 8
     },
     {
       "name": "Masterista Syrup Tropical Lychee 850 Ml",
@@ -17689,6 +17819,12 @@
       "customer_count": 1
     },
     {
+      "name": "Inofa Heat Treated Wheat Flour SF 346 @1kg/pack",
+      "category": "Flour Mip",
+      "total": 2080522.529999,
+      "customer_count": 4
+    },
+    {
       "name": "Masterista Syrup Premium Hazelnut 850 Ml",
       "category": "Beverage",
       "total": 2045315.322988,
@@ -17705,12 +17841,6 @@
       "category": "Beverage",
       "total": 1974000.0,
       "customer_count": 1
-    },
-    {
-      "name": "Inofa Heat Treated Wheat Flour SF 346 @1kg/pack",
-      "category": "Flour Mip",
-      "total": 1958022.529999,
-      "customer_count": 4
     },
     {
       "name": "O Sole Olive Nere Denocciolate 4.1 Kg",
@@ -17827,6 +17957,12 @@
       "customer_count": 2
     },
     {
+      "name": "Parrot High Fat Powder 1 Kg/pack",
+      "category": "Bakery",
+      "total": 1091495.51,
+      "customer_count": 2
+    },
+    {
       "name": "KIMBARA Chuck Tender MB 6-7",
       "category": "Frozen Meat",
       "total": 1089568.0,
@@ -17857,9 +17993,9 @@
       "customer_count": 2
     },
     {
-      "name": "Parrot High Fat Powder 1 Kg/pack",
+      "name": "Compound Parrot Gold 1Kg/pack",
       "category": "Bakery",
-      "total": 866270.28,
+      "total": 767567.64,
       "customer_count": 1
     },
     {
@@ -18334,23 +18470,23 @@
   "categories": [
     {
       "category": "Bakery",
-      "total": 1673429621.354666
+      "total": 1681862504.314666
     },
     {
       "category": "Frozen Meat",
-      "total": 1385795502.8
+      "total": 1386191502.8
     },
     {
       "category": "Beverage",
-      "total": 813924937.7222909
+      "total": 814061437.7222909
     },
     {
       "category": "Dairy",
-      "total": 381782246.5767711
+      "total": 383646408.80556005
     },
     {
       "category": "Frozen Fries",
-      "total": 263276568.75957406
+      "total": 263393685.85957405
     },
     {
       "category": "Other",
@@ -18362,7 +18498,7 @@
     },
     {
       "category": "Flour Mip",
-      "total": 80595877.32964
+      "total": 80785377.32964
     },
     {
       "category": "Frozen Sea Food",
@@ -18373,22 +18509,22 @@
     {
       "cls": "A",
       "accs": 12,
-      "rev": 3907395921,
-      "pct": 79.38287533124267,
+      "rev": 3912103124,
+      "pct": 79.29909854614515,
       "strat": "Top tier — Protect & Grow"
     },
     {
       "cls": "B",
-      "accs": 14,
-      "rev": 746352928,
-      "pct": 15.162948072469973,
+      "accs": 15,
+      "rev": 773343383,
+      "pct": 15.675822235395929,
       "strat": "Middle — Upsell"
     },
     {
       "cls": "C",
       "accs": 51,
-      "rev": 268466307,
-      "pct": 5.454176596287412,
+      "rev": 247904812,
+      "pct": 5.025079218458995,
       "strat": "Long tail — Review"
     }
   ],
@@ -18412,7 +18548,7 @@
       "name": "THE MAGANI HOTEL & SPA",
       "cls": "B",
       "product_count": 2,
-      "total": 68440000
+      "total": 70210000
     },
     {
       "rank": 4,
@@ -18432,6 +18568,6 @@
   "top_grower": {
     "name": "COURTYARD SEMINYAK",
     "mom_pct": 500.0,
-    "total": 70827790
+    "total": 71377340
   }
 }
