@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:18:51",
+  "generated_at": "2026-12-31T15:45:05",
   "months": [
     "January",
     "February",
@@ -3382,25 +3382,6 @@
           "total": 1081081.079988
         },
         {
-          "name": "Crr Rock'n Waffle Fries 250 Gr - Sample",
-          "category": "Other",
-          "monthly": [
-            12612.61,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 12612.61
-        },
-        {
           "name": "Crr Rock'n Waffle Fries 10Kg/Ctn",
           "category": "Frozen Fries",
           "monthly": [
@@ -3418,6 +3399,25 @@
             0.0
           ],
           "total": 5549549.549999999
+        },
+        {
+          "name": "Crr Rock'n Waffle Fries 250 Gr - Sample",
+          "category": "Other",
+          "monthly": [
+            12612.61,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 12612.61
         },
         {
           "name": "Maestro FF 10x10mm Straight Cut 2.5 Kg",
