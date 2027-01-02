@@ -1,1343 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+<title>MKS Bali Horeca Dashboard · Kuta–Seminyak</title>
+
 <meta name="theme-color" content="#0d1117">
-<title>Kuta–Seminyak Accounts — Sales Territory Briefing</title>
-<script>
-  document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');
-</script>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Horeca KS">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <style>
-  :root {
-    --bg: #0d1117;
-    --surface: #161b22;
-    --surface-2: #21262d;
-    --ink: #e6edf3;
-    --ink-2: #8b949e;
-    --ink-3: #6e7681;
-    --border: #30363d;
-    --border-2: #3d444d;
-    --accent: #58a6ff;
-    --accent-ink: #ffffff;
-    --accent-soft: rgba(88,166,255,0.15);
-    --secondary: #f0883e;
-    --secondary-soft: rgba(240,136,62,0.15);
-    --good: #3fb950;
-    --good-soft: rgba(63,185,80,0.15);
-    --info: #39c5cf;
-    --info-soft: rgba(57,197,207,0.15);
-    --warning: #e3b341;
-    --warning-soft: rgba(227,179,65,0.15);
-    --critical: #f85149;
-    --critical-soft: rgba(248,81,73,0.15);
-    --shadow: 0 1px 3px rgba(0,0,0,.5);
-    --radius: 8px;
-    color-scheme: dark;
-  }
-  :root[data-theme="light"] {
-    --bg: #f6f8fa; --surface: #ffffff; --surface-2: #eaeef2;
-    --ink: #1f2328; --ink-2: #57606a; --ink-3: #6e7781;
-    --border: #d0d7de; --border-2: #c4cbd2;
-    --accent: #0969da; --accent-ink: #ffffff; --accent-soft: #dbeafe;
-    --secondary: #bc4c00; --secondary-soft: #ffe8d6;
-    --good: #1a7f37; --good-soft: #d4edda;
-    --info: #0a7fc4; --info-soft: #d6f0f5;
-    --warning: #7d4e00; --warning-soft: #fdf0d0;
-    --critical: #cf222e; --critical-soft: #ffe0e2;
-    --shadow: 0 1px 3px rgba(0,0,0,.15);
-    color-scheme: light;
-  }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0d1117;--surf:#161b22;--surf2:#21262d;--bord:#30363d;
+  --txt:#e6edf3;--muted:#8b949e;--subtle:#6e7681;
+  --green:#3fb950;--gdim:#238636;
+  --blue:#58a6ff;--bdim:#1f6feb;
+  --orange:#f0883e;--red:#f85149;--purple:#bc8cff;
+  --yellow:#e3b341;--cyan:#39c5cf;
+  --monica:#58a6ff;--dewi:#58a6ff;--juni:#3fb950;
+  --shadow:0 1px 3px rgba(0,0,0,.5);
+  --hover-row:rgba(255,255,255,.03);
+  --chart-grid:rgba(255,255,255,0.06);
+}
+[data-theme="light"]{
+  --bg:#f6f8fa;--surf:#ffffff;--surf2:#eaeef2;--bord:#d0d7de;
+  --txt:#1f2328;--muted:#57606a;--subtle:#6e7781;
+  --green:#1a7f37;--gdim:#d4edda;
+  --blue:#0969da;--bdim:#dbeafe;
+  --orange:#bc4c00;--red:#cf222e;--purple:#8250df;
+  --yellow:#7d4e00;--cyan:#0a7fc4;
+  --monica:#0969da;--dewi:#0969da;--juni:#1a7f37;
+  --shadow:0 1px 3px rgba(0,0,0,.15);
+  --hover-row:rgba(0,0,0,.04);
+  --chart-grid:rgba(0,0,0,0.07);
+}
+html,body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;font-size:14px;line-height:1.5;min-height:100vh;transition:background .2s,color .2s;overflow-x:hidden;width:100%;max-width:100vw;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:5px;height:5px}
+::-webkit-scrollbar-track{background:var(--surf)}
+::-webkit-scrollbar-thumb{background:var(--bord);border-radius:3px}
 
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
-    font-size: 14px;
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-    transition: background .2s, color .2s;
-  }
-  ::selection { background: var(--accent); color: var(--accent-ink); }
-  ::-webkit-scrollbar { width: 6px; height: 6px; }
-  ::-webkit-scrollbar-track { background: var(--surface); }
-  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+/* ── Layout ── */
+.wrap{max-width:1440px;margin:0 auto;padding:0 16px;width:100%}
+.main{padding:20px 0 40px}
 
-  h1, h2, h3 { font-weight: 700; margin: 0; text-wrap: balance; }
+/* ── Header ── */
+.hdr{background:var(--surf);border-bottom:1px solid var(--bord);padding:12px 0;position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+[data-theme="dark"] .hdr{background:rgba(22,27,34,0.9)}
+[data-theme="light"] .hdr{background:rgba(255,255,255,0.9)}
+.hdr-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hdr-left{min-width:0}
+.hdr-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.hdr-title{font-size:17px;font-weight:700}
+.hdr-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.live-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;background:rgba(35,134,54,.3);color:var(--green);border-radius:20px;font-size:12px;font-weight:600;white-space:nowrap}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
 
-  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px 60px; }
+/* ── Section ── */
+.sec{margin-bottom:24px}
+.sec-title{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.sec-title::after{content:'';flex:1;height:1px;background:var(--bord)}
 
-  /* ---------- Header ---------- */
-  .masthead {
-    display: flex; justify-content: space-between; align-items: center;
-    gap: 16px; flex-wrap: wrap;
-    padding: 14px 0; margin-bottom: 24px;
-    border-bottom: 1px solid var(--border);
-    position: sticky; top: 0; z-index: 50;
-    background: var(--surface);
-    margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px;
-  }
-  .eyebrow {
-    font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
-    color: var(--ink-2); margin: 0 0 2px;
-  }
-  .masthead h1 { font-size: 17px; letter-spacing: -0.01em; }
-  .masthead .meta { color: var(--ink-2); font-size: 12px; margin-top: 2px; }
-  .masthead .period { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .live-badge {
-    display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
-    background: var(--good-soft); color: var(--good); border-radius: 20px;
-    font-size: 12px; font-weight: 600; white-space: nowrap;
-  }
-  .pulse { width: 7px; height: 7px; border-radius: 50%; background: var(--good); animation: pulse 2s infinite; }
-  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
+/* ── Card ── */
+.card{background:var(--surf);border:1px solid var(--bord);border-radius:8px;padding:16px}
+.card-hd{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px}
 
-  .theme-toggle { display: flex; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 3px; gap: 2px; }
-  .theme-toggle button {
-    font: inherit; border: none; background: none; color: var(--ink-3); cursor: pointer;
-    padding: 5px 7px; border-radius: 6px; display: flex; align-items: center;
-  }
-  .theme-toggle button.act { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
-  .theme-toggle button:hover { color: var(--ink); }
+/* ── Grids ── */
+.g6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.g7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+.kpi-row-fin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.kpi-row-ops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g21{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.g12{display:grid;grid-template-columns:1fr 2fr;gap:16px}
 
-  /* ---------- Mobile bottom nav ---------- */
-  .mob-nav {
-    display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--surface);
-    border-top: 1px solid var(--border); z-index: 200; padding: 6px 0 env(safe-area-inset-bottom, 6px);
-  }
-  .mob-nav-inner { display: flex; justify-content: space-around; }
-  .mnav-btn {
-    display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px 10px;
-    background: none; border: none; color: var(--ink-2); font: inherit; font-size: 10px;
-    cursor: pointer; border-radius: 6px;
-  }
-  .mnav-btn.act { color: var(--accent); }
-  .mnav-ico { width: 20px; height: 20px; }
+/* ── KPI Cards ── */
+.kpi{background:var(--surf);border:1px solid var(--bord);border-radius:8px;padding:14px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;min-height:102px}
+.kpi::before{content:'';position:absolute;top:0;left:0;right:0;height:2px}
+.kpi.g::before{background:var(--green)}
+.kpi.b::before{background:var(--blue)}
+.kpi.o::before{background:var(--orange)}
+.kpi.c::before{background:var(--cyan)}
+.kpi.p::before{background:var(--purple)}
+.kpi.r::before{background:var(--red)}
+.kpi.y::before{background:var(--yellow)}
+.kpi-lbl{font-size:11px;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.kpi-val{font-size:22px;font-weight:800;line-height:1.15}
+.kpi-val.g{color:var(--green)}.kpi-val.b{color:var(--blue)}.kpi-val.o{color:var(--orange)}
+.kpi-val.c{color:var(--cyan)}.kpi-val.p{color:var(--purple)}.kpi-val.r{color:var(--red)}
+.kpi-val.y{color:var(--yellow)}
+.kpi-sub{font-size:11px;color:var(--muted);margin-top:4px}
+.badge-pill{display:inline-flex;align-items:center;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;margin-top:4px}
+.pill-up{background:rgba(63,185,80,.15);color:var(--green)}
+.pill-down{background:rgba(248,81,73,.15);color:var(--red)}
+.pill-warn{background:rgba(240,136,62,.15);color:var(--orange)}
+.pill-info{background:rgba(88,166,255,.15);color:var(--blue)}
 
-  /* ---------- KPI strip ---------- */
-  .kpis {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
-    margin-bottom: 28px;
-  }
-  .kpi {
-    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-    padding: 14px; box-shadow: var(--shadow); position: relative; overflow: hidden;
-    display: flex; flex-direction: column; gap: 6px; min-width: 0;
-  }
-  .kpi::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--accent); }
-  .kpi.kpi--secondary::before { background: var(--secondary); }
-  .kpi.kpi--good::before { background: var(--good); }
-  .kpi.kpi--warning::before { background: var(--warning); }
-  .kpi.kpi--info::before { background: var(--info); }
-  .kpi.kpi--critical::before { background: var(--critical); }
-  .kpi.kpi--good .kpi-value { color: var(--good); }
-  .kpi.kpi--warning .kpi-value { color: var(--warning); }
-  .kpi.kpi--critical .kpi-value { color: var(--critical); }
-  .kpi.kpi--info .kpi-value { color: var(--info); }
-  .kpi.kpi--secondary .kpi-value { color: var(--secondary); }
-  .kpi-label { font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .kpi-value {
-    font-size: 22px; font-weight: 800; letter-spacing: -0.01em;
-    font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.15;
-  }
-  .kpi-sub { font-size: 11px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .kpi-sub b { color: var(--ink); }
-  .kpi-est { font-size: 11px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: -2px; }
-  .kpi-est b { color: var(--ink); font-weight: 700; }
-  .kpi-delta { font-weight: 700; }
-  .kpi-delta.up { color: var(--good); }
-  .kpi-delta.down { color: var(--critical); }
-  .progress-track {
-    height: 6px; border-radius: 4px; background: var(--surface-2); overflow: hidden; margin-top: 2px;
-  }
-  .progress-fill { height: 100%; border-radius: 4px; background: var(--accent); }
+/* ── Tables ── */
+.tbl-wrap{overflow-x:auto;border-radius:6px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{background:var(--surf2);color:var(--muted);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;padding:8px 10px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--bord)}
+td{padding:8px 10px;border-bottom:1px solid var(--bord);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:var(--hover-row)}
+.ta-r{text-align:right!important}
 
-  /* ---------- Section shell ---------- */
-  section.block { margin-bottom: 28px; }
-  .block-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
-  .block-head h2 {
-    font-size: 12px; font-weight: 600; color: var(--ink-2); text-transform: uppercase;
-    letter-spacing: 0.06em; display: flex; align-items: center; gap: 10px; flex: 1; min-width: 160px;
-  }
-  .block-head h2::after { content: ''; flex: 1; height: 1px; background: var(--border); }
-  .block-head .hint { font-size: 12px; color: var(--ink-2); white-space: nowrap; }
-  .card {
-    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-    box-shadow: var(--shadow); padding: 16px;
-  }
+/* ── Badges ── */
+.ba{display:inline-flex;align-items:center;padding:2px 6px;border-radius:4px;font-size:11px;font-weight:700}
+.ba-A{background:rgba(248,81,73,.15);color:#f85149}
+.ba-B{background:rgba(240,136,62,.15);color:#f0883e}
+.ba-C{background:rgba(139,148,158,.15);color:#8b949e}
+.ba-M,.ba-D{background:rgba(88,166,255,.15);color:var(--dewi)}
+.ba-J{background:rgba(63,185,80,.15);color:var(--juni)}
 
-  /* ---------- Trend chart ---------- */
-  .chart-wrap { position: relative; }
-  #trendSvg { width: 100%; height: auto; aspect-ratio: 1000 / 320; display: block; overflow: visible; }
-  .axis-label { font-size: 11px; fill: var(--ink-3); font-family: inherit; }
-  .grid-line { stroke: var(--border); stroke-width: 1; }
-  .trend-line { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-  .trend-line-partial { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6 4; }
-  .trend-area { fill: var(--accent); opacity: 0.10; }
-  .trend-dot { fill: var(--accent); stroke: var(--surface); stroke-width: 1.5; }
-  .trend-dot-partial { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
-  .target-line { stroke: var(--secondary); stroke-width: 1.6; stroke-dasharray: 5 4; fill: none; }
-  .target-label { font-size: 11.5px; fill: var(--secondary); font-weight: 600; }
-  .hover-dot { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
-  .hover-dot.partial { fill: var(--surface); }
-  .tooltip-mtd { opacity: 0.7; font-size: 0.9em; }
-  .hover-guide { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 2 3; }
-  .hover-hit { fill: transparent; }
+/* ── Salesperson cards ── */
+.sp-card{background:var(--surf);border:1px solid var(--bord);border-radius:8px;overflow:hidden}
+.sp-hd{padding:14px 16px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--bord)}
+.sp-name{font-size:17px;font-weight:800}
+.sp-name.m,.sp-name.d{color:var(--dewi)}.sp-name.j{color:var(--juni)}
+.sp-body{padding:16px}
+.sp-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.sp-ml{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+.sp-mv{font-size:15px;font-weight:700}
 
-  .chart-legend { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
-  .legend-item { display: flex; align-items: center; gap: 7px; font-size: 12.5px; color: var(--ink-2); }
-  .legend-swatch { width: 18px; height: 3px; border-radius: 2px; flex-shrink: 0; }
-  .legend-swatch.solid { background: var(--accent); }
-  .legend-swatch.dashed { background-image: repeating-linear-gradient(to right, var(--secondary) 0 5px, transparent 5px 9px); }
+/* ── Charts ── */
+.ch{position:relative;width:100%}
 
-  .tooltip {
-    position: fixed; pointer-events: none; z-index: 40;
-    background: var(--ink); color: var(--surface);
-    padding: 7px 10px; border-radius: 7px; font-size: 12.5px; line-height: 1.4;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.25); opacity: 0; transform: translate(-50%, -100%);
-    transition: opacity 0.08s ease; white-space: nowrap;
-  }
-  .tooltip.show { opacity: 1; }
-  .tooltip b { font-variant-numeric: tabular-nums; }
+/* ── Tabs ── */
+.tabs{display:flex;gap:2px;background:var(--surf2);border-radius:8px;padding:3px;margin-bottom:14px;overflow-x:auto}
+.tab-btn{flex:1;min-width:90px;padding:7px 10px;border:none;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;cursor:pointer;border-radius:6px;white-space:nowrap;transition:all .15s}
+.tab-btn.act{background:var(--surf);color:var(--txt);box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.tab-btn:hover:not(.act){background:rgba(255,255,255,.05);color:var(--txt)}
+.tab-panel{display:none}.tab-panel.act{display:block}
 
-  /* ---------- Ranked bar rows (top customers / categories / products) ---------- */
-  .rank-list { display: flex; flex-direction: column; gap: 10px; }
-  .rank-row { display: grid; grid-template-columns: 28px minmax(0,1fr) 96px; gap: 12px; align-items: center; }
-  .rank-row.products-row { grid-template-columns: 28px minmax(0,1fr) 130px; }
-  .rank-num { font-weight: 700; font-size: 13px; color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
-  .rank-main { min-width: 0; }
-  .rank-name-line { display: flex; justify-content: space-between; gap: 10px; font-size: 13.5px; margin-bottom: 4px; }
-  .rank-name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .rank-pct { color: var(--ink-2); font-variant-numeric: tabular-nums; flex-shrink: 0; }
-  .rank-track { height: 7px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
-  .rank-fill { height: 100%; border-radius: 4px; background: var(--accent); }
-  .rank-fill.secondary { background: var(--secondary); }
-  .rank-value { text-align: right; font-variant-numeric: tabular-nums; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
-  .rank-value .n { color: var(--ink-2); font-weight: 400; font-size: 12px; }
+/* ── Channel toggle ── */
+.ch-btn{padding:7px 18px;border:1px solid var(--bord);background:var(--surf2);color:var(--muted);border-radius:7px;font-size:13px;font-weight:600;cursor:pointer;transition:all .15s}
+.ch-btn.act{background:var(--surf);color:var(--txt);border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.ch-btn:hover:not(.act){color:var(--txt);border-color:var(--muted)}
 
-  /* ---------- Month segmented control ---------- */
-  .month-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
-  .month-tab {
-    font: inherit; font-size: 12.5px; font-weight: 600; padding: 6px 13px; border-radius: 100px;
-    border: 1px solid var(--border-2); background: var(--surface); color: var(--ink-2); cursor: pointer;
-  }
-  .month-tab:hover { color: var(--ink); border-color: var(--ink-3); }
-  .month-tab.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+/* ── Progress ── */
+.prog-wrap{background:var(--surf2);border-radius:3px;height:4px;margin-top:4px;overflow:hidden}
+.prog-bar{height:100%;border-radius:3px}
 
-  /* ---------- Clickable customer name (opens detail modal) ---------- */
-  .clickable-name { cursor: pointer; text-underline-offset: 2px; }
-  .clickable-name:hover { color: var(--accent); text-decoration: underline; }
+/* ── Opp cards ── */
+.opp{background:var(--surf);border:1px solid var(--bord);border-radius:8px;padding:13px 16px;display:flex;align-items:flex-start;gap:14px;margin-bottom:8px}
+.opp-rank{font-size:22px;font-weight:900;color:var(--subtle);min-width:30px;line-height:1.1}
+.opp-name{font-size:14px;font-weight:600;margin-bottom:3px}
+.opp-meta{font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px;margin-bottom:4px}
+.opp-act{font-size:12px;color:var(--orange)}
 
-  /* ---------- Status chips ---------- */
-  .chip {
-    display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 700;
-    padding: 3px 8px 3px 7px; border-radius: 100px; white-space: nowrap; letter-spacing: 0.01em;
-  }
-  .chip-icon { font-size: 9px; line-height: 1; }
-  .chip--growing { background: var(--good-soft); color: var(--good); }
-  .chip--new { background: var(--info-soft); color: var(--info); }
-  .chip--flat { background: var(--surface-2); color: var(--ink-2); }
-  .chip--declining { background: var(--warning-soft); color: var(--warning); }
-  .chip--churned { background: var(--critical-soft); color: var(--critical); }
-  .chip--tier-a { background: var(--accent-soft); color: var(--accent); }
-  .chip--tier-b { background: var(--secondary-soft); color: var(--secondary); }
-  .chip--p1 { background: var(--critical-soft); color: var(--critical); }
-  .chip--p2 { background: var(--warning-soft); color: var(--warning); }
-  .chip--p3 { background: var(--good-soft); color: var(--good); }
+/* ── Theme toggle ── */
+.theme-toggle{display:flex;background:var(--surf2);border:1px solid var(--bord);border-radius:8px;padding:3px;gap:2px}
+.tt-btn{background:transparent;border:none;width:30px;height:28px;border-radius:5px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:all .15s;font-size:14px}
+.tt-btn.act{background:var(--surf);color:var(--txt);box-shadow:var(--shadow)}
+.tt-btn:hover:not(.act){color:var(--txt);background:var(--hover-row)}
+[data-theme="light"] .live-badge{background:rgba(26,127,55,.12);color:var(--green)}
+[data-theme="light"] .tab-btn.act{box-shadow:0 1px 3px rgba(0,0,0,.12)}
+[data-theme="light"] .kpi::before{opacity:.85}
+[data-theme="light"] .ba-A{background:rgba(207,34,46,.1)}
+[data-theme="light"] .ba-B{background:rgba(188,76,0,.1)}
+[data-theme="light"] .ba-C{background:rgba(87,96,106,.1)}
+[data-theme="light"] .ba-M{background:rgba(9,105,218,.1)}
+[data-theme="light"] .ba-J{background:rgba(26,127,55,.1)}
+[data-theme="light"] .opp{box-shadow:0 1px 4px rgba(0,0,0,.06)}
 
-  /* ---------- Weekly action plan ---------- */
-  .week-plan-row { display: flex; gap: 12px; align-items: flex-start; padding: 10px 18px; border-bottom: 1px solid var(--border); font-size: 13px; }
-  .week-plan-row:last-child { border-bottom: none; }
-  .week-plan-day { min-width: 34px; font-size: 11px; font-weight: 700; color: var(--ink-2); letter-spacing: 0.05em; padding-top: 2px; }
-  .week-plan-text { flex: 1; }
+/* ── Action list ── */
+.action-item{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--bord)}
+.action-item:last-child{border-bottom:none}
+.action-day{font-size:10px;font-weight:700;color:var(--muted);min-width:32px}
 
-  /* ---------- Two-column action list ---------- */
-  .action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .action-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
-  .action-card-head { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; }
-  .action-card-head h3 { font-size: 15.5px; }
-  .action-card-head .count { font-size: 12px; font-weight: 700; color: var(--ink-2); font-variant-numeric: tabular-nums; }
-  .action-card-body { max-height: 380px; overflow-y: auto; }
-  .action-item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 18px; border-bottom: 1px solid var(--border); font-size: 13px; }
-  .action-item:last-child { border-bottom: none; }
-  .action-item .name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .action-item .detail { color: var(--ink-2); font-size: 12px; margin-top: 2px; }
-  .action-item .right { text-align: right; flex-shrink: 0; }
-  .action-item .value { font-variant-numeric: tabular-nums; font-weight: 600; }
-  .action-empty { padding: 24px 18px; color: var(--ink-3); font-size: 13px; text-align: center; }
+/* ── Divider ── */
+.div{height:1px;background:var(--bord);margin:14px 0}
 
-  /* ---------- Directory table ---------- */
-  .dir-controls { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
-  .search-input {
-    flex: 1; min-width: 220px; font: inherit; font-size: 13.5px; padding: 9px 12px;
-    border-radius: 8px; border: 1px solid var(--border-2); background: var(--surface); color: var(--ink);
-  }
-  .search-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-  .dir-count { font-size: 12.5px; color: var(--ink-2); white-space: nowrap; }
-  .dir-mobile-sort { display: none; gap: 6px; width: 100%; }
-  .dir-mobile-sort select {
-    flex: 1; font: inherit; font-size: 13.5px; padding: 9px 10px; border-radius: 8px;
-    border: 1px solid var(--border-2); background: var(--surface); color: var(--ink);
-  }
-  .dir-mobile-sort button {
-    font: inherit; font-size: 15px; padding: 9px 14px; border-radius: 8px;
-    border: 1px solid var(--border-2); background: var(--surface); color: var(--ink); cursor: pointer;
-  }
-  .table-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
-  table.directory { border-collapse: collapse; width: 100%; font-size: 13px; min-width: 780px; }
-  table.directory th {
-    position: sticky; top: 0; background: var(--surface-2); text-align: left; font-size: 11px;
-    letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-2); padding: 10px 14px;
-    border-bottom: 1px solid var(--border-2); cursor: pointer; user-select: none; white-space: nowrap;
-  }
-  table.directory th.num, table.directory td.num { text-align: right; }
-  table.directory th:hover { color: var(--ink); }
-  table.directory th .arrow { opacity: 0.4; margin-left: 3px; }
-  table.directory th.active .arrow { opacity: 1; color: var(--accent); }
-  table.directory td { padding: 9px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
-  table.directory tr:last-child td { border-bottom: none; }
-  table.directory tbody tr:hover { background: var(--surface-2); }
-  td.name-cell { font-weight: 600; max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  td.num { font-variant-numeric: tabular-nums; }
-  td.spark-cell svg { display: block; }
+/* ── Small top5 rows ── */
+.top5-row{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--bord)}
+.top5-row:last-child{border-bottom:none}
 
-  /* ---------- Customer detail modal ---------- */
-  .modal-backdrop {
-    position: fixed; inset: 0; background: rgba(20, 19, 15, 0.5); backdrop-filter: blur(1px);
-    display: flex; align-items: flex-start; justify-content: center; padding: 5vh 20px;
-    z-index: 60; opacity: 0; pointer-events: none; transition: opacity 0.12s ease;
-  }
-  .modal-backdrop.show { opacity: 1; pointer-events: auto; }
-  .modal {
-    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-    box-shadow: 0 24px 60px -12px rgba(0,0,0,0.5); width: 100%; max-width: min(1040px, 94vw);
-    max-height: 90vh; display: flex; flex-direction: column; overflow: hidden;
-    transform: translateY(-8px); transition: transform 0.12s ease;
-  }
-  .modal-backdrop.show .modal { transform: translateY(0); }
-  .modal-head { padding: 18px 22px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; gap: 14px; align-items: flex-start; }
-  .modal-head h3 { font-size: 19px; margin-bottom: 6px; }
-  .modal-head .sub { font-size: 12.5px; color: var(--ink-2); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
-  .modal-close {
-    font: inherit; font-size: 18px; line-height: 1; background: none; border: none; color: var(--ink-2);
-    cursor: pointer; padding: 4px 8px; border-radius: 6px; flex-shrink: 0;
-  }
-  .modal-close:hover { background: var(--surface-2); color: var(--ink); }
-  .modal-body { padding: 18px 22px 22px; overflow-y: auto; }
-  .modal-spark-row { display: flex; align-items: flex-end; gap: 4px; height: 56px; margin-bottom: 20px; }
-  .modal-spark-bar-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; }
-  .modal-spark-bar { width: 100%; border-radius: 3px 3px 0 0; background: var(--accent); min-height: 2px; }
-  .modal-spark-label { font-size: 10px; color: var(--ink-3); }
-  .modal-product-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  .modal-product-table th {
-    text-align: left; font-size: 10.5px; letter-spacing: 0.04em; text-transform: uppercase;
-    color: var(--ink-3); padding: 6px 8px; border-bottom: 1px solid var(--border-2); white-space: nowrap;
-  }
-  .modal-product-table th.num, .modal-product-table td.num { text-align: right; }
-  .modal-product-table td { padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
-  .modal-product-table tr:last-child td { border-bottom: none; }
-  .modal-product-table td.pname { font-weight: 600; }
-  .modal-product-table td.pcat { color: var(--ink-2); white-space: nowrap; }
-  .modal-product-table tfoot td { border-top: 2px solid var(--ink); border-bottom: none; font-weight: 700; }
-  .modal-product-table th:first-child, .modal-product-table td:first-child {
-    position: sticky; left: 0; background: var(--surface); min-width: 130px;
-  }
-  .modal-product-table tfoot td:first-child { background: var(--surface); }
+/* ── Rank numbers ── */
+.rk{font-size:11px;font-weight:700;color:var(--subtle)}
+.rk-1{color:#ffd700}.rk-2{color:#c0c0c0}.rk-3{color:#cd7f32}
 
-  /* ---------- Footer ---------- */
-  .foot {
-    margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border);
-    font-size: 12px; color: var(--ink-3); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
-  }
-  .foot code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-size: 11.5px; }
+/* ── Mobile nav ── */
+.mob-nav{display:none;position:fixed;bottom:0;left:0;right:0;background:var(--surf);border-top:1px solid var(--bord);z-index:200;padding:6px 4px max(8px, env(safe-area-inset-bottom, 8px));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+[data-theme="dark"] .mob-nav{background:rgba(22,27,34,0.92)}
+[data-theme="light"] .mob-nav{background:rgba(255,255,255,0.92)}
+.mob-nav-inner{display:flex;justify-content:space-around;align-items:center;max-width:540px;margin:0 auto}
+.mnav-btn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:5px 2px;background:none;border:none;color:var(--muted);font-size:10px;font-weight:600;cursor:pointer;border-radius:8px;transition:all .15s ease;min-height:44px}
+.mnav-btn:active{transform:scale(0.95)}
+.mnav-btn.act{color:var(--blue);background:rgba(88,166,255,0.12)}
+[data-theme="light"] .mnav-btn.act{color:var(--blue);background:rgba(9,105,218,0.08)}
+.mnav-ico{font-size:16px;line-height:1}
 
-  @media (max-width: 860px) {
-    .kpis { grid-template-columns: repeat(2, 1fr); }
-    .action-grid { grid-template-columns: 1fr; }
-    .masthead { flex-direction: column; align-items: flex-start; }
-    .masthead .period { text-align: left; }
-  }
-  @media (max-width: 480px) {
-    .kpis { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 768px) {
-    .modal-backdrop { padding: 0; align-items: stretch; }
-    .modal { max-width: 100%; width: 100%; height: 100%; max-height: 100%; border-radius: 0; }
+/* ── Responsive ── */
+@media(max-width:1100px){
+  .g6{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .g7{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .kpi-row-fin{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi-row-ops{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .g21{grid-template-columns:minmax(0,1fr)}
+  .g12{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:768px){
+  .wrap{padding:0 12px}
+  .hdr{padding:8px 0}
+  .hdr-inner{display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:center}
+  .hdr-left{grid-column:1;min-width:0}
+  .hdr-title{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hdr-sub{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+  .hdr-right{grid-column:2;grid-row:1 / span 2;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+  .hdr-asof{display:none}
+  .live-badge{padding:2px 8px;font-size:11px}
+  .tt-btn{width:27px;height:25px;font-size:13px}
 
-    /* Room for the fixed bottom mobile nav */
-    .wrap { padding-bottom: 72px; }
-    .mob-nav { display: block; }
+  .main{padding:14px 0 80px}
+  .sec{margin-bottom:18px}
+  .sec-title{font-size:11.5px;margin-bottom:10px}
 
-    /* Bigger tap targets */
-    .month-tab { padding: 9px 15px; }
-    .theme-toggle button { padding: 8px 9px; }
+  .g6{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .g7{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .kpi-row-fin{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}
+  .kpi-row-fin .kpi:first-child{grid-column:1 / -1;padding:14px 16px;background:linear-gradient(135deg, var(--surf) 0%, rgba(63,185,80,0.08) 100%)}
+  .kpi-row-fin .kpi:first-child .kpi-val{font-size:24px}
+  .kpi-row-ops{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .kpi-row-ops .kpi:last-child{grid-column:1 / -1}
+  .g2{grid-template-columns:minmax(0,1fr);gap:14px}
+  .g3{grid-template-columns:minmax(0,1fr);gap:14px}
+  .g21{grid-template-columns:minmax(0,1fr);gap:14px}
+  .g12{grid-template-columns:minmax(0,1fr);gap:14px}
 
-    /* Month tabs: horizontal scroll strip instead of wrapping */
-    .month-tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; -webkit-overflow-scrolling: touch; }
-    .month-tab { flex-shrink: 0; }
+  .kpi{padding:12px;min-width:0;overflow:hidden}
+  .kpi-lbl{font-size:10.5px}
+  .kpi-val{font-size:18px;word-break:break-word}
+  .kpi-sub{font-size:10.5px;line-height:1.3;word-break:break-word}
 
-    /* Directory: hide desktop column-header sort, show mobile select */
-    .dir-mobile-sort { display: flex; }
+  .sp-card{border-radius:10px}
+  .sp-hd{padding:12px 14px}
+  .sp-name{font-size:16px}
+  .sp-body{padding:14px}
+  .sp-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
+  .sp-ml{font-size:9.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sp-mv{font-size:14px}
 
-    /* Directory: table rows become stacked cards */
-    .table-scroll { overflow-x: visible; border: none; box-shadow: none; background: transparent; }
-    table.directory { min-width: 0; }
-    table.directory thead { display: none; }
-    table.directory tbody { display: block; }
-    table.directory tr {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 3px 10px;
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      box-shadow: var(--shadow); padding: 12px 14px; margin-bottom: 10px;
-    }
-    table.directory td { border-bottom: none; padding: 2px 0; }
-    table.directory td.rank-cell { order: 1; flex: 0 0 auto; color: var(--ink-3); font-weight: 700; }
-    table.directory td.name-cell {
-      order: 2; flex: 1 1 auto; min-width: 0; max-width: none; white-space: normal;
-      font-size: 14.5px;
-    }
-    table.directory td[data-label="Status"] { order: 3; flex: 0 0 auto; }
-    table.directory td[data-label="Trend"] {
-      order: 4; flex: 1 1 100%; display: flex; justify-content: space-between; align-items: center;
-    }
-    table.directory td[data-label="Total"],
-    table.directory td[data-label="Products"],
-    table.directory td[data-label="Last active"] {
-      order: 5; flex: 1 1 45%; display: flex; justify-content: space-between; align-items: center;
-      font-size: 12.5px;
-    }
-    table.directory td[data-label]::before {
-      content: attr(data-label); font-size: 10.5px; font-weight: 600; color: var(--ink-3);
-      text-transform: uppercase; letter-spacing: 0.03em; margin-right: 8px;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    * { transition: none !important; }
-  }
+  .card{padding:14px;border-radius:10px}
+  .card-hd{font-size:10.5px;margin-bottom:10px}
+
+  #insights-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px}
+  .opp{padding:11px 12px;gap:10px;border-radius:8px}
+  .opp-rank{font-size:18px;min-width:24px}
+  .opp-name{font-size:13.5px}
+  .opp-meta{font-size:11px;gap:6px}
+
+  .mob-nav{display:block}
+}
+@media(max-width:480px){
+  .wrap{padding:0 10px}
+  .kpi-val{font-size:16.5px}
+  .g7 .kpi:first-child .kpi-val, .kpi-row-fin .kpi:first-child .kpi-val{font-size:22px}
+}
 </style>
+</head>
+<body>
 
+<!-- HEADER -->
+<header class="hdr">
+  <div class="wrap">
+    <div class="hdr-inner">
+      <div class="hdr-left">
+        <div class="hdr-title">MKS Bali Horeca · Kuta–Seminyak</div>
+        <div class="hdr-sub" id="hdr-period">Salesperson: Dona &nbsp;|&nbsp; Jan – Nov 2026</div>
+      </div>
+      <div class="hdr-right">
+        <span id="year-switch" style="display:inline-flex;gap:6px"></span>
+        <span class="live-badge"><span class="pulse"></span>Live Data</span>
+        <span id="hdr-asof" class="hdr-asof" style="font-size:12px;color:var(--muted)">As of Jun 2026</span>
+        <div class="theme-toggle" id="themeToggle">
+          <button class="tt-btn" id="tt-light" onclick="setTheme('light')" title="Light mode">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+          <button class="tt-btn" id="tt-dark" onclick="setTheme('dark')" title="Dark mode">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button class="tt-btn" id="tt-system" onclick="setTheme('system')" title="System default">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN -->
+<div class="main">
 <div class="wrap">
 
-  <header class="masthead">
-    <div>
-      <p class="eyebrow" id="eyebrow"></p>
-      <h1 id="title"></h1>
-      <div id="viewSwitch" style="display:flex;gap:12px;font-size:12px;margin-top:4px"></div>
-      <p class="meta" id="metaLine">76 accounts · 205 products</p>
+<!-- KPI STRIP (Two-Tier Layout) -->
+<div class="sec" id="s-kpi">
+  <!-- Tier 1: Financial Performance -->
+  <div class="kpi-row-fin">
+    <div class="kpi g">
+      <div>
+        <div class="kpi-lbl">Revenue YTD</div>
+        <div class="kpi-val g" id="kpi-ytd-val">IDR 8.15 M</div>
+      </div>
+      <div class="kpi-sub" id="kpi-ytd-sub">Jan – Jun 2026 · F&amp;B only</div>
     </div>
-    <div class="period">
-      <span class="live-badge"><span class="pulse"></span>Auto-updated</span>
-      <span id="yearSwitch" style="display:inline-flex;gap:8px;font-size:12px"></span>
-      <span id="periodLabel" style="font-size:12px;color:var(--ink-2)">Jan – Jul</span>
-      <div class="theme-toggle" id="themeToggle">
-        <button id="tt-light" onclick="setTheme('light')" title="Light mode">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-        </button>
-        <button id="tt-dark" onclick="setTheme('dark')" title="Dark mode">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
+    <div class="kpi b">
+      <div>
+        <div class="kpi-lbl" id="kpi-lastmon-lbl">May Revenue</div>
+        <div class="kpi-val b" id="kpi-lastmon-val">—</div>
+      </div>
+      <div>
+        <span class="badge-pill" id="kpi-lastmon-badge" style="display:none"></span>
       </div>
     </div>
-  </header>
-
-  <section class="kpis" id="kpiStrip" data-page="overview"></section>
-
-  <section class="block" data-page="overview">
-    <div class="block-head">
-      <h2>Monthly revenue vs. target</h2>
-      <div class="hint">Hover a point for the exact figure</div>
+    <div class="kpi o">
+      <div>
+        <div class="kpi-lbl" id="kpi-vstarget-lbl">vs Target</div>
+        <div class="kpi-val o" id="kpi-vs-target">—</div>
+      </div>
+      <div class="kpi-sub"><span id="target-plan"></span> · <span id="target-display">—</span></div>
     </div>
-    <div class="card chart-wrap">
-      <svg id="trendSvg" viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid meet"></svg>
-      <div class="chart-legend">
-        <span class="legend-item"><span class="legend-swatch solid"></span>Revenue</span>
-        <span class="legend-item"><span class="legend-swatch dashed"></span>Target</span>
+    <div class="kpi y">
+      <div>
+        <div class="kpi-lbl" id="kpi-currmonth-lbl">Jun Revenue (MTD)</div>
+        <div class="kpi-val y" id="kpi-currmonth-val">—</div>
+      </div>
+      <div>
+        <div class="kpi-sub" id="kpi-currmonth-sub">excl. Balian</div>
+        <span class="badge-pill" id="kpi-currmonth-est" style="display:none"></span>
       </div>
     </div>
-  </section>
+  </div>
 
-  <section class="block" data-page="accounts">
-    <div class="block-head">
-      <h2>Top accounts</h2>
-      <div class="hint" id="concentrationHint"></div>
-    </div>
-    <div class="card">
-      <div class="month-tabs" id="monthTabs"></div>
-      <div class="rank-list" id="topCustomers"></div>
-    </div>
-  </section>
-
-  <section class="block" data-page="accounts">
-    <div class="block-head">
-      <h2>Customer segmentation (ABC)</h2>
-      <div class="hint">Cumulative revenue share — A = top 80%, B = next 15%, C = long tail</div>
-    </div>
-    <div class="card">
-      <div class="rank-list" id="abcTiers"></div>
-    </div>
-  </section>
-
-  <section class="block" data-page="actions">
-    <div class="block-head">
-      <h2>This week's action plan</h2>
-      <div class="hint" id="planPeriod">Auto-generated from the latest data</div>
-    </div>
-    <div class="action-card">
-      <div class="action-card-body" id="weeklyPlanBody" style="max-height:none"></div>
-    </div>
-  </section>
-
-  <section class="block" data-page="actions">
-    <div class="block-head">
-      <h2>This month's action list</h2>
-      <div class="hint">Where a new salesperson should spend the first calls</div>
-    </div>
-    <div class="action-grid">
-      <div class="action-card">
-        <div class="action-card-head"><h3>Re-engage — went quiet</h3><span class="count" id="atRiskCount"></span></div>
-        <div class="action-card-body" id="atRiskList"></div>
+  <!-- Tier 2: Operations & Accounts -->
+  <div class="kpi-row-ops">
+    <div class="kpi c">
+      <div>
+        <div class="kpi-lbl">Active Customers</div>
+        <div class="kpi-val c" id="kpi-cust-val">174</div>
       </div>
-      <div class="action-card">
-        <div class="action-card-head"><h3 id="upsellHead">Grow — accounts on 1–2 products</h3><span class="count" id="upsellCount"></span></div>
-        <div class="action-card-body" id="upsellList"></div>
+      <div class="kpi-sub" id="kpi-cust-sub">58 Dona · 116 Juni</div>
+    </div>
+    <div class="kpi p">
+      <div>
+        <div class="kpi-lbl">SKUs Sold</div>
+        <div class="kpi-val p" id="kpi-skus-val">205</div>
+      </div>
+      <div class="kpi-sub">Unique products</div>
+    </div>
+    <div class="kpi r">
+      <div>
+        <div class="kpi-lbl">Dormant Accounts</div>
+        <div class="kpi-val r" id="kpi-dorm-val">34</div>
+      </div>
+      <div>
+        <span class="badge-pill pill-down" id="kpi-dorm-badge">—</span>
       </div>
     </div>
-  </section>
-
-  <section class="block" data-page="products">
-    <div class="block-head">
-      <h2>What's selling</h2>
-      <div class="hint">By category, across all accounts</div>
-    </div>
-    <div class="card">
-      <div class="rank-list" id="categoryList"></div>
-    </div>
-  </section>
-
-  <section class="block" data-page="accounts">
-    <div class="block-head">
-      <h2>Full account directory</h2>
-      <div class="hint">Search, or click a column to sort — this replaces the spreadsheet</div>
-    </div>
-    <div class="dir-controls">
-      <input type="text" class="search-input" id="searchInput" placeholder="Search accounts…" autocomplete="off">
-      <span class="dir-count" id="dirCount"></span>
-      <div class="dir-mobile-sort">
-        <select id="dirSortSelect" aria-label="Sort accounts by">
-          <option value="rank">Sort: Rank</option>
-          <option value="name">Sort: Account</option>
-          <option value="total">Sort: Total</option>
-          <option value="product_count">Sort: Products</option>
-          <option value="cls">Sort: Tier</option>
-          <option value="status">Sort: Status</option>
-          <option value="last_active_month">Sort: Last active</option>
-        </select>
-        <button id="dirSortDir" title="Toggle sort direction" aria-label="Toggle sort direction">▾</button>
-      </div>
-    </div>
-    <div class="table-scroll">
-      <table class="directory" id="dirTable">
-        <thead>
-          <tr>
-            <th data-key="rank" class="num">#<span class="arrow">▾</span></th>
-            <th data-key="name">Account<span class="arrow">▾</span></th>
-            <th data-key="total" class="num">Total<span class="arrow">▾</span></th>
-            <th>Trend</th>
-            <th data-key="product_count" class="num">Products<span class="arrow">▾</span></th>
-            <th data-key="cls">Tier<span class="arrow">▾</span></th>
-            <th data-key="status">Status<span class="arrow">▾</span></th>
-            <th data-key="last_active_month">Last active<span class="arrow">▾</span></th>
-          </tr>
-        </thead>
-        <tbody id="dirBody"></tbody>
-      </table>
-    </div>
-  </section>
-
-  <div class="foot">
-    <div id="generatedLine"></div>
   </div>
 </div>
 
-<nav class="mob-nav">
+<!-- REVENUE TREND + TOP 10 -->
+<div class="sec" id="s-revenue">
+  <div class="sec-title">Revenue Trends</div>
+  <div class="g21" style="margin-bottom:16px">
+
+    <!-- Revenue chart -->
+    <div class="card">
+      <div class="card-hd">Monthly F&amp;B Revenue · Dona (IDR)</div>
+      <div class="ch" style="height:250px"><canvas id="cRevenue"></canvas></div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px;font-size:11px;color:var(--muted)">
+        <span><span style="display:inline-block;width:14px;height:3px;background:var(--dewi);border-radius:2px;vertical-align:middle;margin-right:4px"></span>Dona</span>
+        <span><span style="display:inline-block;width:14px;height:3px;background:var(--juni);border-radius:2px;vertical-align:middle;margin-right:4px"></span>Juni</span>
+        <span><span style="display:inline-block;width:14px;height:3px;background:#a371f7;border-radius:2px;vertical-align:middle;margin-right:4px"></span>Combined</span>
+        <span><span style="display:inline-block;width:14px;height:0;border-top:2px dashed var(--orange);vertical-align:middle;margin-right:4px"></span>Team Target</span>
+      </div>
+    </div>
+
+    <!-- Top 10 table -->
+    <div class="card" style="padding:16px 0">
+      <div class="card-hd" style="padding:0 16px">Top 10 Customers · YTD</div>
+      <div class="tbl-wrap" style="max-height:300px;overflow-y:auto">
+        <table>
+          <thead><tr><th>#</th><th>Customer</th><th>Cls</th><th>SP</th><th class="ta-r">Revenue</th></tr></thead>
+          <tbody id="t-top10"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Balian chart -->
+  <div class="card">
+    <div class="card-hd">Balian Revenue Trend · Dona (IDR)</div>
+    <div class="ch" style="height:150px"><canvas id="cBalian"></canvas></div>
+  </div>
+</div>
+
+<!-- SALESPERSON -->
+<div class="sec" id="s-sales">
+  <div class="sec-title">Salesperson Performance</div>
+  <div class="g2">
+
+    <!-- Dona -->
+    <div class="sp-card" style="border-top:3px solid var(--dewi)">
+      <div class="sp-hd">
+        <div>
+          <div class="sp-name d">Dona</div>
+          <div id="monica-cust-sub" style="font-size:12px;color:var(--muted)">F&amp;B + Balian · 58 customers</div>
+        </div>
+        <div style="text-align:right">
+          <div id="monica-ytd-val" style="font-size:20px;font-weight:800;color:var(--dewi)">IDR 5.13 M</div>
+          <div style="font-size:11px;color:var(--muted)">F&amp;B Revenue YTD</div>
+        </div>
+      </div>
+      <div class="sp-body">
+        <div class="sp-metrics">
+          <div><div class="sp-ml">Avg Order Val</div><div class="sp-mv" style="color:var(--dewi)" data-aov>5.64 Jt</div></div>
+          <div><div class="sp-ml">Top-3 Conc.</div><div class="sp-mv" id="monica-top3-val" style="color:var(--orange)">46.7%</div></div>
+          <div><div id="monica-mom-lbl" class="sp-ml">vs previous month</div><div id="monica-mom-val" class="sp-mv" >—</div></div>
+        </div>
+        <div class="card-hd">Monthly (IDR Miliar)</div>
+        <div class="ch" style="height:110px"><canvas id="cMonica"></canvas></div>
+        <div class="div"></div>
+        <div class="card-hd">Top 10 Customers</div>
+        <div id="monica-top10"></div>
+      </div>
+    </div>
+
+    <!-- Juni -->
+    <div class="sp-card" style="border-top:3px solid var(--juni)">
+      <div class="sp-hd">
+        <div>
+          <div class="sp-name j">Juni</div>
+          <div id="juni-cust-sub" style="font-size:12px;color:var(--muted)">F&amp;B + Balian · 116 customers</div>
+        </div>
+        <div style="text-align:right">
+          <div id="juni-ytd-val" style="font-size:20px;font-weight:800;color:var(--juni)">IDR 3.02 M</div>
+          <div style="font-size:11px;color:var(--muted)">F&amp;B Revenue YTD</div>
+        </div>
+      </div>
+      <div class="sp-body">
+        <div class="sp-metrics">
+          <div><div class="sp-ml">Avg Order Val</div><div class="sp-mv" style="color:var(--juni)" data-aov>3.64 Jt</div></div>
+          <div><div class="sp-ml">Top-3 Conc.</div><div class="sp-mv" id="juni-top3-val" style="color:var(--orange)">57.2%</div></div>
+          <div><div id="juni-mom-lbl" class="sp-ml">vs previous month</div><div id="juni-mom-val" class="sp-mv" >—</div></div>
+        </div>
+        <div class="card-hd">Monthly (IDR Miliar)</div>
+        <div class="ch" style="height:110px"><canvas id="cJuni"></canvas></div>
+        <div class="div"></div>
+        <div class="card-hd">Top 10 Customers</div>
+        <div id="juni-top10"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SEGMENTATION + PRODUCTS -->
+<div class="sec" id="s-products">
+  <div class="sec-title">Segmentation &amp; Products</div>
+  <div class="g12">
+    <div class="card">
+      <div class="card-hd">ABC Customer Segmentation</div>
+      <div class="ch" style="height:200px"><canvas id="cABC"></canvas></div>
+      <div style="margin-top:14px" id="abc-rows"></div>
+    </div>
+    <div class="card">
+      <div class="card-hd">Top 10 Products by Revenue (IDR)</div>
+      <div class="ch" style="height:300px"><canvas id="cProducts"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<!-- CUSTOMER INSIGHTS -->
+<div class="sec" id="s-customers">
+  <div class="sec-title">Advanced Customer Insights</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px" id="insights-grid">
+    <!-- Insights cards will be injected here via JS -->
+  </div>
+</div>
+
+<!-- OPPORTUNITIES -->
+<div class="sec" id="s-opps">
+  <div class="sec-title">Top Growth Opportunities</div>
+  <div id="opp-list"></div>
+</div>
+
+
+
+</div><!-- /wrap -->
+</div><!-- /main -->
+
+<!-- MODAL -->
+<div id="cust-modal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.65);z-index:999;align-items:center;justify-content:center;padding:12px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)">
+  <div style="background:var(--surf);width:100%;max-width:500px;border-radius:12px;border:1px solid var(--bord);box-shadow:0 10px 30px rgba(0,0,0,0.5);display:flex;flex-direction:column;max-height:85vh;overflow:hidden">
+    <div style="padding:14px 16px;border-bottom:1px solid var(--bord);display:flex;justify-content:space-between;align-items:center">
+      <h3 id="modal-title" style="margin:0;font-size:15px;font-weight:700">Customer</h3>
+      <button onclick="document.getElementById('cust-modal').style.display='none'" style="background:var(--surf2);border:1px solid var(--bord);color:var(--txt);cursor:pointer;font-size:18px;width:34px;height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;line-height:1" aria-label="Close modal">&times;</button>
+    </div>
+    <div id="modal-body" style="padding:16px;overflow-y:auto;flex:1;-webkit-overflow-scrolling:touch"></div>
+  </div>
+</div>
+
+<!-- MOBILE NAV -->
+<nav class="mob-nav" aria-label="Dashboard mobile navigation">
   <div class="mob-nav-inner">
-    <button class="mnav-btn act" id="mn-overview" onclick="mobNav('overview', this)">
-      <svg class="mnav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-      Overview
-    </button>
-    <button class="mnav-btn" id="mn-accounts" onclick="mobNav('accounts', this)">
-      <svg class="mnav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-      Accounts
-    </button>
-    <button class="mnav-btn" id="mn-actions" onclick="mobNav('actions', this)">
-      <svg class="mnav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-      Actions
-    </button>
-    <button class="mnav-btn" id="mn-products" onclick="mobNav('products', this)">
-      <svg class="mnav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-      Products
-    </button>
+    <button class="mnav-btn act" id="mn-overview" onclick="mobNav('overview',this)"><span class="mnav-ico">📊</span>Overview</button>
+    <button class="mnav-btn" id="mn-sales" onclick="mobNav('sales',this)"><span class="mnav-ico">👥</span>Sales</button>
+    <button class="mnav-btn" id="mn-customers" onclick="mobNav('customers',this)"><span class="mnav-ico">🎯</span>Insights</button>
+    <button class="mnav-btn" id="mn-products" onclick="mobNav('products',this)"><span class="mnav-ico">📦</span>Products</button>
+    <button class="mnav-btn" id="mn-all" onclick="mobNav('all',this)"><span class="mnav-ico">📑</span>All</button>
   </div>
 </nav>
 
-<div class="tooltip" id="tooltip"></div>
-
-<div class="modal-backdrop" id="modalBackdrop">
-  <div class="modal" role="dialog" aria-modal="true">
-    <div class="modal-head">
-      <div>
-        <h3 id="modalName"></h3>
-        <div class="sub" id="modalSub"></div>
-      </div>
-      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
-    </div>
-    <div class="modal-body" id="modalBody"></div>
-  </div>
-</div>
-
-<script id="dashboard-data" type="application/json">{"generated_at": "2027-01-02T10:19:23", "months": ["January*"], "partial_month": "January*", "monthly_totals": [3844504.669977], "grand_total": 3844504.669977, "run_rate": 0, "monthly_target": 1000000000, "target_progress_pct": 0.0, "monthly_targets": [1000000000], "current_month_target": 1000000000, "current_month_actual": 3844504.669977, "current_month_progress_pct": 0.3844504669977, "current_month_elapsed_days": 2, "current_month_total_days": 31, "current_month_estimated": 59589822.3846435, "current_month_estimated_pct": 5.95898223846435, "customer_count": 4, "product_count": 8, "top5_pct_of_total": 100.0, "top10_pct_of_total": 100.0, "customers": [{"name": "ALILA HOTEL SEMINYAK", "monthly": [1550810.84], "products": [{"name": "Earl Grey @50TB/Box", "category": "Beverage", "monthly": [306306.32], "total": 306306.32}, {"name": "Jasmine Tea @250gr/Pouch", "category": "Beverage", "monthly": [740000.0], "total": 740000.0}, {"name": "Peppermint Tea @50tb/Box", "category": "Beverage", "monthly": [306306.32], "total": 306306.32}, {"name": "Savis Pure Bunga Telang 200 Gr", "category": "Beverage", "monthly": [198198.2], "total": 198198.2}], "total": 1550810.84, "rank": 1, "pct_of_total": 40.33837836407877, "product_count": 4, "status": "flat", "mom_pct": null, "last_active_month": "January*", "cls": "A"}, {"name": "GRAND MERCURE SEMINYAK", "monthly": [1441441.5799770001], "products": [{"name": "Premium Hash Brown 2Kg", "category": "Frozen Fries", "monthly": [468468.499995], "total": 468468.499995}, {"name": "Premium Straight Cut 2Kg", "category": "Frozen Fries", "monthly": [972973.079982], "total": 972973.079982}], "total": 1441441.5799770001, "rank": 2, "pct_of_total": 37.49355778479582, "product_count": 2, "status": "flat", "mom_pct": null, "last_active_month": "January*", "cls": "A"}, {"name": "PADMA BALI RESORT", "monthly": [800000.0], "products": [{"name": "Masterista Ceremonial Pure Matcha Powder 500 Gr", "category": "Beverage", "monthly": [800000.0], "total": 800000.0}], "total": 800000.0, "rank": 3, "pct_of_total": 20.808922570636028, "product_count": 1, "status": "flat", "mom_pct": null, "last_active_month": "January*", "cls": "C"}, {"name": "ANATHERA RESORT KUTA", "monthly": [52252.25], "products": [{"name": "Masterista Sweet Sauce Caramel 500 Gr", "category": "Beverage", "monthly": [52252.25], "total": 52252.25}], "total": 52252.25, "rank": 4, "pct_of_total": 1.3591412804893954, "product_count": 1, "status": "flat", "mom_pct": null, "last_active_month": "January*", "cls": "C"}], "at_risk": [], "upsell_targets": [{"name": "GRAND MERCURE SEMINYAK", "monthly": [1441441.5799770001], "products": [{"name": "Premium Hash Brown 2Kg", "category": "Frozen Fries", "monthly": [468468.499995], "total": 468468.499995}, {"name": "Premium Straight Cut 2Kg", "category": "Frozen Fries", "monthly": [972973.079982], "total": 972973.079982}], "total": 1441441.5799770001, "rank": 2, "pct_of_total": 37.49355778479582, "product_count": 2, "status": "flat", "mom_pct": null, "last_active_month": "January*", "cls": "A"}, {"name": "PADMA BALI RESORT", "monthly": [800000.0], "products": [{"name": "Masterista Ceremonial Pure Matcha Powder 500 Gr", "category": "Beverage", "monthly": [800000.0], "total": 800000.0}], "total": 800000.0, "rank": 3, "pct_of_total": 20.808922570636028, "product_count": 1, "status": "flat", "mom_pct": null, "last_active_month": "January*", "cls": "C"}, {"name": "ANATHERA RESORT KUTA", "monthly": [52252.25], "products": [{"name": "Masterista Sweet Sauce Caramel 500 Gr", "category": "Beverage", "monthly": [52252.25], "total": 52252.25}], "total": 52252.25, "rank": 4, "pct_of_total": 1.3591412804893954, "product_count": 1, "status": "flat", "mom_pct": null, "last_active_month": "January*", "cls": "C"}], "products": [{"name": "Premium Straight Cut 2Kg", "category": "Frozen Fries", "total": 972973.079982, "customer_count": 1}, {"name": "Masterista Ceremonial Pure Matcha Powder 500 Gr", "category": "Beverage", "total": 800000.0, "customer_count": 1}, {"name": "Jasmine Tea @250gr/Pouch", "category": "Beverage", "total": 740000.0, "customer_count": 1}, {"name": "Premium Hash Brown 2Kg", "category": "Frozen Fries", "total": 468468.499995, "customer_count": 1}, {"name": "Earl Grey @50TB/Box", "category": "Beverage", "total": 306306.32, "customer_count": 1}, {"name": "Peppermint Tea @50tb/Box", "category": "Beverage", "total": 306306.32, "customer_count": 1}, {"name": "Savis Pure Bunga Telang 200 Gr", "category": "Beverage", "total": 198198.2, "customer_count": 1}, {"name": "Masterista Sweet Sauce Caramel 500 Gr", "category": "Beverage", "total": 52252.25, "customer_count": 1}], "categories": [{"category": "Beverage", "total": 2403063.0900000003}, {"category": "Frozen Fries", "total": 1441441.5799770001}], "abc": [{"cls": "A", "accs": 2, "rev": 2992252, "pct": 77.83193614887458, "strat": "Top tier — Protect & Grow"}, {"cls": "B", "accs": 0, "rev": 0, "pct": 0.0, "strat": "Middle — Upsell"}, {"cls": "C", "accs": 2, "rev": 852252, "pct": 22.16806385112542, "strat": "Long tail — Review"}], "opportunities": [{"rank": 1, "name": "ALILA HOTEL SEMINYAK", "cls": "A", "product_count": 4, "total": 1550811}], "top_grower": null, "title": "Kuta–Seminyak Accounts", "eyebrow": "Territory Briefing · Handover Edition", "sales_label": "Dona", "sales_targets": [437147359], "year": 2027, "years": [{"label": "2026", "href": "2026.html", "on": false}, {"label": "2027", "href": "index.html", "on": true}], "views": [], "extra_link": null}</script>
 <script>
-(function () {
-  "use strict";
-  const DATA = JSON.parse(document.getElementById('dashboard-data').textContent);
+(function(){var y=new URLSearchParams(location.search).get('y');
+document.write('<script src="'+(/^20\d\d$/.test(y)?'data-'+y+'.js':'data.js')+'?v=9"><\/script>');})();
+</script>
+<script>
+// ════════════════════════════════════════════
+// HELPERS
+// ════════════════════════════════════════════
+function idr(v,compact=true){
+  if(!v||v===0)return'IDR 0';
+  const a=Math.abs(v);
+  if(compact){
+    if(a>=1e9)return'IDR '+(v/1e9).toFixed(2)+' M';
+    if(a>=1e6)return'IDR '+(v/1e6).toFixed(1)+' Jt';
+  }
+  return'IDR '+Math.round(v).toLocaleString('id-ID');
+}
+function pct(v){return(v*100).toFixed(1)+'%'}
+function gStr(v){const s=v>=0?'+':'';return s+v.toFixed(1)+'%'}
+function top3Conc(top5){return top5.slice(0,3).reduce((s,c)=>s+c.pct,0).toFixed(1)}
+function clsBa(c){return`<span class="ba ba-${c}">${c}</span>`}
+function spBa(s){return (s==='Dona'||s==='Monica')?`<span class="ba ba-D">Dona</span>`:`<span class="ba ba-J">Juni</span>`}
+function actBa(a){
+  if(a==='URGENT')return`<span style="color:var(--red);font-weight:700;font-size:11px">URGENT</span>`;
+  if(a==='Call')return`<span style="color:var(--orange);font-size:11px">Call</span>`;
+  return`<span style="color:var(--muted);font-size:11px">${a}</span>`;
+}
 
-  const STATUS_META = {
-    growing:   { label: "Growing",     cls: "growing",   icon: "▲", color: "var(--good)" },
-    new:       { label: "New",         cls: "new",       icon: "✦", color: "var(--info)" },
-    flat:      { label: "Steady",      cls: "flat",      icon: "–", color: "var(--ink-3)" },
-    declining: { label: "Declining",   cls: "declining", icon: "▼", color: "var(--warning)" },
-    churned:   { label: "Went quiet",  cls: "churned",   icon: "■", color: "var(--critical)" },
+// ════════════════════════════════════════════
+// MODALS
+// ════════════════════════════════════════════
+function showModal(title, html) {
+  document.getElementById('modal-title').textContent = title;
+  document.getElementById('modal-body').innerHTML = html;
+  document.getElementById('cust-modal').style.display = 'flex';
+}
+
+function showCustModal(cn) {
+  const items = D.cust_top10_items[cn] || [];
+  let html = `<div style="font-size:12px;color:var(--muted);margin-bottom:12px">Top 10 Products by Revenue</div>`;
+  if (items.length === 0) {
+    html += `<div style="font-size:13px">No product data available.</div>`;
+  } else {
+    html += `<div class="tbl-wrap"><table><thead><tr><th>Product</th><th class="ta-r">Revenue</th></tr></thead><tbody>`;
+    items.forEach(i => {
+      html += `<tr><td>${i.n}</td><td class="ta-r" style="font-weight:600">${idr(i.rev)}</td></tr>`;
+    });
+    html += `</tbody></table></div>`;
+  }
+  showModal(cn, html);
+}
+
+function showAbcModal(cls) {
+  const custs = D.abc_custs[cls] || [];
+  let html = `<div style="font-size:12px;color:var(--muted);margin-bottom:12px">All ${cls}-Class Customers</div>`;
+  html += `<div class="tbl-wrap"><table><thead><tr><th>#</th><th>Customer</th><th>SP</th><th class="ta-r">Revenue</th></tr></thead><tbody>`;
+  custs.forEach((c, idx) => {
+    html += `<tr style="cursor:pointer" onclick="showCustModal('${c.n.replace(/'/g, "\\'")}')">
+      <td>${idx+1}</td>
+      <td style="max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${c.n}</td>
+      <td>${spBa(c.sp)}</td>
+      <td class="ta-r" style="font-weight:600">${idr(c.rev)}</td>
+    </tr>`;
+  });
+  html += `</tbody></table></div>`;
+  showModal(`${cls} Segment`, html);
+}
+
+// ════════════════════════════════════════════
+// POPULATE TABLES
+// ════════════════════════════════════════════
+
+// Top 10
+const t10=document.getElementById('t-top10');
+D.top10.forEach((c,i)=>{
+  const rkCls=i===0?'rk-1':i===1?'rk-2':i===2?'rk-3':'rk';
+  const tr=document.createElement('tr');
+  tr.style.cursor='pointer';
+  tr.onclick=()=>showCustModal(c.n);
+  tr.innerHTML=`
+    <td><span class="${rkCls}">${i===0?'🥇':i===1?'🥈':i===2?'🥉':'#'+(i+1)}</span></td>
+    <td style="font-weight:${i<3?600:400};max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${c.n}</td>
+    <td>${clsBa(c.cls)}</td>
+    <td>${spBa(c.sp)}</td>
+    <td class="ta-r" style="font-weight:600">${idr(c.rev)}</td>`;
+  t10.appendChild(tr);
+});
+
+// ABC rows
+const abcEl=document.getElementById('abc-rows');
+const abcCol=['var(--red)','var(--orange)','var(--muted)'];
+D.abc.forEach((a,i)=>{
+  abcEl.innerHTML+=`
+    <div style="margin-bottom:12px;cursor:pointer;padding:4px;border-radius:4px" onclick="showAbcModal('${a.cls}')" onmouseover="this.style.background='var(--hover-row)'" onmouseout="this.style.background='transparent'">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:3px">
+        <span>${clsBa(a.cls)} <span style="font-size:12px;margin-left:6px">${a.accs} accounts</span></span>
+        <span style="font-weight:700;color:${abcCol[i]}">${idr(a.rev)}</span>
+      </div>
+      <div class="prog-wrap"><div class="prog-bar" style="width:${(a.pct*100).toFixed(1)}%;background:${abcCol[i]}"></div></div>
+      <div style="font-size:11px;color:var(--muted);margin-top:2px">${(a.pct*100).toFixed(1)}% · ${a.strat}</div>
+    </div>`;
+});
+
+// Top 10 rows
+function fillTop10(elId,data,col){
+  const el=document.getElementById(elId);
+  data.forEach(c=>{
+    el.innerHTML+=`
+      <div class="top5-row" style="cursor:pointer" onclick="showCustModal('${c.n.replace(/'/g, "\\'")}')">
+        <span style="font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60%">${c.n}</span>
+        <span style="font-size:12px;font-weight:700;color:${col}">${idr(c.rev)}</span>
+      </div>`;
+  });
+}
+fillTop10('monica-top10',D.dewi_top10 || D.monica_top10,'var(--dewi)');
+fillTop10('juni-top10',D.juni_top10,'var(--juni)');
+
+// Advanced Insights Grid Rendering
+function createInsightCard(title, data, renderRow) {
+  if (!data || data.length === 0) return '';
+  let html = `<div class="card" style="display:flex;flex-direction:column">
+    <div class="card-hd" style="font-size:13px;border-bottom:1px solid var(--bord);padding-bottom:8px;margin-bottom:8px">${title}</div>
+    <div class="tbl-wrap" style="flex:1"><table style="width:100%"><tbody>`;
+  data.slice(0, 5).forEach(c => {
+    html += renderRow(c);
+  });
+  html += `</tbody></table></div></div>`;
+  return html;
+}
+
+function renderInsightsGrid() {
+  const grid = document.getElementById('insights-grid');
+  let html = '';
+
+  const trStart = (n) => `<tr style="cursor:pointer" onclick="showCustModal('${n.replace(/'/g, "\\'")}')" onmouseover="this.style.background='var(--hover-row)'" onmouseout="this.style.background='transparent'">`;
+
+  const spBadge = (sp) => sp ? `<span style="font-size:9px;color:${(sp==='Dona'||sp==='Monica')?'var(--dewi)':'var(--juni)'};border:1px solid ${(sp==='Dona'||sp==='Monica')?'var(--dewi)':'var(--juni)'}44;padding:1px 3px;border-radius:3px;margin-left:4px;flex-shrink:0">${sp[0]==='M'||sp[0]==='D'?'D':'J'}</span>` : '';
+
+  const nameCell = (n, sp) => `<td style="max-width:140px"><div style="display:flex;align-items:center;font-weight:600" title="${n}"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${n}</span>${spBadge(sp)}</div></td>`;
+  const nameCellShort = (n, sp) => `<td style="max-width:110px"><div style="display:flex;align-items:center;font-weight:600" title="${n}"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${n}</span>${spBadge(sp)}</div></td>`;
+
+  // 1. Churn Risk
+  html += createInsightCard('⚠️ Churn Risk (A/B Class)', D.churn_risk, c => `
+    ${trStart(c.n)}
+      ${nameCell(c.n, c.sp)}
+      <td style="color:var(--red);font-weight:600;text-align:right">-${c.drop}%</td>
+    </tr>
+  `);
+
+  // 2. Recovery / Win-Backs
+  html += createInsightCard('🌱 Win-Backs', D.recovery, c => `
+    ${trStart(c.n)}
+      ${nameCell(c.n, c.sp)}
+      <td style="color:var(--green);font-weight:600;text-align:right">+${idr(c.rev)}</td>
+    </tr>
+  `);
+
+  // 3. High-Dependence
+  html += createInsightCard('🎯 Single-Product Risk (>80%)', D.single_prod, c => `
+    ${trStart(c.n)}
+      ${nameCellShort(c.n, c.sp)}
+      <td style="max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px;color:var(--muted)" title="${c.prod}">${c.prod}</td>
+      <td style="color:var(--orange);font-weight:600;text-align:right">${c.pct}%</td>
+    </tr>
+  `);
+
+  // 4. Consistent Buyers
+  html += createInsightCard('⭐ Consistent Buyers', D.consistent, c => `
+    ${trStart(c.n)}
+      ${nameCell(c.n, c.sp)}
+      <td style="text-align:right;font-weight:600">${idr(c.rev)}</td>
+    </tr>
+  `);
+
+  // 5. AOV Drops
+  html += createInsightCard('📉 AOV Drops <span style="font-size:10px;font-weight:normal;color:var(--muted)">(Average Order Value)</span>', D.aov_drops, c => `
+    ${trStart(c.n)}
+      ${nameCell(c.n, c.sp)}
+      <td style="color:var(--orange);font-weight:600;text-align:right">-${c.drop}%</td>
+    </tr>
+  `);
+
+  // 6. Fast Growing
+  const allGrow = [...(D.grow_d||D.grow_m).map(x=>({...x, sp: x.sp==='Monica'?'Dona':x.sp})), ...D.grow_j.map(x=>({...x, sp:'Juni'}))].sort((a,b)=>b.g - a.g);
+  html += createInsightCard('📈 Top Growing', allGrow, c => `
+    ${trStart(c.n)}
+      ${nameCell(c.n, c.sp)}
+      <td style="color:var(--green);font-weight:600;text-align:right">+${c.g}%</td>
+    </tr>
+  `);
+
+  // 7. Sharpest Decline
+  const allDec = [...(D.dec_d||D.dec_m).map(x=>({...x, sp: x.sp==='Monica'?'Dona':x.sp})), ...D.dec_j.map(x=>({...x, sp:'Juni'}))].sort((a,b)=>a.d - b.d);
+  html += createInsightCard('📉 Top Declining', allDec, c => `
+    ${trStart(c.n)}
+      ${nameCell(c.n, c.sp)}
+      <td style="color:var(--red);font-weight:600;text-align:right">${c.d}%</td>
+    </tr>
+  `);
+
+  // 8. Longest Dormant
+  const allDorm = [...(D.dorm_d||D.dorm_m).map(x=>({...x, sp: x.sp==='Monica'?'Dona':x.sp})), ...D.dorm_j.map(x=>({...x, sp:'Juni'}))].sort((a,b)=>a.ytd - b.ytd); 
+  html += createInsightCard('🔕 Longest Dormant', allDorm, c => `
+    ${trStart(c.n)}
+      ${nameCell(c.n, c.sp)}
+      <td style="color:var(--muted);font-size:11px;text-align:right">Since ${c.last}</td>
+    </tr>
+  `);
+
+  grid.innerHTML = html;
+}
+renderInsightsGrid();
+
+// Opportunities
+const oppEl=document.getElementById('opp-list');
+D.opps.forEach(o=>{
+  const oc={'A':'var(--red)','B':'var(--orange)','C':'var(--muted)'}[o.cls];
+  const sc=(o.sp==='Dona'||o.sp==='Monica')?'var(--dewi)':'var(--juni)';
+  oppEl.innerHTML+=`
+    <div class="opp">
+      <div class="opp-rank" style="color:${oc}">#${o.rank}</div>
+      <div style="flex:1;min-width:0">
+        <div class="opp-name">${o.n}</div>
+        <div class="opp-meta">
+          <span style="color:${sc}">${o.sp}</span>
+          ${clsBa(o.cls)}
+          <span>${o.skus} SKUs</span>
+          <span>YTD: ${idr(o.ytd)}</span>
+        </div>
+        <div class="opp-act">→ ${o.act}</div>
+      </div>
+    </div>`;
+});
+
+
+
+// ════════════════════════════════════════════
+// CHARTS
+// ════════════════════════════════════════════
+function cv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||null}
+const allCharts=[];
+
+function makeCF(){
+  const grid=cv('--chart-grid'), tick=cv('--subtle'),
+        tipBg=cv('--surf'), tipBd=cv('--bord'), tipTt=cv('--txt'), tipBy=cv('--muted');
+  return {
+    responsive:true,
+    maintainAspectRatio:false,
+    plugins:{
+      legend:{display:false},
+      tooltip:{backgroundColor:tipBg,borderColor:tipBd,borderWidth:1,
+               titleColor:tipTt,bodyColor:tipBy,padding:10}
+    },
+    scales:{
+      x:{grid:{display:false},ticks:{color:tick,font:{size:11}}},
+      y:{grid:{color:grid},ticks:{color:tick,font:{size:11},
+        callback:v=>{
+          if(v>=1e9)return(v/1e9).toFixed(1)+'M';
+          if(v>=1e6)return(v/1e6).toFixed(0)+'Jt';
+          return v===0?'0':v;
+        }
+      }}
+    }
   };
+}
 
-  function fmtIDR(n, opts) {
-    opts = opts || {};
-    const abs = Math.abs(n);
-    let out;
-    if (abs >= 1e9) out = (n / 1e9).toFixed(opts.short ? 1 : 2) + "B";
-    else if (abs >= 1e6) out = (n / 1e6).toFixed(opts.decimals != null ? opts.decimals : 0) + "M";
-    else if (abs >= 1e3) out = (n / 1e3).toFixed(0) + "K";
-    else out = n.toFixed(0);
-    return (opts.noPrefix ? "" : "Rp ") + out;
+function refreshCharts(){
+  const grid=cv('--chart-grid'), tick=cv('--subtle');
+  const tipBg=cv('--surf'), tipBd=cv('--bord'), tipTt=cv('--txt'), tipBy=cv('--muted');
+  allCharts.forEach(ch=>{
+    if(ch.options.scales){
+      ['x','y'].forEach(ax=>{
+        const s=ch.options.scales[ax];
+        if(!s)return;
+        if(s.grid&&s.grid.display!==false) s.grid.color=grid;
+        if(s.ticks) s.ticks.color=tick;
+      });
+    }
+    const tt=ch.options.plugins?.tooltip;
+    if(tt){
+      tt.backgroundColor=tipBg; tt.borderColor=tipBd;
+      tt.titleColor=tipTt; tt.bodyColor=tipBy;
+    }
+    if(ch.config.type==='doughnut'){
+      ch.data.datasets[0].borderWidth=0;
+    }
+    ch.update('none');
+  });
+}
+
+function monthNum(lbl){
+  return {Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,
+          Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12}[lbl.replace('*','')] || 0;
+}
+
+// Revenue trend
+// Partial (in-progress) month gets a dashed final segment + hollow point so it
+// doesn't read as a sudden drop — it's month-to-date, not a completed month.
+const partialIdx = D.months[D.months.length-1].includes('*') ? D.months.length-1 : -1;
+function partialSegment(){
+  return {borderDash:ctx=>ctx.p1DataIndex===partialIdx?[6,4]:undefined};
+}
+function partialPointBg(color){
+  return D.months.map((_,i)=>i===partialIdx?cv('--surf'):color);
+}
+function partialPointRadius(base){
+  return D.months.map((_,i)=>i===partialIdx?base+1:base);
+}
+function partialPointBorderW(base){
+  return D.months.map((_,i)=>i===partialIdx?2:base);
+}
+allCharts.push(new Chart(document.getElementById('cRevenue'),{
+  type:'line',
+  data:{
+    labels:D.months,
+    datasets:[
+      {label:'Dona F&B',data:(D.dewi_fb||D.monica_fb),borderColor:'#58a6ff',backgroundColor:'rgba(88,166,255,0.05)',tension:.35,fill:true,borderWidth:1.5,pointRadius:partialPointRadius(3),pointBorderWidth:partialPointBorderW(1),pointBackgroundColor:partialPointBg('#58a6ff'),pointBorderColor:'#58a6ff',segment:partialSegment()},
+      {label:'Juni F&B',  data:D.juni_fb,  borderColor:'#3fb950',backgroundColor:'rgba(63,185,80,0.05)',  tension:.35,fill:true,borderWidth:1.5,pointRadius:partialPointRadius(3),pointBorderWidth:partialPointBorderW(1),pointBackgroundColor:partialPointBg('#3fb950'),pointBorderColor:'#3fb950',segment:partialSegment()},
+      {label:'Combined',  data:(D.dewi_fb||D.monica_fb).map((v,i)=>v+D.juni_fb[i]),borderColor:'#a371f7',backgroundColor:'rgba(163,113,247,0.08)',tension:.35,fill:false,borderWidth:2.5,pointRadius:partialPointRadius(5),pointBorderWidth:partialPointBorderW(1),pointBackgroundColor:partialPointBg('#a371f7'),pointBorderColor:'#a371f7',segment:partialSegment()},
+      {label:'Team Target',data:D.months.map(l=>monthNum(l)<=6?D.target_h1:D.target_h2),borderColor:'#f0883e',borderDash:[5,5],borderWidth:2,pointRadius:0,fill:false}
+    ]
+  },
+  options:(()=>{const c=makeCF();return{...c,plugins:{...c.plugins,tooltip:{...c.plugins.tooltip,
+    callbacks:{label:ctx=>ctx.dataset.label+': '+idr(ctx.raw)+(ctx.dataIndex===partialIdx&&ctx.dataset.label!=='Team Target'?' (month to date)':'')}}}};})()
+}));
+
+// Balian chart
+allCharts.push(new Chart(document.getElementById('cBalian'),{
+  type:'bar',
+  data:{
+    labels:D.months,
+    datasets:[
+      {label:'Dona Balian',data:(D.dewi_bal||D.monica_bal),backgroundColor:'rgba(88,166,255,0.65)',borderRadius:4},
+      {label:'Juni Balian',  data:D.juni_bal,  backgroundColor:'rgba(63,185,80,0.65)', borderRadius:4}
+    ]
+  },
+  options:(()=>{const c=makeCF();return{...c,plugins:{...c.plugins,
+    legend:{display:true,position:'top',labels:{color:cv('--muted'),font:{size:11},boxWidth:12,padding:10}}}};})()
+}));
+
+// Dona monthly
+allCharts.push(new Chart(document.getElementById('cMonica'),{
+  type:'bar',
+  data:{
+    labels:D.months,
+    datasets:[{
+      data:(D.dewi_fb||D.monica_fb).map(v=>v/1e9),
+      backgroundColor:(D.dewi_fb||D.monica_fb).map((_,i)=>i===(D.dewi_fb||D.monica_fb).length-1?'#58a6ff':'rgba(88,166,255,0.4)'),
+      borderRadius:4
+    }]
+  },
+  options:(()=>{const c=makeCF();return{...c,scales:{
+    x:{grid:{display:false},ticks:{color:c.scales.x.ticks.color,font:{size:10}}},
+    y:{grid:{color:c.scales.y.grid.color},ticks:{color:c.scales.y.ticks.color,font:{size:10},callback:v=>v.toFixed(2)+'M'}}
+  }};})()
+}));
+
+// Juni monthly
+allCharts.push(new Chart(document.getElementById('cJuni'),{
+  type:'bar',
+  data:{
+    labels:D.months,
+    datasets:[{
+      data:D.juni_fb.map(v=>v/1e9),
+      backgroundColor:D.juni_fb.map((_,i)=>i===D.juni_fb.length-1?'#3fb950':'rgba(63,185,80,0.4)'),
+      borderRadius:4
+    }]
+  },
+  options:(()=>{const c=makeCF();return{...c,scales:{
+    x:{grid:{display:false},ticks:{color:c.scales.x.ticks.color,font:{size:10}}},
+    y:{grid:{color:c.scales.y.grid.color},ticks:{color:c.scales.y.ticks.color,font:{size:10},callback:v=>v.toFixed(2)+'M'}}
+  }};})()
+}));
+
+// ABC donut
+allCharts.push(new Chart(document.getElementById('cABC'),{
+  type:'doughnut',
+  data:{
+    labels:['Class A','Class B','Class C'],
+    datasets:[{
+      data:D.abc.map(a=>a.rev),
+      backgroundColor:['rgba(248,81,73,0.85)','rgba(240,136,62,0.85)','rgba(139,148,158,0.5)'],
+      borderWidth:0
+    }]
+  },
+  options:(()=>{const c=makeCF();return{
+    responsive:true,maintainAspectRatio:false,
+    plugins:{
+      legend:{display:true,position:'bottom',labels:{color:cv('--muted'),font:{size:11},boxWidth:12,padding:10}},
+      tooltip:{...c.plugins.tooltip,
+        callbacks:{label:ctx=>`${ctx.label}: ${idr(ctx.raw)} (${(D.abc[ctx.dataIndex].pct*100).toFixed(1)}%)`}
+      }
+    }
+  };})()
+}));
+
+function formatProdLabels(){
+  const maxL = window.innerWidth <= 480 ? 15 : (window.innerWidth <= 768 ? 18 : 24);
+  return D.products.map(p=>p.n.length>maxL?p.n.substring(0,maxL)+'…':p.n);
+}
+allCharts.push(new Chart(document.getElementById('cProducts'),{
+  type:'bar',
+  data:{
+    labels:formatProdLabels(),
+    datasets:[{
+      data:D.products.map(p=>p.rev),
+      backgroundColor:['#58a6ff','#3fb950','#f0883e','#bc8cff','#f85149','#39c5cf','#e3b341','#58a6ff','#3fb950','#f0883e'].map(c=>c+'cc'),
+      borderRadius:4
+    }]
+  },
+  options:(()=>{const c=makeCF();return{...c,
+    indexAxis:'y',
+    scales:{
+      x:{grid:{color:cv('--chart-grid')},ticks:{color:c.scales.x.ticks.color,font:{size:10},
+        callback:v=>{if(v>=1e9)return(v/1e9).toFixed(1)+'M';if(v>=1e6)return(v/1e6).toFixed(0)+'Jt';return v;}}},
+      y:{grid:{display:false},ticks:{color:cv('--subtle'),font:{size:11}}}
+    },
+    plugins:{...c.plugins,tooltip:{...c.plugins.tooltip,
+      callbacks:{label:ctx=>`${idr(ctx.raw)} · ${D.products[ctx.dataIndex].cust} customers`}
+    }}
+  };})()
+}));
+
+// ════════════════════════════════════════════
+// CHANNEL & TAB SWITCHING
+// ════════════════════════════════════════════
+function switchChannel(ch, btn){
+  document.querySelectorAll('.ch-btn').forEach(b=>b.classList.remove('act'));
+  btn.classList.add('act');
+  document.getElementById('ch-panel-fb').style.display  = ch==='fb'  ? '' : 'none';
+  document.getElementById('ch-panel-bal').style.display = ch==='bal' ? '' : 'none';
+}
+
+function switchTabCh(ch, tab, btn){
+  const panel = document.getElementById('ch-panel-'+ch);
+  panel.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('act'));
+  panel.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('act'));
+  document.getElementById('tp-'+ch+'-'+tab).classList.add('act');
+  btn.classList.add('act');
+}
+
+// ════════════════════════════════════════════
+// TARGET (H1=1.8B Jan–Jun, H2=2.0B Jul–Dec)
+// ════════════════════════════════════════════
+function _updateTargetUI(){
+  const fullIdx = Math.max(0, D.months.length - 2);
+  const prevIdx = fullIdx - 1;
+  const fullMon = D.months[fullIdx];
+  const fullFB  = D.monica_fb[fullIdx] + D.juni_fb[fullIdx];
+  const appTarget = monthNum(fullMon) <= 6 ? D.target_h1 : D.target_h2;
+  const diff    = fullFB - appTarget;
+  const pctVal  = ((fullFB / appTarget - 1) * 100).toFixed(1);
+  const kpiEl   = document.getElementById('kpi-vs-target');
+  const dispEl  = document.getElementById('target-display');
+  if(kpiEl){
+    kpiEl.className = 'kpi-val ' + (diff >= 0 ? 'g' : 'r');
+    kpiEl.textContent = (diff >= 0 ? '+' : '') + idr(diff);
   }
-
-  function chip(status) {
-    const m = STATUS_META[status] || STATUS_META.flat;
-    return `<span class="chip chip--${m.cls}"><span class="chip-icon">${m.icon}</span>${m.label}</span>`;
+  if(dispEl) dispEl.textContent = (diff >= 0 ? '+' : '') + pctVal + '%';
+  const lblEl   = document.getElementById('kpi-lastmon-lbl');
+  const valEl   = document.getElementById('kpi-lastmon-val');
+  const badgeEl = document.getElementById('kpi-lastmon-badge');
+  const vtLbl   = document.getElementById('kpi-vstarget-lbl');
+  if(lblEl) lblEl.textContent = fullMon + ' Revenue';
+  if(valEl) valEl.textContent = idr(fullFB);
+  if(vtLbl) vtLbl.textContent = 'vs Target (' + fullMon + ')';
+  if(badgeEl && prevIdx >= 0){
+    const prevFB = D.monica_fb[prevIdx] + D.juni_fb[prevIdx];
+    const momPct = ((fullFB / prevFB - 1) * 100).toFixed(1);
+    const up = fullFB >= prevFB;
+    badgeEl.className = 'badge-pill ' + (up ? 'pill-up' : 'pill-down');
+    badgeEl.textContent = (up ? '↑' : '↓') + Math.abs(momPct) + '% vs ' + D.months[prevIdx];
+    badgeEl.style.display = '';
   }
+}
 
-  const TIER_META = { A: { label: "Tier A", cls: "tier-a" }, B: { label: "Tier B", cls: "tier-b" }, C: { label: "Tier C", cls: "flat" } };
-  function tierChip(cls) {
-    const m = TIER_META[cls] || TIER_META.C;
-    return `<span class="chip chip--${m.cls}">${m.label}</span>`;
+function initTarget(){
+  _updateTargetUI();
+  const revChart = allCharts[0];
+  if(revChart){
+    revChart.data.datasets[3].data = D.months.map(l => monthNum(l) <= 6 ? D.target_h1 : D.target_h2);
+    revChart.update('none');
   }
+}
+initTarget();
 
-  function monthShort(m) {
-    const s = m || "";
-    const partial = s.endsWith('*');
-    const base = partial ? s.slice(0, -1) : s;
-    return base.slice(0, 3) + (partial ? '*' : '');
+// Current month combined revenue (excl. Balian) + Run-rate projection
+(function(){
+  const lastIdx = D.months.length - 1;
+  const lastMon = D.months[lastIdx];
+  const isPartial = lastMon.includes('*');
+  const total = D.monica_fb[lastIdx] + D.juni_fb[lastIdx];
+  const mVal = D.monica_fb[lastIdx], jVal = D.juni_fb[lastIdx];
+  const el = document.getElementById('kpi-currmonth-val');
+  const lbl = document.getElementById('kpi-currmonth-lbl');
+  const sub = document.getElementById('kpi-currmonth-sub');
+  const estEl = document.getElementById('kpi-currmonth-est');
+  if(lbl) lbl.textContent = lastMon + ' Revenue (MTD)';
+  if(el) el.textContent = idr(total);
+  // short format: "D 440Jt · J 283Jt" — no "IDR" prefix to avoid wrapping
+  function shortJt(v){return Math.round(v/1e6)+'Jt';}
+  if(sub) sub.textContent = 'excl. Balian';
+
+  if(estEl && isPartial){
+    const monNum = monthNum(lastMon);
+    const now = new Date();
+    const daysInMon = D.days_in_month || new Date(now.getFullYear(), monNum, 0).getDate();
+    const elapsedDays = D.partial_day || (now.getMonth() + 1 === monNum ? now.getDate() : daysInMon);
+    const validDays = Math.max(1, Math.min(daysInMon, elapsedDays));
+    const projected = Math.round((total / validDays) * daysInMon);
+    const target = monNum <= 6 ? D.target_h1 : D.target_h2;
+    const pctOfTarget = target > 0 ? Math.round((projected / target) * 100) : 0;
+
+    estEl.textContent = `Est. ${idr(projected)} · ${pctOfTarget}% of Target`;
+    estEl.className = 'badge-pill ' + (pctOfTarget >= 100 ? 'pill-up' : (pctOfTarget >= 80 ? 'pill-warn' : 'pill-down'));
+    estEl.style.display = 'inline-flex';
+    estEl.title = `Run-rate projection based on Day ${validDays} of ${daysInMon} (${Math.round(total/validDays/1e6)}Jt/day) vs ${idr(target)} monthly target`;
+  } else if(estEl){
+    estEl.style.display = 'none';
   }
-
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  }
-
-  // ---------------- Customer detail modal ----------------
-  const CUSTOMER_BY_NAME = {};
-  DATA.customers.forEach(c => { CUSTOMER_BY_NAME[c.name] = c; });
-
-  (function setupModal() {
-    const backdrop = document.getElementById('modalBackdrop');
-    const nameEl = document.getElementById('modalName');
-    const subEl = document.getElementById('modalSub');
-    const bodyEl = document.getElementById('modalBody');
-    const closeBtn = document.getElementById('modalClose');
-
-    function monthContextStats(c, monthKey) {
-      if (!monthKey || monthKey === 'total') {
-        return {
-          value: c.total, pct: c.pct_of_total, rank: c.rank, rankOf: DATA.customer_count,
-          valueLabel: 'total', pctLabel: 'of revenue', monthSuffix: '',
-        };
-      }
-      const i = +monthKey;
-      const value = c.monthly[i];
-      const denom = DATA.monthly_totals[i] || 1;
-      const ranked = DATA.customers.filter(x => x.monthly[i] > 0).sort((a, b) => b.monthly[i] - a.monthly[i]);
-      const rank = ranked.findIndex(x => x.name === c.name) + 1;
-      const mLabel = monthShort(DATA.months[i]);
-      return {
-        value, pct: value / denom * 100, rank: rank || null, rankOf: ranked.length,
-        valueLabel: `in ${mLabel}`, pctLabel: `of ${mLabel} revenue`, monthSuffix: ` · ${mLabel}`,
-      };
-    }
-
-    function openModalFor(name, monthKey) {
-      const c = CUSTOMER_BY_NAME[name];
-      if (!c) return;
-      const stats = monthContextStats(c, monthKey);
-
-      nameEl.textContent = c.name;
-      subEl.innerHTML = `${chip(c.status)}${tierChip(c.cls)}<span>Rank #${stats.rank || '—'} of ${stats.rankOf}${stats.monthSuffix}</span>` +
-        `<span>${fmtIDR(stats.value, { short: true })} ${stats.valueLabel} · ${stats.pct.toFixed(1)}% ${stats.pctLabel}</span>` +
-        `<span>${c.product_count} product${c.product_count === 1 ? '' : 's'}</span>`;
-
-      const maxMonthly = Math.max(...c.monthly, 1);
-      const barsHtml = c.monthly.map((v, i) => `
-        <div class="modal-spark-bar-wrap">
-          <div class="modal-spark-bar" style="height:${Math.max(2, v / maxMonthly * 100)}%" title="${DATA.months[i]}: ${fmtIDR(v)}"></div>
-          <div class="modal-spark-label">${monthShort(DATA.months[i])}</div>
-        </div>
-      `).join('');
-
-      const products = c.products.slice().sort((a, b) => b.total - a.total);
-      const monthHeaders = DATA.months.map(m => `<th class="num">${monthShort(m)}</th>`).join('');
-      const productRows = products.map(p => `
-        <tr>
-          <td class="pname">${esc(p.name)}</td>
-          <td class="pcat">${esc(p.category)}</td>
-          ${p.monthly.map(v => `<td class="num">${v ? fmtIDR(v, { short: true }) : '—'}</td>`).join('')}
-          <td class="num">${fmtIDR(p.total, { short: true })}</td>
-        </tr>
-      `).join('');
-      const monthTotalCells = DATA.months.map((m, i) => `<td class="num">${fmtIDR(c.monthly[i], { short: true })}</td>`).join('');
-
-      bodyEl.innerHTML = `
-        <div class="modal-spark-row">${barsHtml}</div>
-        <div class="table-scroll">
-          <table class="modal-product-table">
-            <thead><tr><th>Product</th><th>Category</th>${monthHeaders}<th class="num">Total</th></tr></thead>
-            <tbody>${productRows}</tbody>
-            <tfoot><tr><td colspan="2">${products.length} product${products.length === 1 ? '' : 's'}</td>${monthTotalCells}<td class="num">${fmtIDR(c.total, { short: true })}</td></tr></tfoot>
-          </table>
-        </div>
-      `;
-
-      backdrop.classList.add('show');
-    }
-
-    function closeModal() { backdrop.classList.remove('show'); }
-
-    closeBtn.addEventListener('click', closeModal);
-    backdrop.addEventListener('click', e => { if (e.target === backdrop) closeModal(); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
-    document.addEventListener('click', e => {
-      const el = e.target.closest('.clickable-name');
-      if (el && el.dataset.name) openModalFor(el.dataset.name, el.dataset.monthContext);
-    });
-  })();
-
-  // ---------------- Header / meta ----------------
-  document.getElementById('metaLine').textContent =
-    `${DATA.customer_count} accounts · ${DATA.product_count} products tracked`;
-  document.getElementById('periodLabel').textContent =
-    `${monthShort(DATA.months[0])} – ${monthShort(DATA.months[DATA.months.length - 1])} ${DATA.year}`;
-  const links = a => a.map(l => `<a href="${l.href}" style="color:inherit;${l.on ? 'font-weight:700' : 'opacity:.55'}">${esc(l.label)}</a>`).join('');
-  document.getElementById('yearSwitch').innerHTML = links(DATA.years);
-  document.getElementById('viewSwitch').innerHTML = links(DATA.views)
-    + (DATA.extra_link ? `<a href="${DATA.extra_link.href}" style="color:inherit;opacity:.55">${esc(DATA.extra_link.label)}</a>` : '');
-  document.title = DATA.title + ' — Sales Territory Briefing';
-  document.getElementById('title').textContent = DATA.title;
-  document.getElementById('eyebrow').textContent = DATA.eyebrow;
-  const salesNow = DATA.sales_targets && DATA.sales_targets[DATA.sales_targets.length - 1];
-  document.getElementById('generatedLine').textContent =
-    `Generated ${new Date(DATA.generated_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}`;
-
-  // ---------------- KPI strip ----------------
-  const completeMonths = DATA.partial_month ? DATA.months.length - 1 : DATA.months.length;
-  const lastCompleteIdx = Math.max(0, completeMonths - 1);
-  const prevCompleteIdx = lastCompleteIdx - 1;
-  const lastCompleteLabel = monthShort(DATA.months[lastCompleteIdx]);
-  const lastCompleteActual = DATA.monthly_totals[lastCompleteIdx];
-  const lastCompleteTarget = DATA.monthly_targets[lastCompleteIdx];
-  const momPct = (prevCompleteIdx >= 0 && DATA.monthly_totals[prevCompleteIdx])
-    ? (lastCompleteActual - DATA.monthly_totals[prevCompleteIdx]) / DATA.monthly_totals[prevCompleteIdx] * 100
-    : null;
-  const vsTargetDelta = lastCompleteActual - lastCompleteTarget;
-
-  // pacing: average of the earlier vs. later half of complete months tracked so far
-  const half = Math.floor(completeMonths / 2);
-  const avg = arr => arr.length ? arr.reduce((a, b) => a + b, 0) / arr.length : 0;
-  const h1Avg = avg(DATA.monthly_totals.slice(0, half));
-  const h2Avg = avg(DATA.monthly_totals.slice(half, completeMonths));
-  const halfChangePct = h1Avg ? (h2Avg - h1Avg) / h1Avg * 100 : null;
-
-  const currentMonthLabel = monthShort(DATA.months[DATA.months.length - 1]);
-  const dormantSince = (lastCompleteLabel !== currentMonthLabel)
-    ? `${lastCompleteLabel}/${currentMonthLabel}`
-    : currentMonthLabel;
-  const avgPerAccount = DATA.customer_count ? DATA.grand_total / DATA.customer_count : 0;
-
-  const genDate = new Date(DATA.generated_at);
-  const totalDays = DATA.current_month_total_days
-    || new Date(genDate.getFullYear(), genDate.getMonth() + 1, 0).getDate()
-    || 30;
-  const elapsedDays = DATA.current_month_elapsed_days
-    || Math.max(1, Math.min(genDate.getDate() || 1, totalDays));
-  const estAmount = DATA.current_month_estimated != null
-    ? DATA.current_month_estimated
-    : (DATA.partial_month ? DATA.current_month_actual * (totalDays / elapsedDays) : DATA.current_month_actual);
-  const estPct = DATA.current_month_estimated_pct != null
-    ? DATA.current_month_estimated_pct
-    : (DATA.current_month_target ? (estAmount / DATA.current_month_target * 100) : 0);
-
-  const kpis = [
-    {
-      label: "Revenue YTD",
-      value: fmtIDR(DATA.grand_total, { short: true, decimals: 1 }),
-      sub: `${monthShort(DATA.months[0])} – ${currentMonthLabel} · F&amp;B only`,
-      title: `Pre-tax revenue (DPP, without PPN) · excludes Balian (water/deposits)`,
-      cls: "",
-    },
-    {
-      label: `${lastCompleteLabel} revenue`,
-      value: fmtIDR(lastCompleteActual, { short: true, decimals: 1 }),
-      sub: momPct === null ? "No prior month to compare"
-        : `<span class="kpi-delta ${momPct >= 0 ? 'up' : 'down'}">${momPct >= 0 ? '▲' : '▼'} ${Math.abs(momPct).toFixed(1)}%</span> vs ${monthShort(DATA.months[prevCompleteIdx])}`,
-      cls: "kpi--info",
-    },
-    {
-      label: `vs Target (${lastCompleteLabel})`,
-      value: `${vsTargetDelta >= 0 ? '+' : '−'}${fmtIDR(Math.abs(vsTargetDelta), { short: true, decimals: 1 })}`,
-      sub: `Pace H1→H2 ` + (halfChangePct === null ? '—' : `<span class="kpi-delta ${halfChangePct >= 0 ? 'up' : 'down'}">${halfChangePct >= 0 ? '+' : '−'}${Math.abs(halfChangePct).toFixed(0)}%</span>`),
-      title: `First-half avg ${fmtIDR(h1Avg, { short: true })} vs second-half avg ${fmtIDR(h2Avg, { short: true })} of tracked months`,
-      cls: vsTargetDelta >= 0 ? "kpi--good" : "kpi--critical",
-    },
-    {
-      label: `${currentMonthLabel} MTD`,
-      value: fmtIDR(DATA.current_month_actual, { short: true, decimals: 1 }),
-      sub: `${DATA.current_month_progress_pct.toFixed(0)}% of ${fmtIDR(DATA.current_month_target, { short: true, noPrefix: true })}`
-        + (salesNow ? `<br>${esc(DATA.sales_label)} ${fmtIDR(salesNow, { short: true, noPrefix: true })} · ${(DATA.current_month_actual / salesNow * 100).toFixed(0)}%` : ''),
-      est: DATA.partial_month
-        ? `Est. <b>${fmtIDR(estAmount, { short: true, decimals: 1 })}</b> (${estPct.toFixed(0)}%)`
-        : '',
-      title: `${fmtIDR(DATA.current_month_actual, { short: true })} of ${fmtIDR(DATA.current_month_target, { short: true })} target`
-        + (DATA.partial_month ? ` · Est. full month ${fmtIDR(estAmount, { short: true, decimals: 1 })} (${estPct.toFixed(1)}% of target, day ${elapsedDays}/${totalDays})` : '')
-        + ` · pre-tax (DPP), excludes Balian`,
-      cls: "kpi--warning",
-    },
-    {
-      label: "Accounts",
-      value: String(DATA.customer_count),
-      sub: `Avg ${fmtIDR(avgPerAccount, { short: true, decimals: 1, noPrefix: true })} per account`,
-      cls: "",
-    },
-    {
-      label: "SKUs sold",
-      value: String(DATA.product_count),
-      sub: "Unique products",
-      cls: "kpi--secondary",
-    },
-    {
-      label: "Dormant",
-      value: String(DATA.at_risk.length),
-      sub: `No order ${dormantSince}`,
-      cls: "kpi--critical",
-    },
-  ];
-  document.getElementById('kpiStrip').innerHTML = kpis.map(k => `
-    <div class="kpi ${k.cls}"${k.title ? ` title="${esc(k.title)}"` : ''}>
-      <div class="kpi-label">${k.label}</div>
-      <div class="kpi-value">${k.value}</div>
-      <div class="kpi-sub">${k.sub}</div>
-      ${k.est ? `<div class="kpi-est">${k.est}</div>` : ''}
-    </div>
-  `).join('');
-
-  // ---------------- Trend chart ----------------
-  (function renderTrend() {
-    const svg = document.getElementById('trendSvg');
-    const W = 1000, H = window.innerWidth <= 768 ? 560 : 320, padL = 56, padR = 24, padT = 20, padB = 34;
-    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-    svg.style.aspectRatio = `${W} / ${H}`;
-    const plotW = W - padL - padR, plotH = H - padT - padB;
-    const months = DATA.months, values = DATA.monthly_totals;
-    const targets = DATA.monthly_targets;
-
-    // "Nice numbers" axis (Heckbert) so gridlines land on round values (500M, 1B, ...)
-    // instead of arbitrary fractions of the raw max.
-    function niceNumber(range, round) {
-      const exponent = Math.floor(Math.log10(range));
-      const fraction = range / Math.pow(10, exponent);
-      let niceFraction;
-      if (round) {
-        if (fraction < 1.5) niceFraction = 1;
-        else if (fraction < 3) niceFraction = 2;
-        else if (fraction < 7) niceFraction = 5;
-        else niceFraction = 10;
-      } else {
-        if (fraction <= 1) niceFraction = 1;
-        else if (fraction <= 2) niceFraction = 2;
-        else if (fraction <= 5) niceFraction = 5;
-        else niceFraction = 10;
-      }
-      return niceFraction * Math.pow(10, exponent);
-    }
-    const desiredTicks = 5;
-    const rawMax = Math.max(...targets, ...(DATA.sales_targets || []).map(v => v || 0), ...values, 1) * 1.05;
-    const tickStep = niceNumber(niceNumber(rawMax, false) / (desiredTicks - 1), true);
-    const maxVal = Math.ceil(rawMax / tickStep) * tickStep;
-    const ticks = Math.round(maxVal / tickStep);
-
-    const x = i => padL + (i / Math.max(1, months.length - 1)) * plotW;
-    const y = v => padT + plotH - (v / maxVal) * plotH;
-
-    let svgHtml = '';
-
-    // gridlines + y labels (nice round steps)
-    for (let t = 0; t <= ticks; t++) {
-      const v = tickStep * t;
-      const yy = y(v);
-      svgHtml += `<line class="grid-line" x1="${padL}" y1="${yy}" x2="${W - padR}" y2="${yy}"/>`;
-      svgHtml += `<text class="axis-label" x="${padL - 10}" y="${yy + 4}" text-anchor="end">${fmtIDR(v, { short: true })}</text>`;
-    }
-
-    // x labels
-    months.forEach((m, i) => {
-      svgHtml += `<text class="axis-label" x="${x(i)}" y="${H - 10}" text-anchor="middle">${monthShort(m)}</text>`;
-    });
-
-    // target dashed line — one flat segment per month so a changing ramp target shows as a step
-    // (each level is exactly accurate), with the corner at each step rounded off so it reads as
-    // one continuous line rather than a sharp 90° jump
-    const segW = months.length > 1 ? plotW / (months.length - 1) : plotW;
-    const cornerR = Math.min(14, segW * 0.35);
-    let targetPath = '';
-    months.forEach((m, i) => {
-      const ty = y(targets[i]);
-      const x1 = Math.max(padL, x(i) - segW / 2);
-      const x2 = Math.min(W - padR, x(i) + segW / 2);
-      const stepsInFromPrev = i > 0 && targets[i] !== targets[i - 1];
-      const stepsOutToNext = i < months.length - 1 && targets[i + 1] !== targets[i];
-      const segStart = stepsInFromPrev ? x1 + cornerR : x1;
-      const segEnd = stepsOutToNext ? x2 - cornerR : x2;
-      targetPath += (targetPath === '' ? `M ${segStart},${ty}` : ` L ${segStart},${ty}`) + ` L ${segEnd},${ty}`;
-      if (stepsOutToNext) {
-        const nty = y(targets[i + 1]);
-        targetPath += ` C ${x2},${ty} ${x2},${nty} ${x2 + cornerR},${nty}`;
-      }
-    });
-    svgHtml += `<path class="target-line" d="${targetPath}"/>`;
-    // salesperson's own target, month by month (months without one are left out)
-    (DATA.sales_targets || []).forEach((v, i) => {
-      if (!v) return;
-      const x1 = Math.max(padL, x(i) - segW / 2), x2 = Math.min(W - padR, x(i) + segW / 2), sy = y(v);
-      svgHtml += `<path d="M ${x1},${sy} L ${x2},${sy}" style="stroke:var(--accent);stroke-width:1.6;stroke-dasharray:2 3;fill:none"/>`;
-      if (i === DATA.sales_targets.length - 1) svgHtml += `<text class="target-label" x="${W - padR}" y="${sy - 7}" text-anchor="end" style="fill:var(--accent)">${esc(DATA.sales_label)} target · ${fmtIDR(v, { short: true })}</text>`;
-    });
-    const lastTarget = targets[targets.length - 1];
-    const lastTy = y(lastTarget);
-    svgHtml += `<text class="target-label" x="${W - padR}" y="${lastTy - 7}" text-anchor="end">Target · ${fmtIDR(lastTarget, { short: true })}/mo</text>`;
-
-    // area + line — smooth Catmull-Rom curve through each month's point.
-    // Returns one path *command* per edge (excluding the leading "M") so the trailing edge
-    // into a partial (month-to-date) month can be drawn dashed without changing the curve math.
-    function smoothCommands(pts) {
-      if (pts.length < 2) return [];
-      if (pts.length < 3) return [`L ${pts[1][0]},${pts[1][1]}`];
-      const cmds = [];
-      for (let i = 0; i < pts.length - 1; i++) {
-        const p0 = pts[i === 0 ? 0 : i - 1];
-        const p1 = pts[i];
-        const p2 = pts[i + 1];
-        const p3 = pts[i + 2 < pts.length ? i + 2 : i + 1];
-        const c1x = p1[0] + (p2[0] - p0[0]) / 6, c1y = p1[1] + (p2[1] - p0[1]) / 6;
-        const c2x = p2[0] - (p3[0] - p1[0]) / 6, c2y = p2[1] - (p3[1] - p1[1]) / 6;
-        cmds.push(`C ${c1x},${c1y} ${c2x},${c2y} ${p2[0]},${p2[1]}`);
-      }
-      return cmds;
-    }
-    const points = values.map((v, i) => [x(i), y(v)]);
-    const cmds = smoothCommands(points);
-    const hasPartial = !!DATA.partial_month;
-    const partialIdx = hasPartial ? months.length - 1 : -1;
-    const lineD = points.length < 2 ? '' : `M ${points[0][0]},${points[0][1]} ${cmds.join(' ')}`;
-    const areaD = `${lineD} L ${x(months.length - 1)},${padT + plotH} L ${padL},${padT + plotH} Z`;
-    svgHtml += `<path class="trend-area" d="${areaD}"/>`;
-    if (cmds.length) {
-      const solidCmds = hasPartial ? cmds.slice(0, -1) : cmds;
-      if (solidCmds.length) {
-        svgHtml += `<path class="trend-line" d="M ${points[0][0]},${points[0][1]} ${solidCmds.join(' ')}"/>`;
-      }
-      if (hasPartial) {
-        const [sx, sy] = points[points.length - 2];
-        svgHtml += `<path class="trend-line-partial" d="M ${sx},${sy} ${cmds[cmds.length - 1]}"/>`;
-      }
-    }
-    points.forEach(([px, py], i) => {
-      const cls = i === partialIdx ? 'trend-dot-partial' : 'trend-dot';
-      svgHtml += `<circle class="${cls}" cx="${px}" cy="${py}" r="3.5"/>`;
-    });
-
-    // hover hit areas + guide + dot (created once, moved via JS)
-    values.forEach((v, i) => {
-      const bandW = plotW / months.length;
-      const bx = padL + i * bandW;
-      svgHtml += `<rect class="hover-hit" data-i="${i}" x="${bx}" y="${padT}" width="${bandW}" height="${plotH}"/>`;
-    });
-
-    svg.innerHTML = svgHtml;
-
-    const guide = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-    guide.setAttribute('class', 'hover-guide');
-    guide.style.display = 'none';
-    const dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-    dot.setAttribute('class', 'hover-dot');
-    dot.setAttribute('r', 4.5);
-    dot.style.display = 'none';
-    svg.appendChild(guide);
-    svg.appendChild(dot);
-
-    const tooltip = document.getElementById('tooltip');
-
-    svg.querySelectorAll('.hover-hit').forEach(hit => {
-      const i = +hit.dataset.i;
-      hit.addEventListener('mousemove', e => {
-        const cx = x(i), cy = y(values[i]);
-        guide.setAttribute('x1', cx); guide.setAttribute('x2', cx);
-        guide.setAttribute('y1', padT); guide.setAttribute('y2', padT + plotH);
-        guide.style.display = '';
-        dot.setAttribute('cx', cx); dot.setAttribute('cy', cy);
-        dot.setAttribute('class', i === partialIdx ? 'hover-dot partial' : 'hover-dot');
-        dot.style.display = '';
-        const mtdNote = i === partialIdx ? ' <span class="tooltip-mtd">(month to date)</span>' : '';
-        const estNote = i === partialIdx ? ` &nbsp;·&nbsp; <span class="tooltip-mtd">Est. <b>${fmtIDR(estAmount, { short: true, decimals: 1 })}</b> (${estPct.toFixed(0)}%)</span>` : '';
-        tooltip.innerHTML = `${months[i]}${mtdNote} &nbsp;<b>${fmtIDR(values[i])}</b>${estNote}`;
-        tooltip.style.left = e.clientX + 'px';
-        tooltip.style.top = (e.clientY - 12) + 'px';
-        tooltip.classList.add('show');
-      });
-      hit.addEventListener('mouseleave', () => {
-        guide.style.display = 'none'; dot.style.display = 'none';
-        tooltip.classList.remove('show');
-      });
-    });
-  })();
-
-  // ---------------- Top customers (Total + per-month) ----------------
-  (function renderTopCustomersSection() {
-    const listEl = document.getElementById('topCustomers');
-    const tabsEl = document.getElementById('monthTabs');
-    const hintEl = document.getElementById('concentrationHint');
-
-    const tabs = [{ key: 'total', label: 'Total' }].concat(
-      DATA.months.map((m, i) => ({ key: String(i), label: monthShort(m) }))
-    );
-    tabsEl.innerHTML = tabs.map(t =>
-      `<button class="month-tab${t.key === 'total' ? ' active' : ''}" data-key="${t.key}">${t.label}</button>`
-    ).join('');
-
-    function draw(key) {
-      let rows, denom, basisLabel;
-      const getValue = key === 'total' ? (c => c.total) : (c => c.monthly[+key]);
-
-      if (key === 'total') {
-        rows = DATA.customers.slice(0, 15);
-        denom = DATA.grand_total;
-        basisLabel = 'revenue';
-      } else {
-        const i = +key;
-        rows = DATA.customers.filter(c => c.monthly[i] > 0)
-          .slice().sort((a, b) => b.monthly[i] - a.monthly[i]).slice(0, 15);
-        denom = DATA.monthly_totals[i];
-        basisLabel = `${DATA.months[i]} revenue`;
-      }
-
-      const maxVal = rows.length ? getValue(rows[0]) : 1;
-      const top10Sum = rows.slice(0, 10).reduce((s, c) => s + getValue(c), 0);
-
-      listEl.innerHTML = rows.map((c, idx) => `
-        <div class="rank-row">
-          <div class="rank-num">${key === 'total' ? c.rank : idx + 1}</div>
-          <div class="rank-main">
-            <div class="rank-name-line">
-              <span style="display:flex;align-items:center;gap:6px;min-width:0">
-                <span class="rank-name clickable-name" data-name="${esc(c.name)}" data-month-context="${key}" title="${esc(c.name)}">${esc(c.name)}</span>
-                ${tierChip(c.cls)}
-              </span>
-              <span class="rank-pct">${(getValue(c) / (denom || 1) * 100).toFixed(1)}%</span>
-            </div>
-            <div class="rank-track"><div class="rank-fill" style="width:${(getValue(c) / maxVal * 100).toFixed(1)}%"></div></div>
-          </div>
-          <div class="rank-value">${fmtIDR(getValue(c), { short: true })}</div>
-        </div>
-      `).join('');
-
-      hintEl.textContent = rows.length
-        ? `Top ${Math.min(10, rows.length)} = ${(top10Sum / (denom || 1) * 100).toFixed(0)}% of ${basisLabel} — protect these relationships first`
-        : `No revenue recorded for this month`;
-
-      tabsEl.querySelectorAll('.month-tab').forEach(btn => btn.classList.toggle('active', btn.dataset.key === key));
-    }
-
-    tabsEl.addEventListener('click', e => {
-      const btn = e.target.closest('.month-tab');
-      if (btn) draw(btn.dataset.key);
-    });
-
-    draw('total');
-  })();
-
-  // ---------------- ABC segmentation ----------------
-  (function renderABC() {
-    const tiers = DATA.abc;
-    document.getElementById('abcTiers').innerHTML = tiers.map(t => `
-      <div class="rank-row">
-        <div class="rank-num">${t.cls}</div>
-        <div class="rank-main">
-          <div class="rank-name-line">
-            <span class="rank-name">${t.accs} account${t.accs === 1 ? '' : 's'} · ${t.strat}</span>
-            <span class="rank-pct">${t.pct.toFixed(1)}%</span>
-          </div>
-          <div class="rank-track"><div class="rank-fill${t.cls !== 'A' ? ' secondary' : ''}" style="width:${t.pct.toFixed(1)}%"></div></div>
-        </div>
-        <div class="rank-value">${fmtIDR(t.rev, { short: true })}</div>
-      </div>
-    `).join('');
-  })();
-
-  // ---------------- Weekly action plan ----------------
-  (function renderWeeklyPlan() {
-    document.getElementById('planPeriod').textContent = `Generated for ${DATA.months[DATA.months.length - 1]}`;
-
-    const urgentDecliners = DATA.customers
-      .filter(c => c.status !== 'churned' && c.mom_pct !== null && c.mom_pct < -5)
-      .sort((a, b) => a.mom_pct - b.mom_pct);
-    const opp = DATA.opportunities[0];
-    const grower = DATA.top_grower;
-    const topCategory = DATA.categories[0];
-
-    const items = [];
-
-    items.push({ day: 'MON', p: 'p1',
-      text: `Review this month's data — ${fmtIDR(DATA.current_month_actual, { short: true })} of ${fmtIDR(DATA.current_month_target, { short: true })} target so far (${DATA.current_month_progress_pct.toFixed(0)}%`
-        + (DATA.partial_month ? ` · est. ${fmtIDR(estAmount, { short: true, decimals: 1 })} / ${estPct.toFixed(0)}% at current pace` : '')
-        + `).` });
-
-    if (DATA.at_risk.length > 0) {
-      const first = DATA.at_risk[0];
-      items.push({ day: 'MON', p: 'p1',
-        text: `${DATA.at_risk.length} account${DATA.at_risk.length === 1 ? '' : 's'} went quiet — start re-engagement calls with ${esc(first.name)}${DATA.at_risk.length > 1 ? ` + ${DATA.at_risk.length - 1} more` : ''}.` });
-    }
-
-    if (urgentDecliners.length > 0) {
-      const first = urgentDecliners[0];
-      items.push({ day: 'MON', p: 'p1',
-        text: `Urgent decline — ${esc(first.name)} down ${Math.abs(first.mom_pct).toFixed(0)}% month-over-month${urgentDecliners.length > 1 ? ` (+${urgentDecliners.length - 1} more account${urgentDecliners.length - 1 === 1 ? '' : 's'} declining >5%)` : ''}. Call before month-end.` });
-    }
-
-    items.push({ day: 'TUE', p: 'p2',
-      text: `Top 10 accounts = ${DATA.top10_pct_of_total.toFixed(0)}% of revenue — protect these relationships, watch for any early wobble.` });
-
-    if (opp) {
-      items.push({ day: 'WED', p: 'p2',
-        text: `Opportunity — ${esc(opp.name)} (Tier ${opp.cls}, only ${opp.product_count} product${opp.product_count === 1 ? '' : 's'}, ${fmtIDR(opp.total, { short: true })} total): pitch additional categories.` });
-    }
-    if (grower) {
-      items.push({ day: 'WED', p: 'p2',
-        text: `Growth account — ${esc(grower.name)} up ${grower.mom_pct.toFixed(0)}% month-over-month: lock in the next order before it cools off.` });
-    }
-
-    items.push({ day: 'THU', p: 'p2',
-      text: `Prepare bundle promos — pair slow movers with top sellers in ${esc(topCategory.category)}, this territory's leading category, for the next order cycle.` });
-
-    items.push({ day: 'FRI', p: 'p3',
-      text: `Weekly KPI review — compare actuals vs. ${fmtIDR(DATA.current_month_target, { short: true })} target, set next week's priorities.` });
-
-    const P_LABEL = { p1: 'P1', p2: 'P2', p3: 'P3' };
-    document.getElementById('weeklyPlanBody').innerHTML = items.map(it => `
-      <div class="week-plan-row">
-        <div class="week-plan-day">${it.day}</div>
-        <span class="chip chip--${it.p}">${P_LABEL[it.p]}</span>
-        <div class="week-plan-text">${it.text}</div>
-      </div>
-    `).join('');
-  })();
-
-  // ---------------- Action lists ----------------
-  (function renderActionLists() {
-    const atRisk = DATA.at_risk;
-    const upsell = DATA.upsell_targets;
-    document.getElementById('atRiskCount').textContent = `${atRisk.length} accounts`;
-    document.getElementById('upsellCount').textContent = `${upsell.length} accounts`;
-
-    document.getElementById('atRiskList').innerHTML = atRisk.length ? atRisk.map(c => `
-      <div class="action-item">
-        <div style="min-width:0">
-          <div class="name clickable-name" data-name="${esc(c.name)}" title="${esc(c.name)}">${esc(c.name)}</div>
-          <div class="detail">Last active ${c.last_active_month || '—'} · was ${fmtIDR(c.total, { short: true })} total</div>
-        </div>
-        <div class="right">${chip('churned')}</div>
-      </div>
-    `).join('') : '<div class="action-empty">No churned accounts — nothing to re-engage.</div>';
-
-    document.getElementById('upsellList').innerHTML = upsell.length ? upsell.map(c => `
-      <div class="action-item">
-        <div style="min-width:0">
-          <div class="name clickable-name" data-name="${esc(c.name)}" title="${esc(c.name)}">${esc(c.name)}</div>
-          <div class="detail">${c.product_count} product${c.product_count === 1 ? '' : 's'} · ${c.products.map(p => esc(p.name)).join(', ')}</div>
-        </div>
-        <div class="right"><div class="value">${fmtIDR(c.total, { short: true })}</div></div>
-      </div>
-    `).join('') : '<div class="action-empty">No 1–2 product accounts remaining.</div>';
-  })();
-
-  // ---------------- Categories ----------------
-  (function renderCategories() {
-    const cats = DATA.categories;
-    const maxTotal = cats[0].total;
-    document.getElementById('categoryList').innerHTML = cats.map((c, i) => `
-      <div class="rank-row">
-        <div class="rank-num">${i + 1}</div>
-        <div class="rank-main">
-          <div class="rank-name-line">
-            <span class="rank-name">${c.category}</span>
-            <span class="rank-pct">${(c.total / DATA.grand_total * 100).toFixed(1)}%</span>
-          </div>
-          <div class="rank-track"><div class="rank-fill secondary" style="width:${(c.total / maxTotal * 100).toFixed(1)}%"></div></div>
-        </div>
-        <div class="rank-value">${fmtIDR(c.total, { short: true })}</div>
-      </div>
-    `).join('');
-  })();
-
-  // ---------------- Directory table ----------------
-  (function renderDirectory() {
-    const tbody = document.getElementById('dirBody');
-    const searchInput = document.getElementById('searchInput');
-    const dirCount = document.getElementById('dirCount');
-    const ths = document.querySelectorAll('#dirTable th[data-key]');
-
-    let sortKey = 'rank';
-    let sortDir = 1;
-    let query = '';
-
-    function sparkline(customer) {
-      const vals = customer.monthly;
-      const w = 72, h = 24, pad = 3;
-      const max = Math.max(...vals, 1);
-      const min = 0;
-      const stepX = (w - pad * 2) / (vals.length - 1);
-      const pts = vals.map((v, i) => {
-        const px = pad + i * stepX;
-        const py = pad + (1 - (v - min) / (max - min || 1)) * (h - pad * 2);
-        return [px, py];
-      });
-      const path = pts.map((p, i) => (i === 0 ? 'M' : 'L') + p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
-      const meta = STATUS_META[customer.status] || STATUS_META.flat;
-      const last = pts[pts.length - 1];
-      return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
-        <path d="${path}" fill="none" stroke="var(--ink-3)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="2.6" fill="${meta.color}"/>
-      </svg>`;
-    }
-
-    function getSortValue(c, key) {
-      if (key === 'name') return c.name.toLowerCase();
-      if (key === 'status') return c.status;
-      if (key === 'last_active_month') return DATA.months.indexOf(c.last_active_month);
-      return c[key];
-    }
-
-    function draw() {
-      let rows = DATA.customers.filter(c => c.name.toLowerCase().includes(query));
-      rows = rows.slice().sort((a, b) => {
-        const av = getSortValue(a, sortKey), bv = getSortValue(b, sortKey);
-        if (av < bv) return -1 * sortDir;
-        if (av > bv) return 1 * sortDir;
-        return 0;
-      });
-
-      dirCount.textContent = `${rows.length} of ${DATA.customers.length} accounts`;
-
-      tbody.innerHTML = rows.map(c => `
-        <tr>
-          <td class="num rank-cell" data-label="#">${c.rank}</td>
-          <td class="name-cell clickable-name" data-name="${esc(c.name)}" title="${esc(c.name)}">${esc(c.name)}</td>
-          <td class="num" data-label="Total">${fmtIDR(c.total, { short: true })}</td>
-          <td class="spark-cell" data-label="Trend">${sparkline(c)}</td>
-          <td class="num" data-label="Products">${c.product_count}</td>
-          <td data-label="Tier">${tierChip(c.cls)}</td>
-          <td data-label="Status">${chip(c.status)}</td>
-          <td data-label="Last active">${c.last_active_month || '—'}</td>
-        </tr>
-      `).join('');
-
-      ths.forEach(th => {
-        th.classList.toggle('active', th.dataset.key === sortKey);
-        const arrow = th.querySelector('.arrow');
-        if (th.dataset.key === sortKey) arrow.textContent = sortDir === 1 ? '▾' : '▴';
-      });
-      document.getElementById('dirSortDir').textContent = sortDir === 1 ? '▾' : '▴';
-    }
-
-    ths.forEach(th => {
-      th.addEventListener('click', () => {
-        const key = th.dataset.key;
-        if (sortKey === key) sortDir *= -1;
-        else { sortKey = key; sortDir = 1; }
-        sortSelect.value = sortKey;
-        draw();
-      });
-    });
-
-    const sortSelect = document.getElementById('dirSortSelect');
-    const sortDirBtn = document.getElementById('dirSortDir');
-    sortSelect.addEventListener('change', () => {
-      sortKey = sortSelect.value;
-      sortDir = 1;
-      draw();
-    });
-    sortDirBtn.addEventListener('click', () => {
-      sortDir *= -1;
-      draw();
-    });
-
-    searchInput.addEventListener('input', () => {
-      query = searchInput.value.trim().toLowerCase();
-      draw();
-    });
-
-    draw();
-  })();
 })();
 
-function setTheme(choice) {
-  localStorage.setItem('theme', choice);
-  document.documentElement.setAttribute('data-theme', choice);
-  document.querySelectorAll('.theme-toggle button').forEach(b => b.classList.remove('act'));
-  const btn = document.getElementById('tt-' + choice);
-  if (btn) btn.classList.add('act');
-}
-setTheme(localStorage.getItem('theme') || 'dark');
-
-// ---------------- Mobile bottom nav (page switcher) ----------------
-const MOB_BREAKPOINT = 768;
-
-function mobNav(page, btn) {
-  if (window.innerWidth > MOB_BREAKPOINT) return;
-  document.querySelectorAll('.mnav-btn').forEach(b => b.classList.remove('act'));
-  btn.classList.add('act');
-  document.querySelectorAll('[data-page]').forEach(el => {
-    el.style.display = el.dataset.page === page ? '' : 'none';
-  });
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-function initMobile() {
-  if (window.innerWidth <= MOB_BREAKPOINT) {
-    document.querySelectorAll('[data-page]').forEach(el => {
-      el.style.display = el.dataset.page === 'overview' ? '' : 'none';
-    });
-  } else {
-    document.querySelectorAll('[data-page]').forEach(el => { el.style.display = ''; });
+// ════════════════════════════════════════════
+// DYNAMIC TEXT (period labels, counts, MoM)
+// ════════════════════════════════════════════
+function initDynamic(){
+  const last    = D.months.length - 1;
+  const fullIdx = Math.max(0, last - 1);
+  const prevIdx = fullIdx - 1;
+  const period  = D.months[0] + ' – ' + D.months[last] + ' ' + D.year;
+  const ytdFB   = D.monica_fb.reduce((a,b)=>a+b,0) + D.juni_fb.reduce((a,b)=>a+b,0);
+  const mYtd    = D.monica_fb.reduce((a,b)=>a+b,0);
+  const jYtd    = D.juni_fb.reduce((a,b)=>a+b,0);
+  function set(id,txt){const el=document.getElementById(id);if(el)el.textContent=txt;}
+  function pct(a,b){return b>0?((a/b-1)*100).toFixed(1):'0.0';}
+  // Header
+  set('hdr-period','Salesperson: Dona  |  '+period);
+  set('hdr-asof','As of '+D.months[last]+' '+D.year);
+  // average order value was typed in by hand from 2026 figures
+  document.querySelectorAll('[data-aov]').forEach(el=>el.textContent='—');
+  const plan=v=>(v/1e9).toFixed(1)+'M';
+  set('target-plan',(D.sales_target[last]?'Dona '+Math.round(D.sales_target[last]/1e6)+'Jt · ':'')+(D.target_h1===D.target_h2?'My target '+plan(D.target_h1):'H1 '+plan(D.target_h1)+' · H2 '+plan(D.target_h2)));//'Target '+plan(D.target_h1):'H1 '+plan(D.target_h1)+' · H2 '+plan(D.target_h2));
+  document.getElementById('year-switch').innerHTML=(D.years||[]).map(y=>'<a class="live-badge" style="text-decoration:none;'+(y===D.year?'font-weight:700;border:1px solid currentColor':'opacity:.55')+'" href="?y='+y+'">'+y+'</a>').join('');
+  // KPI strip
+  set('kpi-ytd-val',idr(ytdFB));
+  set('kpi-ytd-sub',period+' · F&B only');
+  const dAct = D.active_d !== undefined ? D.active_d : D.active_m;
+  if(dAct!==undefined){
+    set('kpi-cust-val',String(dAct+D.active_j));
+    set('kpi-cust-sub',dAct+' Dona');
+    set('kpi-skus-val',String(D.skus));
+    set('kpi-dorm-val',String(D.dormant_cnt));
+  }
+  const dBadge=document.getElementById('kpi-dorm-badge');
+  if(dBadge&&last>=1) dBadge.textContent='No order '+D.months[last-1]+'/'+D.months[last];
+  // Salesperson cards
+  set('monica-ytd-val',idr(mYtd));
+  set('juni-ytd-val',idr(jYtd));
+  if(dAct!==undefined){
+    set('monica-cust-sub','F&B + Balian · '+dAct+' customers');
+    set('juni-cust-sub','F&B + Balian · '+D.active_j+' customers');
+  }
+  set('monica-top3-val',top3Conc(D.dewi_top10 || D.monica_top10)+'%');
+  set('juni-top3-val',top3Conc(D.juni_top10)+'%');
+  // Growing table "latest month" column headers track the real reference month
+  const refMon = D.months[fullIdx].replace('*','')+' Rev';
+  set('fb-grow-m-hd',refMon);
+  set('fb-grow-j-hd',refMon);
+  set('bal-grow-m-hd',refMon);
+  set('bal-grow-j-hd',refMon);
+  // MoM growth (penultimate full month vs prior)
+  if(fullIdx>=1&&prevIdx>=0){
+    const mFull=D.monica_fb[fullIdx],mPrev=D.monica_fb[prevIdx];
+    const jFull=D.juni_fb[fullIdx],  jPrev=D.juni_fb[prevIdx];
+    const mMom=pct(mFull,mPrev), jMom=pct(jFull,jPrev);
+    const mUp=mFull>=mPrev, jUp=jFull>=jPrev;
+    const lblTxt=D.months[fullIdx]+' vs '+D.months[prevIdx];
+    set('monica-mom-lbl',lblTxt);
+    set('juni-mom-lbl',lblTxt);
+    const mEl=document.getElementById('monica-mom-val');
+    const jEl=document.getElementById('juni-mom-val');
+    if(mEl){mEl.textContent=(mUp?'+':'')+mMom+'%';mEl.style.color=mUp?'var(--green)':'var(--red)';}
+    if(jEl){jEl.textContent=(jUp?'+':'')+jMom+'%';jEl.style.color=jUp?'var(--green)':'var(--red)';}
   }
 }
+initDynamic();
 
-window.addEventListener('resize', () => {
-  if (window.innerWidth > MOB_BREAKPOINT) {
-    document.querySelectorAll('[data-page]').forEach(el => { el.style.display = ''; });
+// ════════════════════════════════════════════
+// MOBILE NAV
+// ════════════════════════════════════════════
+const ALL_SECS=['s-kpi','s-revenue','s-sales','s-products','s-customers','s-opps'];
+const MOB_PAGES={
+  overview: ['s-kpi','s-revenue'],
+  sales:    ['s-sales'],
+  customers:['s-customers','s-opps'],
+  products: ['s-products'],
+  all:      ['s-kpi','s-revenue','s-sales','s-products','s-customers','s-opps']
+};
+
+function mobNav(page,btn){
+  if(window.innerWidth>768){return;}
+  document.querySelectorAll('.mnav-btn').forEach(b=>b.classList.remove('act'));
+  if(btn) btn.classList.add('act');
+  ALL_SECS.forEach(id=>{
+    const el=document.getElementById(id);
+    if(!el)return;
+    el.style.display=(page==='all'||(MOB_PAGES[page]&&MOB_PAGES[page].includes(id)))?'block':'none';
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(()=>{
+    allCharts.forEach(ch=>{try{ch.resize()}catch(e){}});
+  },60);
+}
+
+function initMobile(){
+  if(window.innerWidth<=768){
+    const actBtn=document.querySelector('.mnav-btn.act');
+    const page=actBtn?actBtn.id.replace('mn-',''):'overview';
+    ALL_SECS.forEach(id=>{
+      const el=document.getElementById(id);
+      if(el)el.style.display=(page==='all'||(MOB_PAGES[page]&&MOB_PAGES[page].includes(id)))?'block':'none';
+    });
+    if(!actBtn){
+      document.getElementById('mn-overview')?.classList.add('act');
+    }
+  } else {
+    ALL_SECS.forEach(id=>{
+      const el=document.getElementById(id);
+      if(el)el.style.display='';
+    });
+  }
+  setTimeout(()=>{
+    allCharts.forEach(ch=>{try{ch.resize()}catch(e){}});
+  },60);
+}
+
+let resizeTimer;
+window.addEventListener('resize',()=>{
+  clearTimeout(resizeTimer);
+  resizeTimer=setTimeout(()=>{
+    initMobile();
+    const prodChart=allCharts.find(c=>c.canvas?.id==='cProducts');
+    if(prodChart){
+      prodChart.data.labels=formatProdLabels();
+      prodChart.update('none');
+    }
+  },100);
+});
+
+// Close modal when tapping backdrop
+document.getElementById('cust-modal')?.addEventListener('click',e=>{
+  if(e.target.id==='cust-modal'){
+    e.target.style.display='none';
   }
 });
 
 initMobile();
+
+// ════════════════════════════════════════════
+// THEME TOGGLE
+// ════════════════════════════════════════════
+function applyThemeToDOM(resolved){
+  document.documentElement.setAttribute('data-theme', resolved);
+  refreshCharts();
+}
+
+function setTheme(choice){
+  localStorage.setItem('theme', choice);
+  // Update button states
+  document.querySelectorAll('.tt-btn').forEach(b=>b.classList.remove('act'));
+  const btn=document.getElementById('tt-'+choice);
+  if(btn)btn.classList.add('act');
+  // Resolve system
+  const resolved = choice==='system'
+    ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+    : choice;
+  applyThemeToDOM(resolved);
+}
+
+// Init theme on load
+(function(){
+  const saved = localStorage.getItem('theme')||'dark';
+  const resolved = saved==='system'
+    ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+    : saved;
+  document.documentElement.setAttribute('data-theme', resolved);
+  const btn = document.getElementById('tt-'+saved);
+  if(btn) btn.classList.add('act');
+  // Remove default act if different from saved
+  if(saved!=='dark') document.getElementById('tt-dark')?.classList.remove('act');
+})();
+
+// Follow system changes when mode=system
+window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', e=>{
+  if(localStorage.getItem('theme')==='system'){
+    applyThemeToDOM(e.matches ? 'light' : 'dark');
+  }
+});
+
+// PWA service worker
+if('serviceWorker' in navigator){
+  
+}
 </script>
+<style>
+.sp-card:nth-child(2){display:none}
+#s-sales .g2{grid-template-columns:1fr}
+</style>
+<script>
+(function(){
+  allCharts.forEach(ch=>{
+    const d=ch.data.datasets.filter(s=>!/^(Juni|Combined)/.test(s.label||''));
+    if(d.length===ch.data.datasets.length) return;
+    ch.data.datasets=d; ch.update('none');
+  });
+  const rev=allCharts[0];
+  rev.data.datasets.push({label:'Dona Target',data:D.sales_target,borderColor:'#58a6ff',borderDash:[2,3],borderWidth:2,pointRadius:D.months.length>1?0:3,fill:false});
+  rev.update('none');
+  document.querySelectorAll('#s-revenue .card span').forEach(s=>{
+    if(s.textContent.trim()==='Juni'||s.textContent.trim()==='Combined') s.style.display='none';
+    if(s.textContent.trim()==='Team Target') s.insertAdjacentHTML('afterend','<span><span style="display:inline-block;width:14px;height:0;border-top:2px dotted var(--dewi);vertical-align:middle;margin-right:4px"></span>Dona Target</span>');
+  });
+  document.querySelectorAll('.kpi-lbl,.card-hd,#s-revenue span').forEach(e=>{ if(e.textContent.trim()==='Team Target') e.lastChild.textContent='My Target'; });
+})();
+</script>
+</body>
+</html>

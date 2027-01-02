@@ -6,9 +6,7 @@ on:
     paths:
       - "*.xlsx"
       - "monthly_targets.json"
-      - "scripts/parse_global_sales.py"
-      - "scripts/build_dashboard.py"
-      - "scripts/dashboard_template.html"
+      - "scripts/parse_data.py"
   workflow_dispatch:
 
 jobs:
@@ -28,15 +26,12 @@ jobs:
         run: pip install openpyxl
 
       - name: Parse latest sales export
-        run: python scripts/parse_global_sales.py
-
-      - name: Rebuild dashboard
-        run: python scripts/build_dashboard.py
+        run: python scripts/parse_data.py
 
       - name: Commit and push regenerated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data*.json *.html
+          git add data*.js
           git diff --cached --quiet && echo "No changes to commit" || \
             git commit -m "auto: refresh Kuta-Seminyak dashboard data [skip ci]" && git push
