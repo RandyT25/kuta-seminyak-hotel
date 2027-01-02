@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:49:43",
+  "generated_at": "2027-01-02T10:18:09",
   "months": [
     "January*"
   ],
@@ -12,15 +12,15 @@
   "monthly_target": 1000000000,
   "target_progress_pct": 0.0,
   "monthly_targets": [
-    437147359
+    1000000000
   ],
-  "current_month_target": 437147359,
+  "current_month_target": 1000000000,
   "current_month_actual": 3844504.669977,
-  "current_month_progress_pct": 0.8794527956823365,
+  "current_month_progress_pct": 0.3844504669977,
   "current_month_elapsed_days": 2,
   "current_month_total_days": 31,
   "current_month_estimated": 59589822.3846435,
-  "current_month_estimated_pct": 13.631518333076217,
+  "current_month_estimated_pct": 5.95898223846435,
   "customer_count": 4,
   "product_count": 8,
   "top5_pct_of_total": 100.0,
@@ -331,9 +331,25 @@
     }
   ],
   "top_grower": null,
+  "title": "Kuta–Seminyak Accounts",
+  "eyebrow": "Territory Briefing · Handover Edition",
+  "sales_label": "Dona",
+  "sales_targets": [
+    437147359
+  ],
   "year": 2027,
   "years": [
-    2026,
-    2027
-  ]
+    {
+      "label": "2026",
+      "href": "2026.html",
+      "on": false
+    },
+    {
+      "label": "2027",
+      "href": "index.html",
+      "on": true
+    }
+  ],
+  "views": [],
+  "extra_link": null
 }

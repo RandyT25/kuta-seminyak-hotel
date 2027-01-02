@@ -1,5 +1,34 @@
 {
-  "_comment": "Update this each month with the current ramp target. 'default_target' is the long-term 1B/mo goal used once a month has no specific entry in 'targets'. Keys in 'targets' are YYYY-MM.",
-  "default_target": 1000000000,
-  "targets": {"2027-01": 437147359}
+ "_comment": "default_target/targets = manager target (keys YYYY-MM). sales_targets = each salesperson, from the TARGETS sheet of DATA PENCAPAIAN.",
+ "title": "Kuta–Seminyak Accounts",
+ "eyebrow": "Territory Briefing · Handover Edition",
+ "default_target": 1000000000,
+ "targets": {},
+ "views": {
+  "": {
+   "label": "Team",
+   "own_target": true,
+   "sales": [
+    "Dona"
+   ],
+   "sales_label": "Dona"
+  }
+ },
+ "sales_targets": {
+  "Dona": {
+   "2026-01": 591552008,
+   "2026-02": 563939419,
+   "2026-03": 566526942,
+   "2026-04": 535817380,
+   "2026-05": 555158226,
+   "2026-06": 522212609,
+   "2026-07": 628144324,
+   "2026-08": 626453301,
+   "2026-09": 574945989,
+   "2026-10": 556812961,
+   "2026-11": 575756153,
+   "2026-12": 599855406,
+   "2027-01": 437147359
+  }
+ }
 }

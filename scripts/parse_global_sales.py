@@ -121,17 +121,18 @@ def detect_month_order_and_partial(col, rows):
 
 def main():
     project_root = Path(__file__).resolve().parent.parent
-    if len(sys.argv) > 1:
-        convert(project_root, Path(sys.argv[1]), Path(sys.argv[2]) if len(sys.argv) > 2 else project_root / "data.json", [])
-        return
-    # newest year -> data.json, older years -> data-<year>.json
+    # one page per view (team / each salesperson) per year. Newest year has no suffix.
+    cfg = json.loads((project_root / "monthly_targets.json").read_text())
     years = sorted({file_year(p) for p in project_root.glob("*.xlsx")})
-    for year in years:
-        out = project_root / ("data.json" if year == years[-1] else f"data-{year}.json")
-        convert(project_root, find_default_xlsx(project_root, year), out, years)
+    for view in cfg["views"]:
+        for year in years:
+            parts = [x for x in (view, "" if year == years[-1] else str(year)) if x]
+            out = project_root / ("-".join(["data", *parts]) + ".json")
+            convert(project_root, find_default_xlsx(project_root, year), out, years, cfg, view)
 
 
-def convert(project_root: Path, xlsx_path: Path, out_path: Path, years: list):
+def convert(project_root: Path, xlsx_path: Path, out_path: Path, years: list, cfg: dict, view: str):
+    v = cfg["views"][view]
     col, rows = load_rows(xlsx_path)
     month_keys, month_names, partial_key = detect_month_order_and_partial(col, rows)
     months = [month_names[k] + ('*' if k == partial_key else '') for k in month_keys]
@@ -139,12 +140,21 @@ def convert(project_root: Path, xlsx_path: Path, out_path: Path, years: list):
     n_months = len(months)
     trend_len = n_months - 1 if partial_key is not None else n_months
 
-    default_target, target_overrides = load_monthly_targets(project_root)
-    monthly_targets = [
-        int(target_overrides.get(f"{y:04d}-{m:02d}", default_target)) for y, m in month_keys
-    ]
+    sales = [cfg["sales_targets"][n] for n in v["sales"]]
+    sales_by_month = [sum(s[k] for s in sales) if all(k in s for s in sales) else None
+                      for k in (f"{y:04d}-{m:02d}" for y, m in month_keys)]
+    if v.get("own_target"):   # the manager's target
+        default_target, overrides = int(cfg["default_target"]), cfg.get("targets", {})
+        monthly_targets = [int(overrides.get(f"{y:04d}-{m:02d}", default_target)) for y, m in month_keys]
+    else:                     # a salesperson's own target
+        monthly_targets = [s or next((x for x in reversed(sales_by_month) if x), 0) for s in sales_by_month]
+        default_target = monthly_targets[-1]
 
-    target_rows = [r for r in rows if is_target_rep(r[col['Sales']])]
+    reps = v.get("reps")
+    target_rows = [r for r in rows if (str(r[col['Sales']] or '').strip().lower() in reps if reps else is_target_rep(r[col['Sales']]))]
+
+    if cfg.get("order_types"):
+        target_rows = [r for r in target_rows if r[col["Tipe_Order"]] in cfg["order_types"]]
 
     if not target_rows:
         sys.exit(f"No rows matched the territory reps in {xlsx_path.name} - was the Sales name changed? Not overwriting data.json.")
@@ -181,7 +191,15 @@ def convert(project_root: Path, xlsx_path: Path, out_path: Path, years: list):
 
     data = build_data(months, list(customers.values()), trend_len, partial_key is not None,
                        default_target, monthly_targets, month_keys[-1])
-    data["year"], data["years"] = month_keys[-1][0], years
+    year = month_keys[-1][0]
+    name = lambda vw, y: "-".join([x for x in (vw, "" if y == years[-1] else str(y)) if x] or ["index"]) + ".html"
+    data["title"], data["eyebrow"] = cfg["title"], cfg["eyebrow"]
+    data["sales_label"] = v["sales_label"]
+    data["sales_targets"] = sales_by_month if v.get("own_target") and sales_by_month != monthly_targets else None
+    data["year"] = year
+    data["years"] = [{"label": str(y), "href": name(view, y), "on": y == year} for y in years]
+    data["views"] = [{"label": cfg["views"][k]["label"], "href": name(k, year), "on": k == view} for k in cfg["views"]] if len(cfg["views"]) > 1 else []
+    data["extra_link"] = cfg.get("extra_link")
     out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False))
 
     print(f"Source: {xlsx_path.name}")

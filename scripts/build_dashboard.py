@@ -23,9 +23,9 @@ def main():
 
     template = (scripts_dir / "dashboard_template.html").read_text()
 
-    # data.json (newest year) -> index/dashboard.html, data-<year>.json -> <year>.html
+    # data.json -> index/dashboard.html, data-<name>.json -> <name>.html
     pages = {project_root / "data.json": ("dashboard.html", "index.html")}
-    for p in project_root.glob("data-20*.json"):
+    for p in project_root.glob("data-*.json"):
         pages[p] = (p.stem[5:] + ".html",)
 
     for data_path, names in pages.items():
