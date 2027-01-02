@@ -3624,19 +3624,19 @@ const D = {
       "n": "PADMA BALI RESORT",
       "cls": "A",
       "sp": "Dona",
-      "rev": 1162097601.749608
+      "rev": 1162097601.7496083
     },
     {
       "n": "ANVAYA HOTEL",
       "cls": "A",
       "sp": "Dona",
-      "rev": 834023999.665211
+      "rev": 834023999.6652112
     },
     {
       "n": "W HOTEL",
       "cls": "A",
       "sp": "Dona",
-      "rev": 550960253.237558
+      "rev": 550960253.2375581
     },
     {
       "n": "PT BALI PERKASASUKSES",
@@ -3648,7 +3648,7 @@ const D = {
       "n": "DISCOVERY KARTIKA PLAZA HOTEL",
       "cls": "A",
       "sp": "Dona",
-      "rev": 249213520.07933798
+      "rev": 249213520.079338
     },
     {
       "n": "MAMAKA",
@@ -3660,19 +3660,19 @@ const D = {
       "n": "TRIBE HOTEL KUTA",
       "cls": "A",
       "sp": "Dona",
-      "rev": 220718364.94613
+      "rev": 220718364.94613004
     },
     {
       "n": "ALILA HOTEL SEMINYAK",
       "cls": "A",
       "sp": "Dona",
-      "rev": 165169364.289933
+      "rev": 165169364.28993303
     },
     {
       "n": "GRAND MERCURE SEMINYAK",
       "cls": "A",
       "sp": "Dona",
-      "rev": 130729719.639739
+      "rev": 130729719.63973902
     },
     {
       "n": "LEGIAN BEACH HOTEL",
