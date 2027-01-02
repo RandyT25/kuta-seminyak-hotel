@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:45:05",
+  "generated_at": "2027-01-02T09:38:30",
   "months": [
     "January",
     "February",
@@ -12,9 +12,9 @@
     "September",
     "October",
     "November",
-    "December*"
+    "December"
   ],
-  "partial_month": "December*",
+  "partial_month": null,
   "monthly_totals": [
     449230933.383721,
     370225867.772666,
@@ -30,9 +30,9 @@
     304992014.886009
   ],
   "grand_total": 5031392012.353183,
-  "run_rate": 365672499.4383897,
+  "run_rate": 325416917.9294786,
   "monthly_target": 1000000000,
-  "target_progress_pct": 36.567249943838966,
+  "target_progress_pct": 32.54169179294786,
   "monthly_targets": [
     1000000000,
     1000000000,
@@ -652,8 +652,8 @@
       "pct_of_total": 23.114484977402526,
       "product_count": 30,
       "status": "declining",
-      "mom_pct": -2.2,
-      "last_active_month": "December*",
+      "mom_pct": 37.8,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -1135,8 +1135,8 @@
       "pct_of_total": 16.580048818836765,
       "product_count": 24,
       "status": "declining",
-      "mom_pct": -56.7,
-      "last_active_month": "December*",
+      "mom_pct": -2.9,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -1674,9 +1674,9 @@
       "rank": 3,
       "pct_of_total": 10.957454753753309,
       "product_count": 27,
-      "status": "flat",
-      "mom_pct": -48.6,
-      "last_active_month": "December*",
+      "status": "declining",
+      "mom_pct": -31.5,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -1797,8 +1797,8 @@
       "pct_of_total": 4.953172391804566,
       "product_count": 5,
       "status": "flat",
-      "mom_pct": -42.7,
-      "last_active_month": "December*",
+      "mom_pct": 54.7,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -1957,8 +1957,8 @@
       "pct_of_total": 4.8820132747421585,
       "product_count": 7,
       "status": "flat",
-      "mom_pct": -15.0,
-      "last_active_month": "December*",
+      "mom_pct": 5.7,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -2667,9 +2667,9 @@
       "rank": 6,
       "pct_of_total": 4.400648168588531,
       "product_count": 36,
-      "status": "flat",
-      "mom_pct": -36.8,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 40.6,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -3094,8 +3094,8 @@
       "pct_of_total": 3.2827766925019075,
       "product_count": 21,
       "status": "growing",
-      "mom_pct": -66.0,
-      "last_active_month": "December*",
+      "mom_pct": -53.2,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -3653,8 +3653,8 @@
       "pct_of_total": 2.6092153015987996,
       "product_count": 28,
       "status": "declining",
-      "mom_pct": -44.0,
-      "last_active_month": "December*",
+      "mom_pct": -51.8,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -3888,9 +3888,9 @@
       "rank": 9,
       "pct_of_total": 2.4537359195350614,
       "product_count": 11,
-      "status": "flat",
-      "mom_pct": -27.9,
-      "last_active_month": "December*",
+      "status": "declining",
+      "mom_pct": -48.0,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -3954,8 +3954,8 @@
       "pct_of_total": 2.0803387957649084,
       "product_count": 2,
       "status": "flat",
-      "mom_pct": -15.4,
-      "last_active_month": "December*",
+      "mom_pct": 40.9,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -4152,8 +4152,8 @@
       "pct_of_total": 1.947507004209966,
       "product_count": 9,
       "status": "flat",
-      "mom_pct": 55.6,
-      "last_active_month": "December*",
+      "mom_pct": 5.3,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -4311,8 +4311,8 @@
       "rank": 12,
       "pct_of_total": 1.8170065221590141,
       "product_count": 7,
-      "status": "flat",
-      "mom_pct": -67.6,
+      "status": "churned",
+      "mom_pct": -100.0,
       "last_active_month": "November",
       "cls": "A"
     },
@@ -4623,9 +4623,9 @@
       "rank": 13,
       "pct_of_total": 1.7611827691355764,
       "product_count": 15,
-      "status": "declining",
-      "mom_pct": 9.1,
-      "last_active_month": "December*",
+      "status": "flat",
+      "mom_pct": -2.7,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -4840,9 +4840,9 @@
       "rank": 14,
       "pct_of_total": 1.5954783057027486,
       "product_count": 10,
-      "status": "flat",
-      "mom_pct": -11.5,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 63.7,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -5020,8 +5020,8 @@
       "pct_of_total": 1.4460982451918445,
       "product_count": 8,
       "status": "declining",
-      "mom_pct": 500.0,
-      "last_active_month": "December*",
+      "mom_pct": 221.6,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -5198,9 +5198,9 @@
       "rank": 16,
       "pct_of_total": 1.4268926460848879,
       "product_count": 8,
-      "status": "flat",
-      "mom_pct": -45.1,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 141.0,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -5265,7 +5265,7 @@
       "product_count": 2,
       "status": "flat",
       "mom_pct": 0.0,
-      "last_active_month": "December*",
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -5690,8 +5690,8 @@
       "pct_of_total": 1.2287318638221691,
       "product_count": 21,
       "status": "flat",
-      "mom_pct": -70.9,
-      "last_active_month": "December*",
+      "mom_pct": 90.8,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -5792,9 +5792,9 @@
       "rank": 19,
       "pct_of_total": 1.124530902006535,
       "product_count": 4,
-      "status": "growing",
-      "mom_pct": -34.3,
-      "last_active_month": "December*",
+      "status": "flat",
+      "mom_pct": 29.1,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -6181,8 +6181,8 @@
       "pct_of_total": 1.0527919637703578,
       "product_count": 19,
       "status": "declining",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "mom_pct": 3307.5,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -6682,9 +6682,9 @@
       "rank": 21,
       "pct_of_total": 0.9491373415635144,
       "product_count": 25,
-      "status": "flat",
-      "mom_pct": -52.2,
-      "last_active_month": "December*",
+      "status": "declining",
+      "mom_pct": 9.6,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -6900,8 +6900,8 @@
       "pct_of_total": 0.9078971691698002,
       "product_count": 10,
       "status": "flat",
-      "mom_pct": -30.7,
-      "last_active_month": "December*",
+      "mom_pct": 40.9,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -7287,9 +7287,9 @@
       "rank": 23,
       "pct_of_total": 0.7805262125047536,
       "product_count": 19,
-      "status": "declining",
-      "mom_pct": -45.9,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 381.7,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -7770,9 +7770,9 @@
       "rank": 24,
       "pct_of_total": 0.6276663353243045,
       "product_count": 24,
-      "status": "flat",
-      "mom_pct": 9.6,
-      "last_active_month": "December*",
+      "status": "declining",
+      "mom_pct": -11.1,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -7901,8 +7901,8 @@
       "pct_of_total": 0.47988615994680567,
       "product_count": 2,
       "status": "growing",
-      "mom_pct": -10.2,
-      "last_active_month": "December*",
+      "mom_pct": -37.3,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -7965,9 +7965,9 @@
       "rank": 27,
       "pct_of_total": 0.4677004764530195,
       "product_count": 2,
-      "status": "flat",
-      "mom_pct": -26.9,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 25.2,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -8107,8 +8107,8 @@
       "pct_of_total": 0.36975009767003036,
       "product_count": 6,
       "status": "declining",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "mom_pct": -8.2,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -8153,8 +8153,8 @@
       "pct_of_total": 0.3224753698412691,
       "product_count": 1,
       "status": "growing",
-      "mom_pct": 0.0,
-      "last_active_month": "December*",
+      "mom_pct": 100.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -8217,9 +8217,9 @@
       "rank": 30,
       "pct_of_total": 0.3195483413044662,
       "product_count": 2,
-      "status": "growing",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "status": "flat",
+      "mom_pct": 0.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -8301,9 +8301,9 @@
       "rank": 31,
       "pct_of_total": 0.2889458840477146,
       "product_count": 3,
-      "status": "flat",
-      "mom_pct": -50.0,
-      "last_active_month": "December*",
+      "status": "declining",
+      "mom_pct": -86.8,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -8404,9 +8404,9 @@
       "rank": 32,
       "pct_of_total": 0.26279876001583635,
       "product_count": 4,
-      "status": "flat",
-      "mom_pct": -33.3,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": -25.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -8527,8 +8527,8 @@
       "pct_of_total": 0.2413410755906655,
       "product_count": 5,
       "status": "growing",
-      "mom_pct": -42.9,
-      "last_active_month": "December*",
+      "mom_pct": 25.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -8592,8 +8592,8 @@
       "pct_of_total": 0.1848365227985974,
       "product_count": 2,
       "status": "flat",
-      "mom_pct": -24.3,
-      "last_active_month": "December*",
+      "mom_pct": -33.5,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -8862,9 +8862,9 @@
       "rank": 37,
       "pct_of_total": 0.15908408926062712,
       "product_count": 5,
-      "status": "churned",
+      "status": "declining",
       "mom_pct": null,
-      "last_active_month": "December*",
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -9106,9 +9106,9 @@
       "rank": 39,
       "pct_of_total": 0.14439077559735247,
       "product_count": 4,
-      "status": "churned",
-      "mom_pct": -100.0,
-      "last_active_month": "December*",
+      "status": "flat",
+      "mom_pct": null,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -9171,9 +9171,9 @@
       "rank": 40,
       "pct_of_total": 0.13456057952505956,
       "product_count": 2,
-      "status": "flat",
-      "mom_pct": 1.7,
-      "last_active_month": "December*",
+      "status": "declining",
+      "mom_pct": -50.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -9426,9 +9426,9 @@
       "rank": 41,
       "pct_of_total": 0.13080353991163082,
       "product_count": 12,
-      "status": "flat",
-      "mom_pct": -63.4,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 311.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -9511,8 +9511,8 @@
       "pct_of_total": 0.12826846435526712,
       "product_count": 3,
       "status": "declining",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "mom_pct": 100.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -9575,8 +9575,8 @@
       "rank": 43,
       "pct_of_total": 0.12389215518678282,
       "product_count": 2,
-      "status": "declining",
-      "mom_pct": 0.0,
+      "status": "churned",
+      "mom_pct": -100.0,
       "last_active_month": "November",
       "cls": "C"
     },
@@ -10056,8 +10056,8 @@
       "pct_of_total": 0.10904083020213864,
       "product_count": 2,
       "status": "flat",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "mom_pct": -39.6,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -10120,9 +10120,9 @@
       "rank": 47,
       "pct_of_total": 0.1057119732857469,
       "product_count": 2,
-      "status": "flat",
-      "mom_pct": -66.7,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 0.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -10391,8 +10391,8 @@
       "rank": 50,
       "pct_of_total": 0.09073662117289091,
       "product_count": 4,
-      "status": "flat",
-      "mom_pct": -4.8,
+      "status": "churned",
+      "mom_pct": -100.0,
       "last_active_month": "November",
       "cls": "C"
     },
@@ -10521,9 +10521,9 @@
       "rank": 52,
       "pct_of_total": 0.09039499100412651,
       "product_count": 2,
-      "status": "flat",
+      "status": "new",
       "mom_pct": null,
-      "last_active_month": "December*",
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -10682,8 +10682,8 @@
       "pct_of_total": 0.08951904401224452,
       "product_count": 7,
       "status": "growing",
-      "mom_pct": -86.1,
-      "last_active_month": "December*",
+      "mom_pct": 559.7,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -10842,7 +10842,7 @@
       "pct_of_total": 0.08901894225302516,
       "product_count": 7,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
@@ -11039,9 +11039,9 @@
       "rank": 55,
       "pct_of_total": 0.08106169207200117,
       "product_count": 9,
-      "status": "flat",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "status": "declining",
+      "mom_pct": -39.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -11265,7 +11265,7 @@
       "pct_of_total": 0.05179194432872744,
       "product_count": 4,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
@@ -11349,8 +11349,8 @@
       "pct_of_total": 0.04883752178258048,
       "product_count": 3,
       "status": "growing",
-      "mom_pct": -25.0,
-      "last_active_month": "December*",
+      "mom_pct": 0.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -11581,9 +11581,9 @@
       "rank": 61,
       "pct_of_total": 0.04089639219023272,
       "product_count": 3,
-      "status": "flat",
+      "status": "new",
       "mom_pct": null,
-      "last_active_month": "December*",
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -11685,8 +11685,8 @@
       "pct_of_total": 0.04062117988383714,
       "product_count": 4,
       "status": "growing",
-      "mom_pct": 10.4,
-      "last_active_month": "December*",
+      "mom_pct": -51.8,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -11948,7 +11948,7 @@
       "pct_of_total": 0.03902292636267312,
       "product_count": 10,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
@@ -12107,8 +12107,8 @@
       "rank": 65,
       "pct_of_total": 0.038345378679759505,
       "product_count": 7,
-      "status": "flat",
-      "mom_pct": 18.5,
+      "status": "churned",
+      "mom_pct": -100.0,
       "last_active_month": "November",
       "cls": "C"
     },
@@ -12324,9 +12324,9 @@
       "rank": 66,
       "pct_of_total": 0.02936761867036328,
       "product_count": 10,
-      "status": "churned",
+      "status": "growing",
       "mom_pct": null,
-      "last_active_month": "December*",
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -12531,7 +12531,7 @@
       "pct_of_total": 0.019571357341712083,
       "product_count": 6,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
@@ -12672,7 +12672,7 @@
       "pct_of_total": 0.01856614546637372,
       "product_count": 6,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
@@ -12774,9 +12774,9 @@
       "rank": 70,
       "pct_of_total": 0.014975437774477853,
       "product_count": 4,
-      "status": "churned",
+      "status": "growing",
       "mom_pct": null,
-      "last_active_month": "December*",
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -13321,6 +13321,166 @@
   ],
   "at_risk": [
     {
+      "name": "MERCURE BALI LEGIAN",
+      "monthly": [
+        8607207.179981,
+        0.0,
+        6010810.819990001,
+        10897297.389984,
+        13081081.049974002,
+        11783783.759977002,
+        12756756.759978,
+        1968468.469997,
+        1405405.3999970001,
+        18819820.029974997,
+        6090090.159992,
+        0.0
+      ],
+      "products": [
+        {
+          "name": "Premium Spicy Wedges 4x2.5 Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            477477.479999,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 477477.479999
+        },
+        {
+          "name": "Premium Hash Brown 5x2Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            7783783.739982,
+            0.0,
+            432432.429999,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 8216216.169981
+        },
+        {
+          "name": "Premium Hash Brown 2Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            345945.96,
+            0.0,
+            172972.98,
+            2681081.19,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 3200000.13
+        },
+        {
+          "name": "Crr Rock'n Hash Brown Triangular 10Kg/Ctn",
+          "category": "Frozen Fries",
+          "monthly": [
+            0.0,
+            0.0,
+            3891891.869991,
+            6918918.879984,
+            11243243.179974,
+            9945945.889977,
+            9513513.459978,
+            1297297.289997,
+            1297297.289997,
+            11711711.749975,
+            3747747.759992,
+            0.0
+          ],
+          "total": 59567567.369865
+        },
+        {
+          "name": "Crr Rock'n Hash Brown Triangular 2.5Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            0.0,
+            0.0,
+            1513513.54,
+            1297297.32,
+            1837837.87,
+            1837837.87,
+            3243243.3,
+            432432.44,
+            108108.11,
+            2540540.6,
+            702702.72,
+            0.0
+          ],
+          "total": 13513513.77
+        },
+        {
+          "name": "Premium Spicy Wedges 2.5 Kg",
+          "category": "Frozen Fries",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            238738.74,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 238738.74
+        },
+        {
+          "name": "Premium Hash Brown 2.5Kg",
+          "category": "Other",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4567567.68,
+            1639639.68,
+            0.0
+          ],
+          "total": 6207207.359999999
+        }
+      ],
+      "total": 91420721.019845,
+      "rank": 12,
+      "pct_of_total": 1.8170065221590141,
+      "product_count": 7,
+      "status": "churned",
+      "mom_pct": -100.0,
+      "last_active_month": "November",
+      "cls": "A"
+    },
+    {
       "name": "PT. NUANSA INDAH DEWATA",
       "monthly": [
         18537330.0,
@@ -13535,128 +13695,6 @@
       "cls": "C"
     },
     {
-      "name": "NAKULA HOSPITALITY MANAGEMENT",
-      "monthly": [
-        620000.0,
-        746036.039996,
-        974054.059994,
-        320000.0,
-        930000.0,
-        300000.0,
-        2108018.019998,
-        160000.0,
-        596036.039996,
-        0.0,
-        0.0,
-        1250000.0
-      ],
-      "products": [
-        {
-          "name": "Savis Cold Infusions Vitalizing 50Pbx4g",
-          "category": "Beverage",
-          "monthly": [
-            300000.0,
-            150000.0,
-            0.0,
-            0.0,
-            450000.0,
-            300000.0,
-            450000.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            450000.0
-          ],
-          "total": 2100000.0
-        },
-        {
-          "name": "Savis Cold Infusions Refreshing 50Pbx4g",
-          "category": "Beverage",
-          "monthly": [
-            320000.0,
-            160000.0,
-            320000.0,
-            320000.0,
-            480000.0,
-            0.0,
-            1440000.0,
-            160000.0,
-            160000.0,
-            0.0,
-            0.0,
-            800000.0
-          ],
-          "total": 4160000.0
-        },
-        {
-          "name": "Exotic Especia@50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            109009.009999,
-            109009.009999,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            109009.009999,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 327027.029997
-        },
-        {
-          "name": "Java Ginger @50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            218018.019998,
-            327027.029997,
-            0.0,
-            0.0,
-            0.0,
-            109009.009999,
-            0.0,
-            218018.019998,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 872072.079992
-        },
-        {
-          "name": "Pandanus Green Tea @50TB/Box",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            109009.009999,
-            218018.019998,
-            0.0,
-            0.0,
-            0.0,
-            109009.009999,
-            0.0,
-            109009.009999,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 545045.049995
-        }
-      ],
-      "total": 8004144.159984,
-      "rank": 37,
-      "pct_of_total": 0.15908408926062712,
-      "product_count": 5,
-      "status": "churned",
-      "mom_pct": null,
-      "last_active_month": "December*",
-      "cls": "C"
-    },
-    {
       "name": "HARRIS SEMINYAK HOTEL",
       "monthly": [
         1297297.29,
@@ -13798,106 +13836,68 @@
       "cls": "C"
     },
     {
-      "name": "ALOFT BALI KUTA BEACHWALK",
+      "name": "SAMAYA SEMINYAK",
       "monthly": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        1427027.25,
-        1643243.5,
-        0.0,
-        2421622.0,
-        1297297.4599839998,
-        0.0,
-        475675.73999599996
+        607000.0,
+        327000.0,
+        630500.0,
+        467000.0,
+        934000.0,
+        934000.0,
+        420000.0,
+        934000.0,
+        420000.0,
+        280000.0,
+        280000.0,
+        0.0
       ],
       "products": [
         {
-          "name": "Arass English Breakfast Tea 100 Tb",
-          "category": "Other",
+          "name": "Tepung Japanese Tempura 1kg/pack",
+          "category": "Flour Mip",
           "monthly": [
+            327000.0,
+            327000.0,
+            490500.0,
+            327000.0,
+            654000.0,
+            654000.0,
+            0.0,
+            654000.0,
             0.0,
             0.0,
-            0.0,
-            0.0,
-            0.0,
-            735135.25,
-            259459.5,
-            0.0,
-            302702.75,
-            0.0,
-            0.0,
-            259459.5
-          ],
-          "total": 1556757.0
-        },
-        {
-          "name": "Arass Green Tea 100 Tb",
-          "category": "Other",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            691892.0,
-            1383784.0,
-            0.0,
-            2118919.25,
-            432432.5,
             0.0,
             0.0
           ],
-          "total": 4627027.75
+          "total": 3433500.0
         },
         {
-          "name": "Arass Green Tea 125 Tb",
-          "category": "Other",
+          "name": "Tepung Yokozuna 1kg/pack",
+          "category": "Bakery",
           "monthly": [
+            280000.0,
             0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            864864.959984,
-            0.0,
+            140000.0,
+            140000.0,
+            280000.0,
+            280000.0,
+            420000.0,
+            280000.0,
+            420000.0,
+            280000.0,
+            280000.0,
             0.0
           ],
-          "total": 864864.959984
-        },
-        {
-          "name": "Arass English Breakfast Tea 125 Tb",
-          "category": "Other",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            216216.239996
-          ],
-          "total": 216216.239996
+          "total": 2800000.0
         }
       ],
-      "total": 7264865.94998,
-      "rank": 39,
-      "pct_of_total": 0.14439077559735247,
-      "product_count": 4,
+      "total": 6233500.0,
+      "rank": 43,
+      "pct_of_total": 0.12389215518678282,
+      "product_count": 2,
       "status": "churned",
       "mom_pct": -100.0,
-      "last_active_month": "December*",
+      "last_active_month": "November",
       "cls": "C"
     },
     {
@@ -14484,6 +14484,109 @@
       "cls": "C"
     },
     {
+      "name": "CHILL HOTEL SEMINYAK",
+      "monthly": [
+        0.0,
+        367117.099997,
+        783783.749997,
+        0.0,
+        545045.019996,
+        511261.23999900004,
+        639639.6099950001,
+        450450.429997,
+        344594.579999,
+        472972.94999500003,
+        450450.429997,
+        0.0
+      ],
+      "products": [
+        {
+          "name": "Javanese Jasmine Tea @50TB/Box",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            94594.589999,
+            189189.179998,
+            0.0,
+            189189.179998,
+            94594.589999,
+            189189.179998,
+            189189.179998,
+            0.0,
+            283783.769997,
+            94594.589999,
+            0.0
+          ],
+          "total": 1324324.2599860001
+        },
+        {
+          "name": "Chamomile Dream @50Tb/Box",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            189189.179998,
+            94594.589999,
+            0.0,
+            189189.179998,
+            0.0,
+            189189.179998,
+            94594.589999,
+            94594.589999,
+            189189.179998,
+            189189.179998,
+            0.0
+          ],
+          "total": 1229729.669987
+        },
+        {
+          "name": "English Breakfast@50TB/Box",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            83333.33,
+            499999.98,
+            0.0,
+            166666.66,
+            416666.65,
+            166666.66,
+            166666.66,
+            249999.99,
+            0.0,
+            166666.66,
+            0.0
+          ],
+          "total": 1916666.5899999999
+        },
+        {
+          "name": "Peppermint Tea @50tb/Box",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            94594.589999,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 94594.589999
+        }
+      ],
+      "total": 4565315.109972,
+      "rank": 50,
+      "pct_of_total": 0.09073662117289091,
+      "product_count": 4,
+      "status": "churned",
+      "mom_pct": -100.0,
+      "last_active_month": "November",
+      "cls": "C"
+    },
+    {
       "name": "PT. DEWATA JAYA LAND ( GRAND MAS PLUS AIRPORT )",
       "monthly": [
         567567.56,
@@ -14704,7 +14807,7 @@
       "pct_of_total": 0.08901894225302516,
       "product_count": 7,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
@@ -14929,7 +15032,7 @@
       "pct_of_total": 0.05179194432872744,
       "product_count": 4,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
@@ -15341,143 +15444,143 @@
       "pct_of_total": 0.03902292636267312,
       "product_count": 10,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
     {
-      "name": "RABASTA ENJOY KUTA HOTEL & SUITES",
+      "name": "WHYNDHAM GARDEN KUTA BEACH",
       "monthly": [
         0.0,
+        350009.01,
+        0.0,
+        396396.4,
+        0.0,
+        337396.4,
+        297297.30000000005,
         0.0,
         0.0,
-        0.0,
-        230306.309999,
-        178806.31,
-        0.0,
-        106306.31,
-        218310.81,
-        0.0,
-        0.0,
-        743870.28
+        250909.91,
+        297297.30000000005,
+        0.0
       ],
       "products": [
         {
-          "name": "Flavorista Red Velvet (1000Gr/Pack)",
+          "name": "Masterista Syrup Classic Caramel 850ml",
           "category": "Beverage",
           "monthly": [
             0.0,
+            99099.1,
             0.0,
-            0.0,
-            0.0,
-            77500.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            77500.0
-          ],
-          "total": 155000.0
-        },
-        {
-          "name": "Masterista Ice Shaken Lychee Tea 1000Gr",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            66500.0,
-            0.0,
-            0.0,
-            0.0,
-            66500.0,
-            0.0,
-            0.0,
-            133000.0
-          ],
-          "total": 266000.0
-        },
-        {
-          "name": "Flavorista Matcha (1000Gr/Pack)",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            86306.309999,
+            198198.2,
             0.0,
             0.0,
             0.0,
             0.0,
             0.0,
             0.0,
+            198198.2,
             0.0
           ],
-          "total": 86306.309999
-        },
-        {
-          "name": "Flavour Artisan - Belgian Signature Dark Chocolate (80 Cocoa%)  500gr",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            106306.31,
-            0.0,
-            106306.31,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 212612.62
-        },
-        {
-          "name": "Flavorista Taro (1000Gr/Pack)",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            72500.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 72500.0
+          "total": 495495.50000000006
         },
         {
           "name": "Masterista Original Matcha 800Gr",
           "category": "Beverage",
           "monthly": [
             0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
+            151810.81,
             0.0,
             0.0,
             0.0,
             151810.81,
             0.0,
             0.0,
+            0.0,
+            151810.81,
+            0.0,
             0.0
           ],
-          "total": 151810.81
+          "total": 455432.43
         },
         {
-          "name": "Flavorista Chocolate base (1000Gr/Pack)",
+          "name": "Masterista Syrup Premium Hazelnut 850 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            99099.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 99099.1
+        },
+        {
+          "name": "Masterista Syrup Vanilla Tradition 850ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            198198.2,
+            0.0,
+            0.0,
+            198198.2,
+            0.0,
+            0.0,
+            0.0,
+            99099.1,
+            0.0
+          ],
+          "total": 495495.5
+        },
+        {
+          "name": "Artisan Pure Matcha (500Gr/Pack)",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            185585.59,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 185585.59
+        },
+        {
+          "name": "Masterista Syrup Yuzu 850 Ml",
+          "category": "Beverage",
+          "monthly": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            99099.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total": 99099.1
+        },
+        {
+          "name": "Masterista Syrup Brown Cinnamon 850 Ml",
           "category": "Beverage",
           "monthly": [
             0.0,
@@ -15489,77 +15592,20 @@
             0.0,
             0.0,
             0.0,
+            99099.1,
             0.0,
-            0.0,
-            89500.0
+            0.0
           ],
-          "total": 89500.0
-        },
-        {
-          "name": "Flavourista Syrup Vanilla 1000 Ml",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            161935.14
-          ],
-          "total": 161935.14
-        },
-        {
-          "name": "Masterista Ice Shaken Lemon Tea 1000Gr",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            120000.0
-          ],
-          "total": 120000.0
-        },
-        {
-          "name": "Flavourista Syrup Strawberry 1000 Ml",
-          "category": "Beverage",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            161935.14
-          ],
-          "total": 161935.14
+          "total": 99099.1
         }
       ],
-      "total": 1477600.019999,
-      "rank": 66,
-      "pct_of_total": 0.02936761867036328,
-      "product_count": 10,
+      "total": 1929306.32,
+      "rank": 65,
+      "pct_of_total": 0.038345378679759505,
+      "product_count": 7,
       "status": "churned",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "mom_pct": -100.0,
+      "last_active_month": "November",
       "cls": "C"
     },
     {
@@ -15764,7 +15810,7 @@
       "pct_of_total": 0.019571357341712083,
       "product_count": 6,
       "status": "churned",
-      "mom_pct": -100.0,
+      "mom_pct": null,
       "last_active_month": "October",
       "cls": "C"
     },
@@ -15905,111 +15951,8 @@
       "pct_of_total": 0.01856614546637372,
       "product_count": 6,
       "status": "churned",
-      "mom_pct": -100.0,
-      "last_active_month": "October",
-      "cls": "C"
-    },
-    {
-      "name": "THE VIRA BALI HOTEL",
-      "monthly": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        508472.98,
-        0.0,
-        0.0,
-        245000.0
-      ],
-      "products": [
-        {
-          "name": "Tepung Double Zero 1kg/pack",
-          "category": "Bakery",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            45000.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 45000.0
-        },
-        {
-          "name": "Emborg Pizza Topping 2.3 Kg",
-          "category": "Dairy",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            241500.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 241500.0
-        },
-        {
-          "name": "Inofa Heat Treated Wheat Flour SF 346 @1kg/pack",
-          "category": "Flour Mip",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            49000.0,
-            0.0,
-            0.0,
-            245000.0
-          ],
-          "total": 294000.0
-        },
-        {
-          "name": "Bergold Shredded Pizza Topping Mozzarella",
-          "category": "Dairy",
-          "monthly": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            172972.98,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 172972.98
-        }
-      ],
-      "total": 753472.98,
-      "rank": 70,
-      "pct_of_total": 0.014975437774477853,
-      "product_count": 4,
-      "status": "churned",
       "mom_pct": null,
-      "last_active_month": "December*",
+      "last_active_month": "October",
       "cls": "C"
     },
     {
@@ -16614,8 +16557,8 @@
       "pct_of_total": 2.0803387957649084,
       "product_count": 2,
       "status": "flat",
-      "mom_pct": -15.4,
-      "last_active_month": "December*",
+      "mom_pct": 40.9,
+      "last_active_month": "December",
       "cls": "A"
     },
     {
@@ -16680,7 +16623,7 @@
       "product_count": 2,
       "status": "flat",
       "mom_pct": 0.0,
-      "last_active_month": "December*",
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -16744,8 +16687,8 @@
       "pct_of_total": 0.47988615994680567,
       "product_count": 2,
       "status": "growing",
-      "mom_pct": -10.2,
-      "last_active_month": "December*",
+      "mom_pct": -37.3,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -16808,9 +16751,9 @@
       "rank": 27,
       "pct_of_total": 0.4677004764530195,
       "product_count": 2,
-      "status": "flat",
-      "mom_pct": -26.9,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 25.2,
+      "last_active_month": "December",
       "cls": "B"
     },
     {
@@ -16855,8 +16798,8 @@
       "pct_of_total": 0.3224753698412691,
       "product_count": 1,
       "status": "growing",
-      "mom_pct": 0.0,
-      "last_active_month": "December*",
+      "mom_pct": 100.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -16919,9 +16862,9 @@
       "rank": 30,
       "pct_of_total": 0.3195483413044662,
       "product_count": 2,
-      "status": "growing",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "status": "flat",
+      "mom_pct": 0.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -16985,8 +16928,8 @@
       "pct_of_total": 0.1848365227985974,
       "product_count": 2,
       "status": "flat",
-      "mom_pct": -24.3,
-      "last_active_month": "December*",
+      "mom_pct": -33.5,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -17049,74 +16992,9 @@
       "rank": 40,
       "pct_of_total": 0.13456057952505956,
       "product_count": 2,
-      "status": "flat",
-      "mom_pct": 1.7,
-      "last_active_month": "December*",
-      "cls": "C"
-    },
-    {
-      "name": "SAMAYA SEMINYAK",
-      "monthly": [
-        607000.0,
-        327000.0,
-        630500.0,
-        467000.0,
-        934000.0,
-        934000.0,
-        420000.0,
-        934000.0,
-        420000.0,
-        280000.0,
-        280000.0,
-        0.0
-      ],
-      "products": [
-        {
-          "name": "Tepung Japanese Tempura 1kg/pack",
-          "category": "Flour Mip",
-          "monthly": [
-            327000.0,
-            327000.0,
-            490500.0,
-            327000.0,
-            654000.0,
-            654000.0,
-            0.0,
-            654000.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "total": 3433500.0
-        },
-        {
-          "name": "Tepung Yokozuna 1kg/pack",
-          "category": "Bakery",
-          "monthly": [
-            280000.0,
-            0.0,
-            140000.0,
-            140000.0,
-            280000.0,
-            280000.0,
-            420000.0,
-            280000.0,
-            420000.0,
-            280000.0,
-            280000.0,
-            0.0
-          ],
-          "total": 2800000.0
-        }
-      ],
-      "total": 6233500.0,
-      "rank": 43,
-      "pct_of_total": 0.12389215518678282,
-      "product_count": 2,
       "status": "declining",
-      "mom_pct": 0.0,
-      "last_active_month": "November",
+      "mom_pct": -50.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -17180,8 +17058,8 @@
       "pct_of_total": 0.10904083020213864,
       "product_count": 2,
       "status": "flat",
-      "mom_pct": null,
-      "last_active_month": "December*",
+      "mom_pct": -39.6,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -17244,9 +17122,9 @@
       "rank": 47,
       "pct_of_total": 0.1057119732857469,
       "product_count": 2,
-      "status": "flat",
-      "mom_pct": -66.7,
-      "last_active_month": "December*",
+      "status": "growing",
+      "mom_pct": 0.0,
+      "last_active_month": "December",
       "cls": "C"
     },
     {
@@ -17309,9 +17187,9 @@
       "rank": 52,
       "pct_of_total": 0.09039499100412651,
       "product_count": 2,
-      "status": "flat",
+      "status": "new",
       "mom_pct": null,
-      "last_active_month": "December*",
+      "last_active_month": "December",
       "cls": "C"
     }
   ],
@@ -18765,8 +18643,8 @@
     }
   ],
   "top_grower": {
-    "name": "COURTYARD SEMINYAK",
-    "mom_pct": 500.0,
-    "total": 72758872
+    "name": "ANATHERA RESORT KUTA",
+    "mom_pct": 3307.5,
+    "total": 52970091
   }
 }
