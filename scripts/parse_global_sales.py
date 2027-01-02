@@ -35,8 +35,13 @@ _MONTH_ABBR = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'may': 5, 'mei': 5, 'jun'
                'nov': 11, 'dec': 12, 'des': 12}
 
 
-def find_default_xlsx(project_root: Path) -> Path:
-    candidates = list(project_root.glob("*.xlsx"))
+def file_year(p: Path) -> int:
+    m = re.search(r'20\d\d', p.name)
+    return int(m.group()) if m else 0
+
+
+def find_default_xlsx(project_root: Path, year: int) -> Path:
+    candidates = [p for p in project_root.glob("*.xlsx") if file_year(p) == year]
     if not candidates:
         sys.exit(f"No .xlsx file found in {project_root}")
     if len(candidates) == 1:
@@ -116,9 +121,17 @@ def detect_month_order_and_partial(col, rows):
 
 def main():
     project_root = Path(__file__).resolve().parent.parent
-    xlsx_path = Path(sys.argv[1]) if len(sys.argv) > 1 else find_default_xlsx(project_root)
-    out_path = Path(sys.argv[2]) if len(sys.argv) > 2 else project_root / "data.json"
+    if len(sys.argv) > 1:
+        convert(project_root, Path(sys.argv[1]), Path(sys.argv[2]) if len(sys.argv) > 2 else project_root / "data.json", [])
+        return
+    # newest year -> data.json, older years -> data-<year>.json
+    years = sorted({file_year(p) for p in project_root.glob("*.xlsx")})
+    for year in years:
+        out = project_root / ("data.json" if year == years[-1] else f"data-{year}.json")
+        convert(project_root, find_default_xlsx(project_root, year), out, years)
 
+
+def convert(project_root: Path, xlsx_path: Path, out_path: Path, years: list):
     col, rows = load_rows(xlsx_path)
     month_keys, month_names, partial_key = detect_month_order_and_partial(col, rows)
     months = [month_names[k] + ('*' if k == partial_key else '') for k in month_keys]
@@ -168,6 +181,7 @@ def main():
 
     data = build_data(months, list(customers.values()), trend_len, partial_key is not None,
                        default_target, monthly_targets, month_keys[-1])
+    data["year"], data["years"] = month_keys[-1][0], years
     out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False))
 
     print(f"Source: {xlsx_path.name}")

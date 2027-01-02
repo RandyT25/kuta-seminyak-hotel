@@ -21,19 +21,21 @@ def main():
     project_root = Path(__file__).resolve().parent.parent
     scripts_dir = Path(__file__).resolve().parent
 
-    data_path = Path(sys.argv[1]) if len(sys.argv) > 1 else project_root / "data.json"
-
     template = (scripts_dir / "dashboard_template.html").read_text()
 
-    data = json.loads(data_path.read_text())
-    data_json = json.dumps(data, ensure_ascii=False).replace("</script", "<\\/script")
+    # data.json (newest year) -> index/dashboard.html, data-<year>.json -> <year>.html
+    pages = {project_root / "data.json": ("dashboard.html", "index.html")}
+    for p in project_root.glob("data-20*.json"):
+        pages[p] = (p.stem[5:] + ".html",)
 
-    html = template.replace("__DATA_JSON__", data_json)
-
-    for name in ("dashboard.html", "index.html"):
-        out_path = project_root / name
-        out_path.write_text(html)
-        print(f"Wrote {out_path} ({out_path.stat().st_size / 1024:.0f} KB)")
+    for data_path, names in pages.items():
+        data = json.loads(data_path.read_text())
+        data_json = json.dumps(data, ensure_ascii=False).replace("</script", "<\\/script")
+        html = template.replace("__DATA_JSON__", data_json)
+        for name in names:
+            out_path = project_root / name
+            out_path.write_text(html)
+            print(f"Wrote {out_path} ({out_path.stat().st_size / 1024:.0f} KB)")
 
 
 if __name__ == "__main__":
